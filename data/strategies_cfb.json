@@ -71772,7 +71772,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "OU +2.5",
-          "lean": -2.3
+          "lean": -2.3,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -71780,7 +71782,9 @@
           "team": "MIZ",
           "price": -125,
           "stake": 100.0,
-          "pick": "MIZ ML -125"
+          "pick": "MIZ ML -125",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -71795,7 +71799,9 @@
             "kelly": 0.0195,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -71812,7 +71818,9 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 13.47,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 12.25
           },
           {
             "market": "total",
@@ -71827,11 +71835,15 @@
             "confidence": "low",
             "book": null,
             "stake": 13.2,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -13.2
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 31,
+      "away_score": 34
     },
     "401858542": {
       "game_id": "401858542",
@@ -71867,7 +71879,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "RUTG +2.5",
-          "lean": 1.2
+          "lean": 1.2,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -71875,12 +71889,16 @@
           "team": "MSU",
           "price": -142,
           "stake": 100.0,
-          "pick": "MSU ML -142"
+          "pick": "MSU ML -142",
+          "result": "win",
+          "pnl": 70.42
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 25
     },
     "401860926": {
       "game_id": "401860926",
@@ -71916,7 +71934,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CSU +21",
-          "lean": 0.8
+          "lean": 0.8,
+          "result": "push",
+          "pnl": 0.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -71924,7 +71944,9 @@
           "team": "BOIS",
           "price": -1800,
           "stake": 100.0,
-          "pick": "BOIS ML -1800"
+          "pick": "BOIS ML -1800",
+          "result": "win",
+          "pnl": 5.56
         },
         "value": [],
         "bankroll": [
@@ -71941,11 +71963,15 @@
             "confidence": "high",
             "book": null,
             "stake": 67.3,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 61.18
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 28,
+      "away_score": 49
     },
     "401856877": {
       "game_id": "401856877",
@@ -71981,7 +72007,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "OKST -6",
-          "lean": 0.3
+          "lean": 0.3,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -71989,7 +72017,9 @@
           "team": "OKST",
           "price": -230,
           "stake": 100.0,
-          "pick": "OKST ML -230"
+          "pick": "OKST ML -230",
+          "result": "win",
+          "pnl": 43.48
         },
         "value": [],
         "bankroll": [
@@ -72006,11 +72036,15 @@
             "confidence": "low",
             "book": null,
             "stake": 32.89,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 29.9
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 49,
+      "away_score": 47
     },
     "401860929": {
       "game_id": "401860929",
@@ -72046,7 +72080,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "SDSU +2.5",
-          "lean": -3.6
+          "lean": -3.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -72054,7 +72090,9 @@
           "team": "SDSU",
           "price": 124,
           "stake": 100.0,
-          "pick": "SDSU ML +124"
+          "pick": "SDSU ML +124",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -72069,7 +72107,9 @@
             "kelly": 0.0285,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -72083,7 +72123,9 @@
             "kelly": 0.0373,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -72100,7 +72142,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 19.69,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -19.69
           },
           {
             "market": "spread",
@@ -72115,11 +72159,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 25.77,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -25.77
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 14
     },
     "401856765": {
       "game_id": "401856765",
@@ -72155,7 +72203,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TENN -13.5",
-          "lean": -0.2
+          "lean": -0.2,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72163,12 +72213,16 @@
           "team": "TENN",
           "price": -550,
           "stake": 100.0,
-          "pick": "TENN ML -550"
+          "pick": "TENN ML -550",
+          "result": "win",
+          "pnl": 18.18
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 12,
+      "away_score": 26
     },
     "401858538": {
       "game_id": "401858538",
@@ -72204,7 +72258,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "IU -23.5",
-          "lean": 3.1
+          "lean": 3.1,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72212,12 +72268,16 @@
           "team": "IU",
           "price": -2100,
           "stake": 100.0,
-          "pick": "IU ML -2100"
+          "pick": "IU ML -2100",
+          "result": "win",
+          "pnl": 4.76
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 41,
+      "away_score": 14
     },
     "401856757": {
       "game_id": "401856757",
@@ -72253,7 +72313,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "AUB +14.5",
-          "lean": -1.7
+          "lean": -1.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72261,7 +72323,9 @@
           "team": "ALA",
           "price": -675,
           "stake": 100.0,
-          "pick": "ALA ML -675"
+          "pick": "ALA ML -675",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -72276,7 +72340,9 @@
             "kelly": 0.0112,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -72293,11 +72359,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 7.74,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 7.04
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 23,
+      "away_score": 30
     },
     "401858541": {
       "game_id": "401858541",
@@ -72333,7 +72403,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "WASH +13.5",
-          "lean": -0.9
+          "lean": -0.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72341,12 +72413,16 @@
           "team": "ORE",
           "price": -625,
           "stake": 100.0,
-          "pick": "ORE ML -625"
+          "pick": "ORE ML -625",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 27,
+      "away_score": 33
     },
     "401858315": {
       "game_id": "401858315",
@@ -72382,7 +72458,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CAL +9.5",
-          "lean": 1.5
+          "lean": 1.5,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72390,7 +72468,9 @@
           "team": "PITT",
           "price": -355,
           "stake": 100.0,
-          "pick": "PITT ML -355"
+          "pick": "PITT ML -355",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -72405,7 +72485,9 @@
             "kelly": 0.0039,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 280.0
           },
           {
             "market": "spread",
@@ -72419,7 +72501,9 @@
             "kelly": 0.0084,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -72436,7 +72520,9 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 2.69,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 7.53
           },
           {
             "market": "spread",
@@ -72451,11 +72537,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 5.8,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 5.27
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 41,
+      "away_score": 17
     },
     "401856873": {
       "game_id": "401856873",
@@ -72491,7 +72581,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ASU +9.5",
-          "lean": -1.4
+          "lean": -1.4,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -72499,12 +72591,16 @@
           "team": "ARIZ",
           "price": -310,
           "stake": 100.0,
-          "pick": "ARIZ ML -310"
+          "pick": "ARIZ ML -310",
+          "result": "win",
+          "pnl": 32.26
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 42,
+      "away_score": 21
     },
     "401864548": {
       "game_id": "401864548",
@@ -72540,7 +72636,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UNLV -5.5",
-          "lean": 2.8
+          "lean": 2.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72548,7 +72646,9 @@
           "team": "UNLV",
           "price": -225,
           "stake": 100.0,
-          "pick": "UNLV ML -225"
+          "pick": "UNLV ML -225",
+          "result": "win",
+          "pnl": 44.44
         },
         "value": [
           {
@@ -72563,7 +72663,9 @@
             "kelly": 0.0264,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           },
           {
             "market": "moneyline",
@@ -72577,7 +72679,9 @@
             "kelly": 0.0313,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 44.44
           }
         ],
         "bankroll": [
@@ -72594,7 +72698,9 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 18.24,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 16.58
           },
           {
             "market": "moneyline",
@@ -72609,11 +72715,15 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 21.63,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 9.61
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 14
     },
     "401856874": {
       "game_id": "401856874",
@@ -72649,7 +72759,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BAY +3.5",
-          "lean": -1.2
+          "lean": -1.2,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72657,7 +72769,9 @@
           "team": "HOU",
           "price": -175,
           "stake": 100.0,
-          "pick": "HOU ML -175"
+          "pick": "HOU ML -175",
+          "result": "win",
+          "pnl": 57.14
         },
         "value": [],
         "bankroll": [
@@ -72674,11 +72788,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 42.01,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -42.01
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 30,
+      "away_score": 27
     },
     "401860928": {
       "game_id": "401860928",
@@ -72714,7 +72832,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TXST -7.5",
-          "lean": -2.2
+          "lean": -2.2,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -72722,7 +72842,9 @@
           "team": "TXST",
           "price": -305,
           "stake": 100.0,
-          "pick": "TXST ML -305"
+          "pick": "TXST ML -305",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -72737,7 +72859,9 @@
             "kelly": 0.0181,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -72754,11 +72878,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 12.51,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -12.51
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 37,
+      "away_score": 31
     },
     "401860927": {
       "game_id": "401860927",
@@ -72794,7 +72922,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "FRES -3",
-          "lean": 2.6
+          "lean": 2.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -72802,7 +72932,9 @@
           "team": "FRES",
           "price": -148,
           "stake": 100.0,
-          "pick": "FRES ML -148"
+          "pick": "FRES ML -148",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -72817,7 +72949,9 @@
             "kelly": 0.0382,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -72831,7 +72965,9 @@
             "kelly": 0.0236,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -72848,7 +72984,9 @@
             "confidence": "low",
             "book": null,
             "stake": 27.77,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -27.77
           },
           {
             "market": "moneyline",
@@ -72863,7 +73001,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 26.39,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -26.39
           },
           {
             "market": "spread",
@@ -72878,11 +73018,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 16.31,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "loss",
+            "pnl": -16.31
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 10,
+      "away_score": 38
     },
     "401864547": {
       "game_id": "401864547",
@@ -72918,7 +73062,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "SAC +13.5",
-          "lean": -7.4
+          "lean": -7.4,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -72926,7 +73072,9 @@
           "team": "HAW",
           "price": -575,
           "stake": 100.0,
-          "pick": "HAW ML -575"
+          "pick": "HAW ML -575",
+          "result": "win",
+          "pnl": 17.39
         },
         "value": [
           {
@@ -72941,7 +73089,9 @@
             "kelly": 0.0868,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -72958,11 +73108,15 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 59.97,
-            "bankroll_at_bet": 690.92
+            "bankroll_at_bet": 690.92,
+            "result": "win",
+            "pnl": 54.52
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 16,
+      "away_score": 13
     }
   }
 }
