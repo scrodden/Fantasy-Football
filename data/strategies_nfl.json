@@ -16976,6 +16976,71 @@
         ]
       },
       "settled": false
+    },
+    "401873086": {
+      "game_id": "401873086",
+      "league": "nfl",
+      "season": 2026,
+      "week": 12,
+      "kickoff": "2026-11-30T01:20Z",
+      "locked_at": "2026-11-29T00:19:25+00:00",
+      "home": "CLE",
+      "away": "LV",
+      "home_full": "Cleveland Browns",
+      "away_full": "Las Vegas Raiders",
+      "line": {
+        "home_spread": -6.0,
+        "total": 38.5,
+        "home_ml": -292,
+        "away_ml": 238,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 6.4,
+        "proj_total": 48.2,
+        "proj_home_score": 27.3,
+        "proj_away_score": 20.9,
+        "home_win_prob": 0.7117
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "CLE",
+          "line": -6.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CLE -6",
+          "lean": 0.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "CLE",
+          "price": -292,
+          "stake": 100.0,
+          "pick": "CLE ML -292"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 38.5",
+            "line": 38.5,
+            "price": -110,
+            "ev": 0.458,
+            "edge": 9.7,
+            "kelly": 0.126,
+            "confidence": "high",
+            "book": null,
+            "stake": 732.64,
+            "bankroll_at_bet": 5814.61
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
