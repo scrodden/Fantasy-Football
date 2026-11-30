@@ -30597,5 +30597,347 @@
     "brier": 0.0868,
     "margin_err": 3.1,
     "total_err": 9.0
+  },
+  "401869535": {
+    "id": "401869535",
+    "league": "cfb",
+    "date": "2026-12-04T23:00Z",
+    "home": "LIB",
+    "away": "JXST",
+    "proj_margin": 7.7,
+    "proj_total": 50.6,
+    "home_win_prob": 0.7418,
+    "market": {
+      "home_spread": -13.5,
+      "total": 51.5,
+      "home_ml": -550,
+      "away_ml": 410
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "JXST +13.5",
+        "line": 13.5,
+        "price": -110,
+        "edge": 5.8
+      }
+    ],
+    "settled": false
+  },
+  "401869546": {
+    "id": "401869546",
+    "league": "cfb",
+    "date": "2026-12-05T00:00Z",
+    "home": "GASO",
+    "away": "LT",
+    "proj_margin": 8.7,
+    "proj_total": 50.5,
+    "home_win_prob": 0.7297,
+    "market": {
+      "home_spread": -3.0,
+      "total": 51.5,
+      "home_ml": -162,
+      "away_ml": 136
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "GASO -3",
+        "line": -3.0,
+        "price": -110,
+        "edge": 5.7
+      },
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "GASO ML -162",
+        "line": -162,
+        "price": -162,
+        "edge": 13.6
+      }
+    ],
+    "settled": false
+  },
+  "401869533": {
+    "id": "401869533",
+    "league": "cfb",
+    "date": "2026-12-05T01:00Z",
+    "home": "UTAH",
+    "away": "TTU",
+    "proj_margin": 0.8,
+    "proj_total": 66.5,
+    "home_win_prob": 0.5386,
+    "market": {
+      "home_spread": -2.5,
+      "total": 61.5,
+      "home_ml": -142,
+      "away_ml": 120
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 61.5",
+        "line": 61.5,
+        "price": -110,
+        "edge": 5.0
+      },
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "TTU +2.5",
+        "line": 2.5,
+        "price": -110,
+        "edge": 1.7
+      }
+    ],
+    "settled": false
+  },
+  "401869542": {
+    "id": "401869542",
+    "league": "cfb",
+    "date": "2026-12-05T01:00Z",
+    "home": "BOIS",
+    "away": "SDSU",
+    "proj_margin": 11.7,
+    "proj_total": 58.0,
+    "home_win_prob": 0.8235,
+    "market": {
+      "home_spread": -16.5,
+      "total": 57.5,
+      "home_ml": -750,
+      "away_ml": 525
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "SDSU +16.5",
+        "line": 16.5,
+        "price": -110,
+        "edge": 4.8
+      }
+    ],
+    "settled": false
+  },
+  "401874049": {
+    "id": "401874049",
+    "league": "cfb",
+    "date": "2026-12-05T02:00Z",
+    "home": "UNM",
+    "away": "NDSU",
+    "proj_margin": 4.1,
+    "proj_total": 44.3,
+    "home_win_prob": 0.6422,
+    "market": {
+      "home_spread": -7.0,
+      "total": 39.5,
+      "home_ml": -270,
+      "away_ml": 220
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 39.5",
+        "line": 39.5,
+        "price": -110,
+        "edge": 4.8
+      },
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "NDSU ML +220",
+        "line": 220,
+        "price": 220,
+        "edge": 5.8
+      },
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "NDSU +7",
+        "line": 7.0,
+        "price": -110,
+        "edge": 2.9
+      }
+    ],
+    "settled": false
+  },
+  "401858318": {
+    "id": "401858318",
+    "league": "cfb",
+    "date": "2026-12-05T17:00Z",
+    "home": "MIA",
+    "away": "WAKE",
+    "proj_margin": -1.6,
+    "proj_total": 63.5,
+    "home_win_prob": 0.4827,
+    "market": {
+      "home_spread": -3.0,
+      "total": 58.5,
+      "home_ml": -166,
+      "away_ml": 140
+    },
+    "bets": [
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "WAKE ML +140",
+        "line": 140,
+        "price": 140,
+        "edge": 11.7
+      },
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "WAKE +3",
+        "line": 3.0,
+        "price": -110,
+        "edge": 4.6
+      },
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 58.5",
+        "line": 58.5,
+        "price": -110,
+        "edge": 5.0
+      }
+    ],
+    "settled": false
+  },
+  "401869536": {
+    "id": "401869536",
+    "league": "cfb",
+    "date": "2026-12-05T17:00Z",
+    "home": "BUFF",
+    "away": "TOL",
+    "proj_margin": -3.1,
+    "proj_total": 46.1,
+    "home_win_prob": 0.3956,
+    "market": {
+      "home_spread": 7.5,
+      "total": 49.5,
+      "home_ml": 240,
+      "away_ml": -298
+    },
+    "bets": [
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "BUFF ML +240",
+        "line": 240,
+        "price": 240,
+        "edge": 11.4
+      },
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "BUFF +7.5",
+        "line": 7.5,
+        "price": -110,
+        "edge": 4.4
+      },
+      {
+        "market": "total",
+        "side": "under",
+        "pick": "Under 49.5",
+        "line": 49.5,
+        "price": -110,
+        "edge": 3.4
+      }
+    ],
+    "settled": false
+  },
+  "401869545": {
+    "id": "401869545",
+    "league": "cfb",
+    "date": "2026-12-05T21:00Z",
+    "home": "UGA",
+    "away": "TEX",
+    "proj_margin": 7.7,
+    "proj_total": 45.9,
+    "home_win_prob": 0.7301,
+    "market": {
+      "home_spread": -9.5,
+      "total": 44.5,
+      "home_ml": -340,
+      "away_ml": 270
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "TEX +9.5",
+        "line": 9.5,
+        "price": -110,
+        "edge": 1.8
+      }
+    ],
+    "settled": false
+  },
+  "401869534": {
+    "id": "401869534",
+    "league": "cfb",
+    "date": "2026-12-06T01:00Z",
+    "home": "UCLA",
+    "away": "IU",
+    "proj_margin": -11.3,
+    "proj_total": 40.3,
+    "home_win_prob": 0.1995,
+    "market": {
+      "home_spread": 13.5,
+      "total": 38.5,
+      "home_ml": 410,
+      "away_ml": -550
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "UCLA +13.5",
+        "line": 13.5,
+        "price": -110,
+        "edge": 2.2
+      }
+    ],
+    "settled": false
+  },
+  "401869532": {
+    "id": "401869532",
+    "league": "cfb",
+    "date": "2026-12-06T01:00Z",
+    "home": "UTSA",
+    "away": "UNT",
+    "proj_margin": 6.2,
+    "proj_total": 62.4,
+    "home_win_prob": 0.6963,
+    "market": {
+      "home_spread": -7.5,
+      "total": 53.5,
+      "home_ml": -305,
+      "away_ml": 245
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 53.5",
+        "line": 53.5,
+        "price": -110,
+        "edge": 8.9
+      },
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "UNT ML +245",
+        "line": 245,
+        "price": 245,
+        "edge": 2.6
+      }
+    ],
+    "settled": false
   }
 }
