@@ -129,11 +129,11 @@
       "last_date": "2026-11-29T18:00Z"
     },
     "29": {
-      "rating": 1468.6030130640343,
+      "rating": 1500.7131726745467,
       "name": "Panthers",
       "abbr": "CAR",
-      "gp": 12,
-      "last_date": "2026-11-22T18:00Z"
+      "gp": 13,
+      "last_date": "2026-12-01T01:15Z"
     },
     "19": {
       "rating": 1511.9200914280389,
@@ -192,11 +192,11 @@
       "last_date": "2026-11-26T21:30Z"
     },
     "27": {
-      "rating": 1482.89603419159,
+      "rating": 1450.7858745810775,
       "name": "Buccaneers",
       "abbr": "TB",
-      "gp": 11,
-      "last_date": "2026-11-22T18:00Z"
+      "gp": 12,
+      "last_date": "2026-12-01T01:15Z"
     },
     "28": {
       "rating": 1472.8390060961526,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-11-30T01:20Z",
+    "last_game_date": "2026-12-01T01:15Z",
     "season": 2026,
-    "n_games": 773,
+    "n_games": 774,
     "signals": {
       "weather": true,
       "travel": true,

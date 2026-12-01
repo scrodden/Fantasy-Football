@@ -17200,7 +17200,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CAR +3",
-          "lean": -0.3
+          "lean": -0.3,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -17208,7 +17210,9 @@
           "team": "TB",
           "price": -170,
           "stake": 100.0,
-          "pick": "TB ML -170"
+          "pick": "TB ML -170",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": [
@@ -17225,11 +17229,15 @@
             "confidence": "low",
             "book": null,
             "stake": 257.01,
-            "bankroll_at_bet": 5814.61
+            "bankroll_at_bet": 5814.61,
+            "result": "win",
+            "pnl": 233.65
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 38
     }
   }
 }
