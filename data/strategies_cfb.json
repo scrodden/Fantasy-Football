@@ -73117,6 +73117,523 @@
       "settled": true,
       "home_score": 16,
       "away_score": 13
+    },
+    "401869535": {
+      "game_id": "401869535",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-04T23:00Z",
+      "locked_at": "2026-12-04T07:43:18+00:00",
+      "home": "LIB",
+      "away": "JXST",
+      "home_full": "Liberty Flames",
+      "away_full": "Jacksonville State Gamecocks",
+      "line": {
+        "home_spread": -12.5,
+        "total": 50.5,
+        "home_ml": -500,
+        "away_ml": 380,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 7.6,
+        "proj_total": 50.5,
+        "proj_home_score": 29.0,
+        "proj_away_score": 21.4,
+        "home_win_prob": 0.7369
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "JXST",
+          "line": 12.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "JXST +12.5",
+          "lean": -4.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "LIB",
+          "price": -500,
+          "stake": 100.0,
+          "pick": "LIB ML -500"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "JXST",
+            "pick": "JXST ML +380",
+            "line": 380,
+            "price": 380,
+            "ev": 0.263,
+            "edge": 6.3,
+            "kelly": 0.0173,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "JXST",
+            "pick": "JXST +12.5",
+            "line": 12.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "JXST",
+            "pick": "JXST ML +380",
+            "line": 380,
+            "price": 380,
+            "ev": 0.263,
+            "edge": 6.3,
+            "kelly": 0.0173,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 16.78,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "JXST",
+            "pick": "JXST +12.5",
+            "line": 12.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 53.05,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401869546": {
+      "game_id": "401869546",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T00:00Z",
+      "locked_at": "2026-12-04T07:43:18+00:00",
+      "home": "GASO",
+      "away": "LT",
+      "home_full": "Georgia Southern Eagles",
+      "away_full": "Louisiana Tech Bulldogs",
+      "line": {
+        "home_spread": -3.0,
+        "total": 51.5,
+        "home_ml": -162,
+        "away_ml": 136,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 8.7,
+        "proj_total": 50.5,
+        "proj_home_score": 29.6,
+        "proj_away_score": 20.9,
+        "home_win_prob": 0.7297
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "GASO",
+          "line": -3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "GASO -3",
+          "lean": 5.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "GASO",
+          "price": -162,
+          "stake": 100.0,
+          "pick": "GASO ML -162"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "GASO",
+            "pick": "GASO -3",
+            "line": -3.0,
+            "price": -110,
+            "ev": 0.237,
+            "edge": 5.7,
+            "kelly": 0.0652,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "GASO",
+            "pick": "GASO ML -162",
+            "line": -162,
+            "price": -162,
+            "ev": 0.18,
+            "edge": 13.6,
+            "kelly": 0.073,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "GASO",
+            "pick": "GASO -3",
+            "line": -3.0,
+            "price": -110,
+            "ev": 0.237,
+            "edge": 5.7,
+            "kelly": 0.0652,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 63.23,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "GASO",
+            "pick": "GASO ML -162",
+            "line": -162,
+            "price": -162,
+            "ev": 0.18,
+            "edge": 13.6,
+            "kelly": 0.073,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 70.8,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401869533": {
+      "game_id": "401869533",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T01:00Z",
+      "locked_at": "2026-12-04T07:43:18+00:00",
+      "home": "UTAH",
+      "away": "TTU",
+      "home_full": "Utah Utes",
+      "away_full": "Texas Tech Red Raiders",
+      "line": {
+        "home_spread": -2.5,
+        "total": 61.5,
+        "home_ml": -135,
+        "away_ml": 114,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 0.8,
+        "proj_total": 66.5,
+        "proj_home_score": 33.7,
+        "proj_away_score": 32.9,
+        "home_win_prob": 0.5368
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "TTU",
+          "line": 2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TTU +2.5",
+          "lean": -1.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UTAH",
+          "price": -135,
+          "stake": 100.0,
+          "pick": "UTAH ML -135"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.041,
+            "edge": 1.7,
+            "kelly": 0.0112,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 61.5",
+            "line": 61.5,
+            "price": -110,
+            "ev": 0.182,
+            "edge": 5.0,
+            "kelly": 0.05,
+            "confidence": "medium",
+            "book": null,
+            "stake": 48.49,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.041,
+            "edge": 1.7,
+            "kelly": 0.0112,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 10.86,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401869542": {
+      "game_id": "401869542",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T01:00Z",
+      "locked_at": "2026-12-04T07:43:18+00:00",
+      "home": "BOIS",
+      "away": "SDSU",
+      "home_full": "Boise State Broncos",
+      "away_full": "San Diego State Aztecs",
+      "line": {
+        "home_spread": -17.5,
+        "total": 57.5,
+        "home_ml": -800,
+        "away_ml": 550,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 11.9,
+        "proj_total": 58.0,
+        "proj_home_score": 35.0,
+        "proj_away_score": 23.1,
+        "home_win_prob": 0.8269
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "SDSU",
+          "line": 17.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "SDSU +17.5",
+          "lean": -5.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "BOIS",
+          "price": -800,
+          "stake": 100.0,
+          "pick": "BOIS ML -800"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SDSU",
+            "pick": "SDSU +17.5",
+            "line": 17.5,
+            "price": -110,
+            "ev": 0.232,
+            "edge": 5.6,
+            "kelly": 0.0639,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SDSU",
+            "pick": "SDSU +17.5",
+            "line": 17.5,
+            "price": -110,
+            "ev": 0.232,
+            "edge": 5.6,
+            "kelly": 0.0639,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 61.97,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874049": {
+      "game_id": "401874049",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T02:00Z",
+      "locked_at": "2026-12-04T07:43:18+00:00",
+      "home": "UNM",
+      "away": "NDSU",
+      "home_full": "New Mexico Lobos",
+      "away_full": "North Dakota State Bison",
+      "line": {
+        "home_spread": -9.5,
+        "total": 39.5,
+        "home_ml": -355,
+        "away_ml": 280,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 4.5,
+        "proj_total": 44.3,
+        "proj_home_score": 24.4,
+        "proj_away_score": 19.9,
+        "home_win_prob": 0.6584
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "NDSU",
+          "line": 9.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "NDSU +9.5",
+          "lean": -5.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UNM",
+          "price": -355,
+          "stake": 100.0,
+          "pick": "UNM ML -355"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "NDSU",
+            "pick": "NDSU ML +280",
+            "line": 280,
+            "price": 280,
+            "ev": 0.298,
+            "edge": 8.9,
+            "kelly": 0.0266,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "NDSU",
+            "pick": "NDSU +9.5",
+            "line": 9.5,
+            "price": -110,
+            "ev": 0.204,
+            "edge": 5.0,
+            "kelly": 0.056,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "NDSU",
+            "pick": "NDSU ML +280",
+            "line": 280,
+            "price": 280,
+            "ev": 0.298,
+            "edge": 8.9,
+            "kelly": 0.0266,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 25.8,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "NDSU",
+            "pick": "NDSU +9.5",
+            "line": 9.5,
+            "price": -110,
+            "ev": 0.204,
+            "edge": 5.0,
+            "kelly": 0.056,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 54.31,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 39.5",
+            "line": 39.5,
+            "price": -110,
+            "ev": 0.173,
+            "edge": 4.8,
+            "kelly": 0.0476,
+            "confidence": "low",
+            "book": null,
+            "stake": 46.16,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

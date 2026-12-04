@@ -10,11 +10,11 @@
   },
   "teams": {
     "12": {
-      "rating": 1561.512625246907,
+      "rating": 1588.5342336137528,
       "name": "Chiefs",
       "abbr": "KC",
-      "gp": 13,
-      "last_date": "2026-11-27T01:20Z"
+      "gp": 14,
+      "last_date": "2026-12-04T01:15Z"
     },
     "33": {
       "rating": 1463.6627358357243,
@@ -213,11 +213,11 @@
       "last_date": "2026-11-26T18:00Z"
     },
     "14": {
-      "rating": 1643.7961097845289,
+      "rating": 1616.774501417683,
       "name": "Rams",
       "abbr": "LAR",
-      "gp": 13,
-      "last_date": "2026-11-26T01:00Z"
+      "gp": 14,
+      "last_date": "2026-12-04T01:15Z"
     },
     "25": {
       "rating": 1686.0939510835242,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-01T01:15Z",
+    "last_game_date": "2026-12-04T01:15Z",
     "season": 2026,
-    "n_games": 774,
+    "n_games": 775,
     "signals": {
       "weather": true,
       "travel": true,

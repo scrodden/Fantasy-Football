@@ -6981,7 +6981,8 @@
         "pick": "LAR +2.5",
         "line": 2.5,
         "price": -110,
-        "edge": 6.5
+        "edge": 6.5,
+        "result": "loss"
       },
       {
         "market": "moneyline",
@@ -6989,7 +6990,8 @@
         "pick": "LAR ML +111",
         "line": 111,
         "price": 111,
-        "edge": 16.3
+        "edge": 16.3,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -6997,10 +6999,18 @@
         "pick": "Under 43.5",
         "line": 43.5,
         "price": -110,
-        "edge": 6.1
+        "edge": 6.1,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 10,
+    "away_score": 17,
+    "actual_margin": -7,
+    "su_correct": false,
+    "brier": 0.383,
+    "margin_err": 11.0,
+    "total_err": 10.4
   },
   "401873098": {
     "id": "401873098",
