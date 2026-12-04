@@ -73634,6 +73634,319 @@
         ]
       },
       "settled": false
+    },
+    "401858318": {
+      "game_id": "401858318",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T17:00Z",
+      "locked_at": "2026-12-04T16:49:19+00:00",
+      "home": "MIA",
+      "away": "WAKE",
+      "home_full": "Miami Hurricanes",
+      "away_full": "Wake Forest Demon Deacons",
+      "line": {
+        "home_spread": -3.0,
+        "total": 57.5,
+        "home_ml": -162,
+        "away_ml": 136,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -1.6,
+        "proj_total": 63.3,
+        "proj_home_score": 30.9,
+        "proj_away_score": 32.4,
+        "home_win_prob": 0.4817
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "WAKE",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WAKE +3",
+          "lean": -4.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "WAKE",
+          "price": 136,
+          "stake": 100.0,
+          "pick": "WAKE ML +136"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WAKE",
+            "pick": "WAKE ML +136",
+            "line": 136,
+            "price": 136,
+            "ev": 0.223,
+            "edge": 11.2,
+            "kelly": 0.041,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WAKE",
+            "pick": "WAKE +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.184,
+            "edge": 4.6,
+            "kelly": 0.0507,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WAKE",
+            "pick": "WAKE ML +136",
+            "line": 136,
+            "price": 136,
+            "ev": 0.223,
+            "edge": 11.2,
+            "kelly": 0.041,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 39.76,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 57.5",
+            "line": 57.5,
+            "price": -110,
+            "ev": 0.217,
+            "edge": 5.8,
+            "kelly": 0.0596,
+            "confidence": "medium",
+            "book": null,
+            "stake": 57.8,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WAKE",
+            "pick": "WAKE +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.184,
+            "edge": 4.6,
+            "kelly": 0.0507,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 49.17,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401869536": {
+      "game_id": "401869536",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T17:00Z",
+      "locked_at": "2026-12-04T16:49:19+00:00",
+      "home": "BUFF",
+      "away": "TOL",
+      "home_full": "Buffalo Bulls",
+      "away_full": "Toledo Rockets",
+      "line": {
+        "home_spread": 7.5,
+        "total": 49.5,
+        "home_ml": 235,
+        "away_ml": -290,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -3.1,
+        "proj_total": 46.1,
+        "proj_home_score": 21.5,
+        "proj_away_score": 24.6,
+        "home_win_prob": 0.3963
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "BUFF",
+          "line": 7.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "BUFF +7.5",
+          "lean": 4.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "TOL",
+          "price": -290,
+          "stake": 100.0,
+          "pick": "TOL ML -290"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "BUFF",
+            "pick": "BUFF ML +235",
+            "line": 235,
+            "price": 235,
+            "ev": 0.328,
+            "edge": 11.0,
+            "kelly": 0.0349,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "BUFF",
+            "pick": "BUFF +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.175,
+            "edge": 4.4,
+            "kelly": 0.0481,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "BUFF",
+            "pick": "BUFF ML +235",
+            "line": 235,
+            "price": 235,
+            "ev": 0.328,
+            "edge": 11.0,
+            "kelly": 0.0349,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 33.85,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "BUFF",
+            "pick": "BUFF +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.175,
+            "edge": 4.4,
+            "kelly": 0.0481,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 46.65,
+            "bankroll_at_bet": 969.84
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 49.5",
+            "line": 49.5,
+            "price": -110,
+            "ev": 0.11,
+            "edge": 3.4,
+            "kelly": 0.0304,
+            "confidence": "low",
+            "book": null,
+            "stake": 29.48,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401869545": {
+      "game_id": "401869545",
+      "league": "cfb",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-05T21:00Z",
+      "locked_at": "2026-12-04T16:49:19+00:00",
+      "home": "UGA",
+      "away": "TEX",
+      "home_full": "Georgia Bulldogs",
+      "away_full": "Texas Longhorns",
+      "line": {
+        "home_spread": -7.5,
+        "total": 43.5,
+        "home_ml": -345,
+        "away_ml": 275,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 7.4,
+        "proj_total": 45.7,
+        "proj_home_score": 26.6,
+        "proj_away_score": 19.2,
+        "home_win_prob": 0.7242
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "TEX",
+          "line": 7.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TEX +7.5",
+          "lean": -0.1
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UGA",
+          "price": -345,
+          "stake": 100.0,
+          "pick": "UGA ML -345"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.056,
+            "edge": 2.2,
+            "kelly": 0.0153,
+            "confidence": "low",
+            "book": null,
+            "stake": 14.84,
+            "bankroll_at_bet": 969.84
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
