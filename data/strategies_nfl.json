@@ -18157,6 +18157,130 @@
         ]
       },
       "settled": false
+    },
+    "401873107": {
+      "game_id": "401873107",
+      "league": "nfl",
+      "season": 2026,
+      "week": 13,
+      "kickoff": "2026-12-07T01:20Z",
+      "locked_at": "2026-12-05T23:00:02+00:00",
+      "home": "PIT",
+      "away": "HOU",
+      "home_full": "Pittsburgh Steelers",
+      "away_full": "Houston Texans",
+      "line": {
+        "home_spread": 1.5,
+        "total": 36.5,
+        "home_ml": 112,
+        "away_ml": -131,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.8,
+        "proj_total": 41.6,
+        "proj_home_score": 21.7,
+        "proj_away_score": 19.9,
+        "home_win_prob": 0.5507
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "PIT",
+          "line": 1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "PIT +1.5",
+          "lean": 3.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "PIT",
+          "price": 112,
+          "stake": 100.0,
+          "pick": "PIT ML +112"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT +1.5",
+            "line": 1.5,
+            "price": -110,
+            "ev": 0.17,
+            "edge": 3.3,
+            "kelly": 0.0468,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT ML +112",
+            "line": 112,
+            "price": 112,
+            "ev": 0.167,
+            "edge": 9.7,
+            "kelly": 0.0374,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 36.5",
+            "line": 36.5,
+            "price": -110,
+            "ev": 0.236,
+            "edge": 5.1,
+            "kelly": 0.0648,
+            "confidence": "medium",
+            "book": null,
+            "stake": 302.7,
+            "bankroll_at_bet": 4671.26
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT +1.5",
+            "line": 1.5,
+            "price": -110,
+            "ev": 0.17,
+            "edge": 3.3,
+            "kelly": 0.0468,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 218.61,
+            "bankroll_at_bet": 4671.26
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT ML +112",
+            "line": 112,
+            "price": 112,
+            "ev": 0.167,
+            "edge": 9.7,
+            "kelly": 0.0374,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 174.71,
+            "bankroll_at_bet": 4671.26
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
