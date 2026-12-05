@@ -30620,10 +30620,18 @@
         "pick": "JXST +13.5",
         "line": 13.5,
         "price": -110,
-        "edge": 5.8
+        "edge": 5.8,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 17,
+    "away_score": 20,
+    "actual_margin": -3,
+    "su_correct": false,
+    "brier": 0.5503,
+    "margin_err": 10.7,
+    "total_err": 13.6
   },
   "401869546": {
     "id": "401869546",
@@ -30647,7 +30655,8 @@
         "pick": "GASO -3",
         "line": -3.0,
         "price": -110,
-        "edge": 5.7
+        "edge": 5.7,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -30655,10 +30664,18 @@
         "pick": "GASO ML -162",
         "line": -162,
         "price": -162,
-        "edge": 13.6
+        "edge": 13.6,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 41,
+    "away_score": 17,
+    "actual_margin": 24,
+    "su_correct": true,
+    "brier": 0.0731,
+    "margin_err": 15.3,
+    "total_err": 7.5
   },
   "401869533": {
     "id": "401869533",
@@ -30682,7 +30699,8 @@
         "pick": "Over 61.5",
         "line": 61.5,
         "price": -110,
-        "edge": 5.0
+        "edge": 5.0,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -30690,10 +30708,18 @@
         "pick": "TTU +2.5",
         "line": 2.5,
         "price": -110,
-        "edge": 1.7
+        "edge": 1.7,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 34,
+    "away_score": 33,
+    "actual_margin": 1,
+    "su_correct": true,
+    "brier": 0.2129,
+    "margin_err": 0.2,
+    "total_err": 0.5
   },
   "401869542": {
     "id": "401869542",
@@ -30717,10 +30743,18 @@
         "pick": "SDSU +16.5",
         "line": 16.5,
         "price": -110,
-        "edge": 4.8
+        "edge": 4.8,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 28,
+    "away_score": 17,
+    "actual_margin": 11,
+    "su_correct": true,
+    "brier": 0.0312,
+    "margin_err": 0.7,
+    "total_err": 13.0
   },
   "401874049": {
     "id": "401874049",
@@ -30744,7 +30778,8 @@
         "pick": "Over 39.5",
         "line": 39.5,
         "price": -110,
-        "edge": 4.8
+        "edge": 4.8,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -30752,7 +30787,8 @@
         "pick": "NDSU ML +220",
         "line": 220,
         "price": 220,
-        "edge": 5.8
+        "edge": 5.8,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -30760,10 +30796,18 @@
         "pick": "NDSU +7",
         "line": 7.0,
         "price": -110,
-        "edge": 2.9
+        "edge": 2.9,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 30,
+    "away_score": 27,
+    "actual_margin": 3,
+    "su_correct": true,
+    "brier": 0.128,
+    "margin_err": 1.1,
+    "total_err": 12.7
   },
   "401858318": {
     "id": "401858318",

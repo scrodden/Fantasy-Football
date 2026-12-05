@@ -73152,7 +73152,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "JXST +12.5",
-          "lean": -4.9
+          "lean": -4.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -73160,7 +73162,9 @@
           "team": "LIB",
           "price": -500,
           "stake": 100.0,
-          "pick": "LIB ML -500"
+          "pick": "LIB ML -500",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -73175,7 +73179,9 @@
             "kelly": 0.0173,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 380.0
           },
           {
             "market": "spread",
@@ -73189,7 +73195,9 @@
             "kelly": 0.0547,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -73206,7 +73214,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 16.78,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 63.76
           },
           {
             "market": "spread",
@@ -73221,11 +73231,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 53.05,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 48.23
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 17,
+      "away_score": 20
     },
     "401869546": {
       "game_id": "401869546",
@@ -73261,7 +73275,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "GASO -3",
-          "lean": 5.7
+          "lean": 5.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -73269,7 +73285,9 @@
           "team": "GASO",
           "price": -162,
           "stake": 100.0,
-          "pick": "GASO ML -162"
+          "pick": "GASO ML -162",
+          "result": "win",
+          "pnl": 61.73
         },
         "value": [
           {
@@ -73284,7 +73302,9 @@
             "kelly": 0.0652,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           },
           {
             "market": "moneyline",
@@ -73298,7 +73318,9 @@
             "kelly": 0.073,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 61.73
           }
         ],
         "bankroll": [
@@ -73315,7 +73337,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 63.23,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 57.48
           },
           {
             "market": "moneyline",
@@ -73330,11 +73354,15 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 70.8,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 43.7
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 41,
+      "away_score": 17
     },
     "401869533": {
       "game_id": "401869533",
@@ -73370,7 +73398,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TTU +2.5",
-          "lean": -1.7
+          "lean": -1.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -73378,7 +73408,9 @@
           "team": "UTAH",
           "price": -135,
           "stake": 100.0,
-          "pick": "UTAH ML -135"
+          "pick": "UTAH ML -135",
+          "result": "win",
+          "pnl": 74.07
         },
         "value": [
           {
@@ -73393,7 +73425,9 @@
             "kelly": 0.0112,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -73410,7 +73444,9 @@
             "confidence": "medium",
             "book": null,
             "stake": 48.49,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 44.08
           },
           {
             "market": "spread",
@@ -73425,11 +73461,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 10.86,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 9.87
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 33
     },
     "401869542": {
       "game_id": "401869542",
@@ -73465,7 +73505,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "SDSU +17.5",
-          "lean": -5.6
+          "lean": -5.6,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -73473,7 +73515,9 @@
           "team": "BOIS",
           "price": -800,
           "stake": 100.0,
-          "pick": "BOIS ML -800"
+          "pick": "BOIS ML -800",
+          "result": "win",
+          "pnl": 12.5
         },
         "value": [
           {
@@ -73488,7 +73532,9 @@
             "kelly": 0.0639,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -73505,11 +73551,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 61.97,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 56.34
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 28,
+      "away_score": 17
     },
     "401874049": {
       "game_id": "401874049",
@@ -73545,7 +73595,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "NDSU +9.5",
-          "lean": -5.0
+          "lean": -5.0,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -73553,7 +73605,9 @@
           "team": "UNM",
           "price": -355,
           "stake": 100.0,
-          "pick": "UNM ML -355"
+          "pick": "UNM ML -355",
+          "result": "win",
+          "pnl": 28.17
         },
         "value": [
           {
@@ -73568,7 +73622,9 @@
             "kelly": 0.0266,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -73582,7 +73638,9 @@
             "kelly": 0.056,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -73599,7 +73657,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 25.8,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "loss",
+            "pnl": -25.8
           },
           {
             "market": "spread",
@@ -73614,7 +73674,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 54.31,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 49.37
           },
           {
             "market": "total",
@@ -73629,11 +73691,15 @@
             "confidence": "low",
             "book": null,
             "stake": 46.16,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 41.96
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 30,
+      "away_score": 27
     },
     "401858318": {
       "game_id": "401858318",
