@@ -458,11 +458,11 @@
       "last_date": "2026-11-27T01:00Z"
     },
     "61": {
-      "rating": 2075.3971794175927,
+      "rating": 2106.634335621295,
       "name": "Georgia",
       "abbr": "UGA",
-      "gp": 12,
-      "last_date": "2026-11-28T20:30Z"
+      "gp": 13,
+      "last_date": "2026-12-05T21:00Z"
     },
     "228": {
       "rating": 1713.073365738697,
@@ -654,11 +654,11 @@
       "last_date": "2026-11-27T17:00Z"
     },
     "251": {
-      "rating": 1986.5087183949186,
+      "rating": 1955.2715621912162,
       "name": "Texas",
       "abbr": "TEX",
-      "gp": 12,
-      "last_date": "2026-11-28T00:30Z"
+      "gp": 13,
+      "last_date": "2026-12-05T21:00Z"
     },
     "36": {
       "rating": 1281.3055214348685,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-05T17:00Z",
+    "last_game_date": "2026-12-05T21:00Z",
     "season": 2026,
-    "n_games": 2804,
+    "n_games": 2805,
     "signals": {
       "weather": true,
       "travel": true,

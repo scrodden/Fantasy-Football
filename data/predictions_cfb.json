@@ -30937,10 +30937,18 @@
         "pick": "TEX +9.5",
         "line": 9.5,
         "price": -110,
-        "edge": 1.8
+        "edge": 1.8,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 34,
+    "away_score": 17,
+    "actual_margin": 17,
+    "su_correct": true,
+    "brier": 0.0728,
+    "margin_err": 9.3,
+    "total_err": 5.1
   },
   "401869534": {
     "id": "401869534",

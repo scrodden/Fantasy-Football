@@ -74015,7 +74015,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TEX +7.5",
-          "lean": -0.1
+          "lean": -0.1,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -74023,7 +74025,9 @@
           "team": "UGA",
           "price": -345,
           "stake": 100.0,
-          "pick": "UGA ML -345"
+          "pick": "UGA ML -345",
+          "result": "win",
+          "pnl": 28.99
         },
         "value": [],
         "bankroll": [
@@ -74040,11 +74044,15 @@
             "confidence": "low",
             "book": null,
             "stake": 14.84,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 13.49
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 17
     },
     "401869534": {
       "game_id": "401869534",
