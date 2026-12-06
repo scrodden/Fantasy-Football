@@ -30972,10 +30972,18 @@
         "pick": "UCLA +13.5",
         "line": 13.5,
         "price": -110,
-        "edge": 2.2
+        "edge": 2.2,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 31,
+    "away_score": 21,
+    "actual_margin": 10,
+    "su_correct": false,
+    "brier": 0.6408,
+    "margin_err": 21.3,
+    "total_err": 11.7
   },
   "401869532": {
     "id": "401869532",
@@ -30999,7 +31007,8 @@
         "pick": "Over 53.5",
         "line": 53.5,
         "price": -110,
-        "edge": 8.9
+        "edge": 8.9,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -31007,9 +31016,17 @@
         "pick": "UNT ML +245",
         "line": 245,
         "price": 245,
-        "edge": 2.6
+        "edge": 2.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 39,
+    "away_score": 38,
+    "actual_margin": 1,
+    "su_correct": true,
+    "brier": 0.0922,
+    "margin_err": 5.2,
+    "total_err": 14.6
   }
 }

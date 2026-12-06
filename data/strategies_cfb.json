@@ -74088,7 +74088,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UCLA +14",
-          "lean": -2.6
+          "lean": -2.6,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74096,7 +74098,9 @@
           "team": "IU",
           "price": -650,
           "stake": 100.0,
-          "pick": "IU ML -650"
+          "pick": "IU ML -650",
+          "result": "win",
+          "pnl": 15.38
         },
         "value": [
           {
@@ -74111,7 +74115,9 @@
             "kelly": 0.0236,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -74128,11 +74134,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 22.89,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 20.81
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 31,
+      "away_score": 21
     },
     "401869532": {
       "game_id": "401869532",
@@ -74168,7 +74178,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UTSA -4.5",
-          "lean": 1.3
+          "lean": 1.3,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -74176,7 +74188,9 @@
           "team": "UTSA",
           "price": -205,
           "stake": 100.0,
-          "pick": "UTSA ML -205"
+          "pick": "UTSA ML -205",
+          "result": "win",
+          "pnl": 48.78
         },
         "value": [],
         "bankroll": [
@@ -74193,11 +74207,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 54.31,
-            "bankroll_at_bet": 969.84
+            "bankroll_at_bet": 969.84,
+            "result": "win",
+            "pnl": 49.37
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 39,
+      "away_score": 38
     }
   }
 }
