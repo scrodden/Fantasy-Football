@@ -45,11 +45,11 @@
       "last_date": "2026-12-06T18:00Z"
     },
     "23": {
-      "rating": 1535.7754480272883,
+      "rating": 1546.417156854424,
       "name": "Steelers",
       "abbr": "PIT",
-      "gp": 12,
-      "last_date": "2026-11-27T20:00Z"
+      "gp": 13,
+      "last_date": "2026-12-07T01:20Z"
     },
     "2": {
       "rating": 1702.4070966356055,
@@ -101,11 +101,11 @@
       "last_date": "2026-11-29T18:00Z"
     },
     "34": {
-      "rating": 1538.519787356989,
+      "rating": 1527.8780785298532,
       "name": "Texans",
       "abbr": "HOU",
-      "gp": 12,
-      "last_date": "2026-11-29T18:00Z"
+      "gp": 13,
+      "last_date": "2026-12-07T01:20Z"
     },
     "15": {
       "rating": 1304.4798574322158,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-06T21:25Z",
+    "last_game_date": "2026-12-07T01:20Z",
     "season": 2026,
-    "n_games": 786,
+    "n_games": 787,
     "signals": {
       "weather": true,
       "travel": true,

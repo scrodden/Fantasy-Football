@@ -31028,5 +31028,40 @@
     "brier": 0.0922,
     "margin_err": 5.2,
     "total_err": 14.6
+  },
+  "401862844": {
+    "id": "401862844",
+    "league": "cfb",
+    "date": "2026-12-12T20:00Z",
+    "home": "ARMY",
+    "away": "NAVY",
+    "proj_margin": -0.4,
+    "proj_total": 51.9,
+    "home_win_prob": 0.501,
+    "market": {
+      "home_spread": -1.5,
+      "total": 37.5,
+      "home_ml": -118,
+      "away_ml": -102
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 37.25",
+        "line": 37.25,
+        "price": -110,
+        "edge": 14.6
+      },
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "NAVY +1.5",
+        "line": 1.5,
+        "price": -110,
+        "edge": 1.6
+      }
+    ],
+    "settled": false
   }
 }
