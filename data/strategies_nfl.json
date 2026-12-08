@@ -18448,7 +18448,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "DAL +7",
-          "lean": -1.6
+          "lean": -1.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -18456,7 +18458,9 @@
           "team": "SEA",
           "price": -329,
           "stake": 100.0,
-          "pick": "SEA ML -329"
+          "pick": "SEA ML -329",
+          "result": "win",
+          "pnl": 30.4
         },
         "value": [
           {
@@ -18471,7 +18475,9 @@
             "kelly": 0.0134,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -18485,7 +18491,9 @@
             "kelly": 0.0165,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -18502,7 +18510,9 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 62.59,
-            "bankroll_at_bet": 4671.26
+            "bankroll_at_bet": 4671.26,
+            "result": "loss",
+            "pnl": -62.59
           },
           {
             "market": "spread",
@@ -18517,11 +18527,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 77.08,
-            "bankroll_at_bet": 4671.26
+            "bankroll_at_bet": 4671.26,
+            "result": "loss",
+            "pnl": -77.08
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 36,
+      "away_score": 10
     }
   }
 }

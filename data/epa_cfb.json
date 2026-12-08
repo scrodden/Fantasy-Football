@@ -696,16 +696,5 @@
       }
     }
   },
-  "id_to_name": {
-    "2084": "Buffalo",
-    "2649": "Toledo",
-    "61": "Georgia",
-    "251": "Texas",
-    "84": "Indiana",
-    "26": "UCLA",
-    "2390": "Miami",
-    "154": "Wake Forest",
-    "2636": "UTSA",
-    "249": "North Texas"
-  }
+  "id_to_name": {}
 }
