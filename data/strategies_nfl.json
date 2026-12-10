@@ -18536,6 +18536,130 @@
       "settled": true,
       "home_score": 36,
       "away_score": 10
+    },
+    "401873109": {
+      "game_id": "401873109",
+      "league": "nfl",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-11T01:15Z",
+      "locked_at": "2026-12-10T06:41:17+00:00",
+      "home": "NE",
+      "away": "MIN",
+      "home_full": "New England Patriots",
+      "away_full": "Minnesota Vikings",
+      "line": {
+        "home_spread": 4.5,
+        "total": 39.5,
+        "home_ml": 189,
+        "away_ml": -228,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 0.3,
+        "proj_total": 37.5,
+        "proj_home_score": 18.9,
+        "proj_away_score": 18.6,
+        "home_win_prob": 0.4929
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "NE",
+          "line": 4.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "NE +4.5",
+          "lean": 4.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "NE",
+          "price": 189,
+          "stake": 100.0,
+          "pick": "NE ML +189"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "NE",
+            "pick": "NE ML +189",
+            "line": 189,
+            "price": 189,
+            "ev": 0.424,
+            "edge": 16.1,
+            "kelly": 0.0561,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "NE",
+            "pick": "NE +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.263,
+            "edge": 4.8,
+            "kelly": 0.0724,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "NE",
+            "pick": "NE ML +189",
+            "line": 189,
+            "price": 189,
+            "ev": 0.424,
+            "edge": 16.1,
+            "kelly": 0.0561,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 321.35,
+            "bankroll_at_bet": 5728.14
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "NE",
+            "pick": "NE +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.263,
+            "edge": 4.8,
+            "kelly": 0.0724,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 414.72,
+            "bankroll_at_bet": 5728.14
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 39.5",
+            "line": 39.5,
+            "price": -110,
+            "ev": 0.067,
+            "edge": 2.0,
+            "kelly": 0.0184,
+            "confidence": "low",
+            "book": null,
+            "stake": 105.4,
+            "bankroll_at_bet": 5728.14
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
