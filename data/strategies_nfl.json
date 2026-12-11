@@ -18571,7 +18571,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "NE +4.5",
-          "lean": 4.8
+          "lean": 4.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -18579,7 +18581,9 @@
           "team": "NE",
           "price": 189,
           "stake": 100.0,
-          "pick": "NE ML +189"
+          "pick": "NE ML +189",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -18594,7 +18598,9 @@
             "kelly": 0.0561,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -18608,7 +18614,9 @@
             "kelly": 0.0724,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -18625,7 +18633,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 321.35,
-            "bankroll_at_bet": 5728.14
+            "bankroll_at_bet": 5728.14,
+            "result": "loss",
+            "pnl": -321.35
           },
           {
             "market": "spread",
@@ -18640,7 +18650,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 414.72,
-            "bankroll_at_bet": 5728.14
+            "bankroll_at_bet": 5728.14,
+            "result": "win",
+            "pnl": 377.02
           },
           {
             "market": "total",
@@ -18655,11 +18667,15 @@
             "confidence": "low",
             "book": null,
             "stake": 105.4,
-            "bankroll_at_bet": 5728.14
+            "bankroll_at_bet": 5728.14,
+            "result": "win",
+            "pnl": 95.82
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 9,
+      "away_score": 10
     }
   }
 }

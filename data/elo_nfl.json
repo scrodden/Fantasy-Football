@@ -87,11 +87,11 @@
       "last_date": "2026-12-06T18:00Z"
     },
     "17": {
-      "rating": 1573.1196747243303,
+      "rating": 1566.634371173717,
       "name": "Patriots",
       "abbr": "NE",
-      "gp": 13,
-      "last_date": "2026-12-06T21:25Z"
+      "gp": 14,
+      "last_date": "2026-12-11T01:15Z"
     },
     "11": {
       "rating": 1356.0015825511505,
@@ -143,11 +143,11 @@
       "last_date": "2026-12-06T18:00Z"
     },
     "16": {
-      "rating": 1609.3003996245077,
+      "rating": 1615.785703175121,
       "name": "Vikings",
       "abbr": "MIN",
-      "gp": 14,
-      "last_date": "2026-12-06T21:25Z"
+      "gp": 15,
+      "last_date": "2026-12-11T01:15Z"
     },
     "24": {
       "rating": 1335.9399435481205,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-08T01:15Z",
+    "last_game_date": "2026-12-11T01:15Z",
     "season": 2026,
-    "n_games": 788,
+    "n_games": 789,
     "signals": {
       "weather": true,
       "travel": true,

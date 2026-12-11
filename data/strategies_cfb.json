@@ -74216,6 +74216,130 @@
       "settled": true,
       "home_score": 39,
       "away_score": 38
+    },
+    "401862844": {
+      "game_id": "401862844",
+      "league": "cfb",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-12T20:00Z",
+      "locked_at": "2026-12-11T14:34:27+00:00",
+      "home": "ARMY",
+      "away": "NAVY",
+      "home_full": "Army Black Knights",
+      "away_full": "Navy Midshipmen",
+      "line": {
+        "home_spread": 3.0,
+        "total": 36.5,
+        "home_ml": 124,
+        "away_ml": -148,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -1.1,
+        "proj_total": 51.7,
+        "proj_home_score": 25.3,
+        "proj_away_score": 26.4,
+        "home_win_prob": 0.4702
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "ARMY",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "ARMY +3",
+          "lean": 1.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "NAVY",
+          "price": -148,
+          "stake": 100.0,
+          "pick": "NAVY ML -148"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ARMY",
+            "pick": "ARMY ML +124",
+            "line": 124,
+            "price": 124,
+            "ev": 0.053,
+            "edge": 4.2,
+            "kelly": 0.0107,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ARMY",
+            "pick": "ARMY +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.051,
+            "edge": 1.9,
+            "kelly": 0.014,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 36.5",
+            "line": 36.5,
+            "price": -110,
+            "ev": 0.568,
+            "edge": 15.2,
+            "kelly": 0.1563,
+            "confidence": "high",
+            "book": null,
+            "stake": 254.64,
+            "bankroll_at_bet": 1629.18
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ARMY",
+            "pick": "ARMY ML +124",
+            "line": 124,
+            "price": 124,
+            "ev": 0.053,
+            "edge": 4.2,
+            "kelly": 0.0107,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 17.43,
+            "bankroll_at_bet": 1629.18
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ARMY",
+            "pick": "ARMY +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.051,
+            "edge": 1.9,
+            "kelly": 0.014,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 22.81,
+            "bankroll_at_bet": 1629.18
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

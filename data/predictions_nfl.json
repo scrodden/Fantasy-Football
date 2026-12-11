@@ -7569,7 +7569,8 @@
         "pick": "NE ML +203",
         "line": 203,
         "price": 203,
-        "edge": 17.1
+        "edge": 17.1,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -7577,7 +7578,8 @@
         "pick": "NE +5.5",
         "line": 5.5,
         "price": -110,
-        "edge": 5.7
+        "edge": 5.7,
+        "result": "win"
       },
       {
         "market": "total",
@@ -7585,10 +7587,18 @@
         "pick": "Under 39.5",
         "line": 39.5,
         "price": -110,
-        "edge": 2.0
+        "edge": 2.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 9,
+    "away_score": 10,
+    "actual_margin": -1,
+    "su_correct": false,
+    "brier": 0.2384,
+    "margin_err": 1.2,
+    "total_err": 18.5
   },
   "401873119": {
     "id": "401873119",
