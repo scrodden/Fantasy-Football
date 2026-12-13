@@ -31051,7 +31051,8 @@
         "pick": "Over 37.25",
         "line": 37.25,
         "price": -110,
-        "edge": 14.6
+        "edge": 14.6,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -31059,9 +31060,17 @@
         "pick": "NAVY +1.5",
         "line": 1.5,
         "price": -110,
-        "edge": 1.6
+        "edge": 1.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 27,
+    "away_score": 24,
+    "actual_margin": 3,
+    "su_correct": false,
+    "brier": 0.249,
+    "margin_err": 3.4,
+    "total_err": 0.9
   }
 }

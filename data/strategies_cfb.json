@@ -74251,7 +74251,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ARMY +3",
-          "lean": 1.9
+          "lean": 1.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74259,7 +74261,9 @@
           "team": "NAVY",
           "price": -148,
           "stake": 100.0,
-          "pick": "NAVY ML -148"
+          "pick": "NAVY ML -148",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -74274,7 +74278,9 @@
             "kelly": 0.0107,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 124.0
           },
           {
             "market": "spread",
@@ -74288,7 +74294,9 @@
             "kelly": 0.014,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -74305,7 +74313,9 @@
             "confidence": "high",
             "book": null,
             "stake": 254.64,
-            "bankroll_at_bet": 1629.18
+            "bankroll_at_bet": 1629.18,
+            "result": "win",
+            "pnl": 231.49
           },
           {
             "market": "moneyline",
@@ -74320,7 +74330,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 17.43,
-            "bankroll_at_bet": 1629.18
+            "bankroll_at_bet": 1629.18,
+            "result": "win",
+            "pnl": 21.61
           },
           {
             "market": "spread",
@@ -74335,11 +74347,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 22.81,
-            "bankroll_at_bet": 1629.18
+            "bankroll_at_bet": 1629.18,
+            "result": "win",
+            "pnl": 20.74
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 27,
+      "away_score": 24
     }
   }
 }
