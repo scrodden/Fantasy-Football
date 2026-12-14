@@ -31,11 +31,11 @@
       "last_date": "2026-12-13T18:00Z"
     },
     "9": {
-      "rating": 1561.8864159057475,
+      "rating": 1553.028399397656,
       "name": "Packers",
       "abbr": "GB",
-      "gp": 13,
-      "last_date": "2026-12-06T18:00Z"
+      "gp": 14,
+      "last_date": "2026-12-14T01:20Z"
     },
     "1": {
       "rating": 1398.7456516701106,
@@ -52,11 +52,11 @@
       "last_date": "2026-12-07T01:20Z"
     },
     "2": {
-      "rating": 1702.4070966356055,
+      "rating": 1711.2651131436971,
       "name": "Bills",
       "abbr": "BUF",
-      "gp": 14,
-      "last_date": "2026-12-06T21:25Z"
+      "gp": 15,
+      "last_date": "2026-12-14T01:20Z"
     },
     "22": {
       "rating": 1337.9397802095204,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-13T21:25Z",
+    "last_game_date": "2026-12-14T01:20Z",
     "season": 2026,
-    "n_games": 801,
+    "n_games": 802,
     "signals": {
       "weather": true,
       "travel": true,

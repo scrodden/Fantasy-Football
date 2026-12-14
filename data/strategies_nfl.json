@@ -19886,7 +19886,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BUF -2.5",
-          "lean": -1.0
+          "lean": -1.0,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -19894,7 +19896,9 @@
           "team": "BUF",
           "price": -145,
           "stake": 100.0,
-          "pick": "BUF ML -145"
+          "pick": "BUF ML -145",
+          "result": "win",
+          "pnl": 68.97
         },
         "value": [
           {
@@ -19909,7 +19913,9 @@
             "kelly": 0.0146,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 68.97
           }
         ],
         "bankroll": [
@@ -19926,11 +19932,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 85.84,
-            "bankroll_at_bet": 5879.63
+            "bankroll_at_bet": 5879.63,
+            "result": "win",
+            "pnl": 59.2
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 37,
+      "away_score": 40
     },
     "401873123": {
       "game_id": "401873123",

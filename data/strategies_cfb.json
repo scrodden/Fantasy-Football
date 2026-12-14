@@ -74356,6 +74356,180 @@
       "settled": true,
       "home_score": 27,
       "away_score": 24
+    },
+    "401874403": {
+      "game_id": "401874403",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-15T22:30Z",
+      "locked_at": "2026-12-14T22:14:47+00:00",
+      "home": "TLSA",
+      "away": "KENN",
+      "home_full": "Tulsa Golden Hurricane",
+      "away_full": "Kennesaw State Owls",
+      "line": {
+        "home_spread": -5.5,
+        "total": 53.5,
+        "home_ml": -230,
+        "away_ml": 190,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 6.9,
+        "proj_total": 57.4,
+        "proj_home_score": 32.2,
+        "proj_away_score": 25.2,
+        "home_win_prob": 0.7032
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "TLSA",
+          "line": -5.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TLSA -5.5",
+          "lean": 1.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "TLSA",
+          "price": -230,
+          "stake": 100.0,
+          "pick": "TLSA ML -230"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 53.5",
+            "line": 53.5,
+            "price": -110,
+            "ev": 0.133,
+            "edge": 3.9,
+            "kelly": 0.0365,
+            "confidence": "low",
+            "book": null,
+            "stake": 69.46,
+            "bankroll_at_bet": 1903.02
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874404": {
+      "game_id": "401874404",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-16T02:00Z",
+      "locked_at": "2026-12-14T22:14:47+00:00",
+      "home": "UNT",
+      "away": "BUFF",
+      "home_full": "North Texas Mean Green",
+      "away_full": "Buffalo Bulls",
+      "line": {
+        "home_spread": -12.5,
+        "total": 56.5,
+        "home_ml": -440,
+        "away_ml": 340,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 0.9,
+        "proj_total": 56.9,
+        "proj_home_score": 28.9,
+        "proj_away_score": 28.0,
+        "home_win_prob": 0.5751
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "BUFF",
+          "line": 12.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "BUFF +12.5",
+          "lean": -11.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UNT",
+          "price": -440,
+          "stake": 100.0,
+          "pick": "UNT ML -440"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "BUFF",
+            "pick": "BUFF ML +340",
+            "line": 340,
+            "price": 340,
+            "ev": 0.87,
+            "edge": 20.7,
+            "kelly": 0.0639,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BUFF",
+            "pick": "BUFF +12.5",
+            "line": 12.5,
+            "price": -110,
+            "ev": 0.49,
+            "edge": 11.6,
+            "kelly": 0.1347,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "BUFF",
+            "pick": "BUFF ML +340",
+            "line": 340,
+            "price": 340,
+            "ev": 0.87,
+            "edge": 20.7,
+            "kelly": 0.0639,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 121.6,
+            "bankroll_at_bet": 1903.02
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BUFF",
+            "pick": "BUFF +12.5",
+            "line": 12.5,
+            "price": -110,
+            "ev": 0.49,
+            "edge": 11.6,
+            "kelly": 0.1347,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 256.34,
+            "bankroll_at_bet": 1903.02
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

@@ -8103,10 +8103,18 @@
         "pick": "BUF ML -149",
         "line": -149,
         "price": -149,
-        "edge": 4.2
+        "edge": 4.2,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 37,
+    "away_score": 40,
+    "actual_margin": -3,
+    "su_correct": true,
+    "brier": 0.1471,
+    "margin_err": 0.5,
+    "total_err": 28.3
   },
   "401873123": {
     "id": "401873123",
