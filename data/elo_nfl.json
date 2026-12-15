@@ -45,11 +45,11 @@
       "last_date": "2026-12-13T18:00Z"
     },
     "23": {
-      "rating": 1546.417156854424,
+      "rating": 1527.423959253435,
       "name": "Steelers",
       "abbr": "PIT",
-      "gp": 13,
-      "last_date": "2026-12-07T01:20Z"
+      "gp": 14,
+      "last_date": "2026-12-15T01:15Z"
     },
     "2": {
       "rating": 1711.2651131436971,
@@ -115,11 +115,11 @@
       "last_date": "2026-12-13T18:00Z"
     },
     "30": {
-      "rating": 1588.6011575792772,
+      "rating": 1607.5943551802663,
       "name": "Jaguars",
       "abbr": "JAX",
-      "gp": 14,
-      "last_date": "2026-12-06T18:00Z"
+      "gp": 15,
+      "last_date": "2026-12-15T01:15Z"
     },
     "18": {
       "rating": 1351.514459981267,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-14T01:20Z",
+    "last_game_date": "2026-12-15T01:15Z",
     "season": 2026,
-    "n_games": 802,
+    "n_games": 803,
     "signals": {
       "weather": true,
       "travel": true,

@@ -19976,7 +19976,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "PIT +6.5",
-          "lean": -2.1
+          "lean": -2.1,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -19984,7 +19986,9 @@
           "team": "JAX",
           "price": -290,
           "stake": 100.0,
-          "pick": "JAX ML -290"
+          "pick": "JAX ML -290",
+          "result": "win",
+          "pnl": 34.48
         },
         "value": [
           {
@@ -19999,7 +20003,9 @@
             "kelly": 0.0172,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -20013,7 +20019,9 @@
             "kelly": 0.0255,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -20030,7 +20038,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 101.13,
-            "bankroll_at_bet": 5879.63
+            "bankroll_at_bet": 5879.63,
+            "result": "loss",
+            "pnl": -101.13
           },
           {
             "market": "spread",
@@ -20045,11 +20055,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 149.93,
-            "bankroll_at_bet": 5879.63
+            "bankroll_at_bet": 5879.63,
+            "result": "loss",
+            "pnl": -149.93
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 27,
+      "away_score": 9
     }
   }
 }
