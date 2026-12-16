@@ -74391,7 +74391,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TLSA -5.5",
-          "lean": 1.4
+          "lean": 1.4,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74399,7 +74401,9 @@
           "team": "TLSA",
           "price": -230,
           "stake": 100.0,
-          "pick": "TLSA ML -230"
+          "pick": "TLSA ML -230",
+          "result": "win",
+          "pnl": 43.48
         },
         "value": [],
         "bankroll": [
@@ -74416,11 +74420,15 @@
             "confidence": "low",
             "book": null,
             "stake": 69.46,
-            "bankroll_at_bet": 1903.02
+            "bankroll_at_bet": 1903.02,
+            "result": "loss",
+            "pnl": -69.46
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 29,
+      "away_score": 23
     },
     "401874404": {
       "game_id": "401874404",
@@ -74456,7 +74464,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BUFF +12.5",
-          "lean": -11.6
+          "lean": -11.6,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74464,7 +74474,9 @@
           "team": "UNT",
           "price": -440,
           "stake": 100.0,
-          "pick": "UNT ML -440"
+          "pick": "UNT ML -440",
+          "result": "win",
+          "pnl": 22.73
         },
         "value": [
           {
@@ -74479,7 +74491,9 @@
             "kelly": 0.0639,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -74493,7 +74507,9 @@
             "kelly": 0.1347,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -74510,7 +74526,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 121.6,
-            "bankroll_at_bet": 1903.02
+            "bankroll_at_bet": 1903.02,
+            "result": "loss",
+            "pnl": -121.6
           },
           {
             "market": "spread",
@@ -74525,6 +74543,119 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 256.34,
+            "bankroll_at_bet": 1903.02,
+            "result": "win",
+            "pnl": 233.04
+          }
+        ]
+      },
+      "settled": true,
+      "home_score": 44,
+      "away_score": 35
+    },
+    "401932016": {
+      "game_id": "401932016",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-17T00:30Z",
+      "locked_at": "2026-12-16T07:59:53+00:00",
+      "home": "FRES",
+      "away": "USA",
+      "home_full": "Fresno State Bulldogs",
+      "away_full": "South Alabama Jaguars",
+      "line": {
+        "home_spread": -4.0,
+        "total": 55.5,
+        "home_ml": -175,
+        "away_ml": 145,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -0.5,
+        "proj_total": 54.9,
+        "proj_home_score": 27.2,
+        "proj_away_score": 27.7,
+        "home_win_prob": 0.5119
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "USA",
+          "line": 4.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "USA +4",
+          "lean": -4.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "USA",
+          "price": 145,
+          "stake": 100.0,
+          "pick": "USA ML +145"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "USA",
+            "pick": "USA ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.196,
+            "edge": 9.7,
+            "kelly": 0.0338,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "USA",
+            "pick": "USA +4",
+            "line": 4.0,
+            "price": -110,
+            "ev": 0.18,
+            "edge": 4.5,
+            "kelly": 0.0494,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "USA",
+            "pick": "USA ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.196,
+            "edge": 9.7,
+            "kelly": 0.0338,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 64.32,
+            "bankroll_at_bet": 1903.02
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "USA",
+            "pick": "USA +4",
+            "line": 4.0,
+            "price": -110,
+            "ev": 0.18,
+            "edge": 4.5,
+            "kelly": 0.0494,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 94.01,
             "bankroll_at_bet": 1903.02
           }
         ]

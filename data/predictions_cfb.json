@@ -31095,10 +31095,18 @@
         "pick": "Over 53.5",
         "line": 53.5,
         "price": -110,
-        "edge": 3.9
+        "edge": 3.9,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 29,
+    "away_score": 23,
+    "actual_margin": 6,
+    "su_correct": true,
+    "brier": 0.0847,
+    "margin_err": 1.1,
+    "total_err": 5.4
   },
   "401874404": {
     "id": "401874404",
@@ -31122,7 +31130,8 @@
         "pick": "BUFF ML +340",
         "line": 340,
         "price": 340,
-        "edge": 21.1
+        "edge": 21.1,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31130,10 +31139,18 @@
         "pick": "BUFF +11.5",
         "line": 11.5,
         "price": -110,
-        "edge": 10.7
+        "edge": 10.7,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 44,
+    "away_score": 35,
+    "actual_margin": 9,
+    "su_correct": true,
+    "brier": 0.1839,
+    "margin_err": 8.2,
+    "total_err": 21.9
   },
   "401932016": {
     "id": "401932016",
