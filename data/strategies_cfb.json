@@ -74833,6 +74833,55 @@
         "bankroll": []
       },
       "settled": false
+    },
+    "401874295": {
+      "game_id": "401874295",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-19T01:00Z",
+      "locked_at": "2026-12-17T19:41:16+00:00",
+      "home": "BYU",
+      "away": "IU",
+      "home_full": "BYU Cougars",
+      "away_full": "Indiana Hoosiers",
+      "line": {
+        "home_spread": 1.5,
+        "total": 43.5,
+        "home_ml": -102,
+        "away_ml": -118,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -1.1,
+        "proj_total": 43.7,
+        "proj_home_score": 21.3,
+        "proj_away_score": 22.4,
+        "home_win_prob": 0.4773
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "BYU",
+          "line": 1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "BYU +1.5",
+          "lean": 0.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "IU",
+          "price": -118,
+          "stake": 100.0,
+          "pick": "IU ML -118"
+        },
+        "value": [],
+        "bankroll": []
+      },
+      "settled": false
     }
   }
 }
