@@ -74675,6 +74675,164 @@
       "settled": true,
       "home_score": 38,
       "away_score": 7
+    },
+    "401874405": {
+      "game_id": "401874405",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-18T16:00Z",
+      "locked_at": "2026-12-17T14:15:54+00:00",
+      "home": "FAU",
+      "away": "CONN",
+      "home_full": "Florida Atlantic Owls",
+      "away_full": "UConn Huskies",
+      "line": {
+        "home_spread": 2.5,
+        "total": 68.5,
+        "home_ml": 110,
+        "away_ml": -130,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 5.3,
+        "proj_total": 69.5,
+        "proj_home_score": 37.4,
+        "proj_away_score": 32.1,
+        "home_win_prob": 0.6346
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "FAU",
+          "line": 2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "FAU +2.5",
+          "lean": 7.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "FAU",
+          "price": 110,
+          "stake": 100.0,
+          "pick": "FAU ML +110"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "FAU",
+            "pick": "FAU +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.333,
+            "edge": 7.8,
+            "kelly": 0.0917,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "FAU",
+            "pick": "FAU ML +110",
+            "line": 110,
+            "price": 110,
+            "ev": 0.333,
+            "edge": 17.7,
+            "kelly": 0.0756,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "FAU",
+            "pick": "FAU +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.333,
+            "edge": 7.8,
+            "kelly": 0.0917,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 163.84,
+            "bankroll_at_bet": 1786.67
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "FAU",
+            "pick": "FAU ML +110",
+            "line": 110,
+            "price": 110,
+            "ev": 0.333,
+            "edge": 17.7,
+            "kelly": 0.0756,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 135.07,
+            "bankroll_at_bet": 1786.67
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874406": {
+      "game_id": "401874406",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-18T19:30Z",
+      "locked_at": "2026-12-17T14:15:54+00:00",
+      "home": "ALA",
+      "away": "CIN",
+      "home_full": "Alabama Crimson Tide",
+      "away_full": "Cincinnati Bearcats",
+      "line": {
+        "home_spread": -16.5,
+        "total": 54.5,
+        "home_ml": -650,
+        "away_ml": 470,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 16.3,
+        "proj_total": 54.6,
+        "proj_home_score": 35.5,
+        "proj_away_score": 19.1,
+        "home_win_prob": 0.8849
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "CIN",
+          "line": 16.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CIN +16.5",
+          "lean": -0.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "ALA",
+          "price": -650,
+          "stake": 100.0,
+          "pick": "ALA ML -650"
+        },
+        "value": [],
+        "bankroll": []
+      },
+      "settled": false
     }
   }
 }
