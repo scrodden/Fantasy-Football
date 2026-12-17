@@ -20064,6 +20064,86 @@
       "settled": true,
       "home_score": 27,
       "away_score": 9
+    },
+    "401873124": {
+      "game_id": "401873124",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-18T01:15Z",
+      "locked_at": "2026-12-17T00:49:20+00:00",
+      "home": "LAC",
+      "away": "SF",
+      "home_full": "Los Angeles Chargers",
+      "away_full": "San Francisco 49ers",
+      "line": {
+        "home_spread": 10.5,
+        "total": 50.5,
+        "home_ml": 483,
+        "away_ml": -660,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": -12.1,
+        "proj_total": 50.2,
+        "proj_home_score": 19.0,
+        "proj_away_score": 31.1,
+        "home_win_prob": 0.1488
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "SF",
+          "line": -10.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "SF -10.5",
+          "lean": -1.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "SF",
+          "price": -660,
+          "stake": 100.0,
+          "pick": "SF ML -660"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF -10.5",
+            "line": -10.5,
+            "price": -110,
+            "ev": 0.06,
+            "edge": 1.6,
+            "kelly": 0.0165,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF -10.5",
+            "line": -10.5,
+            "price": -110,
+            "ev": 0.06,
+            "edge": 1.6,
+            "kelly": 0.0165,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 67.31,
+            "bankroll_at_bet": 4079.11
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
