@@ -878,11 +878,11 @@
       "last_date": "2026-09-12T20:00Z"
     },
     "6": {
-      "rating": 1452.6503337713095,
+      "rating": 1410.6874390929063,
       "name": "South Alabama",
       "abbr": "USA",
-      "gp": 12,
-      "last_date": "2026-11-27T20:00Z"
+      "gp": 13,
+      "last_date": "2026-12-17T00:30Z"
     },
     "249": {
       "rating": 1603.8012792427762,
@@ -1144,11 +1144,11 @@
       "last_date": "2026-11-28T17:00Z"
     },
     "278": {
-      "rating": 1512.5847715890277,
+      "rating": 1554.547666267431,
       "name": "Fresno St",
       "abbr": "FRES",
-      "gp": 12,
-      "last_date": "2026-11-29T03:00Z"
+      "gp": 13,
+      "last_date": "2026-12-17T00:30Z"
     },
     "2": {
       "rating": 1768.9330659347268,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-16T02:00Z",
+    "last_game_date": "2026-12-17T00:30Z",
     "season": 2026,
-    "n_games": 2810,
+    "n_games": 2811,
     "signals": {
       "weather": true,
       "travel": true,

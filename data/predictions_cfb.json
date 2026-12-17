@@ -31174,7 +31174,8 @@
         "pick": "USA ML +150",
         "line": 150,
         "price": 150,
-        "edge": 10.4
+        "edge": 10.4,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31182,10 +31183,18 @@
         "pick": "USA +4",
         "line": 4.0,
         "price": -110,
-        "edge": 4.5
+        "edge": 4.5,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 38,
+    "away_score": 7,
+    "actual_margin": 31,
+    "su_correct": false,
+    "brier": 0.2373,
+    "margin_err": 31.5,
+    "total_err": 9.9
   },
   "401874405": {
     "id": "401874405",

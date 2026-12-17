@@ -74587,7 +74587,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "USA +4",
-          "lean": -4.5
+          "lean": -4.5,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -74595,7 +74597,9 @@
           "team": "USA",
           "price": 145,
           "stake": 100.0,
-          "pick": "USA ML +145"
+          "pick": "USA ML +145",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -74610,7 +74614,9 @@
             "kelly": 0.0338,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -74624,7 +74630,9 @@
             "kelly": 0.0494,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -74641,7 +74649,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 64.32,
-            "bankroll_at_bet": 1903.02
+            "bankroll_at_bet": 1903.02,
+            "result": "loss",
+            "pnl": -64.32
           },
           {
             "market": "spread",
@@ -74656,11 +74666,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 94.01,
-            "bankroll_at_bet": 1903.02
+            "bankroll_at_bet": 1903.02,
+            "result": "loss",
+            "pnl": -94.01
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 38,
+      "away_score": 7
     }
   }
 }
