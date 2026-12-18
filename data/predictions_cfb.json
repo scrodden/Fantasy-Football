@@ -31218,7 +31218,8 @@
         "pick": "FAU ML +124",
         "line": 124,
         "price": 124,
-        "edge": 20.0
+        "edge": 20.0,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31226,7 +31227,8 @@
         "pick": "FAU +3",
         "line": 3.0,
         "price": -110,
-        "edge": 8.2
+        "edge": 8.2,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -31234,10 +31236,18 @@
         "pick": "Over 65.5",
         "line": 65.5,
         "price": -110,
-        "edge": 3.5
+        "edge": 3.5,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 17,
+    "away_score": 42,
+    "actual_margin": -25,
+    "su_correct": false,
+    "brier": 0.3949,
+    "margin_err": 30.2,
+    "total_err": 10.0
   },
   "401874406": {
     "id": "401874406",

@@ -74710,7 +74710,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "FAU +2.5",
-          "lean": 7.8
+          "lean": 7.8,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -74718,7 +74720,9 @@
           "team": "FAU",
           "price": 110,
           "stake": 100.0,
-          "pick": "FAU ML +110"
+          "pick": "FAU ML +110",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -74733,7 +74737,9 @@
             "kelly": 0.0917,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "moneyline",
@@ -74747,7 +74753,9 @@
             "kelly": 0.0756,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -74764,7 +74772,9 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 163.84,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "loss",
+            "pnl": -163.84
           },
           {
             "market": "moneyline",
@@ -74779,11 +74789,15 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 135.07,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "loss",
+            "pnl": -135.07
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 17,
+      "away_score": 42
     },
     "401874406": {
       "game_id": "401874406",
@@ -75037,6 +75051,130 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 97.73,
+            "bankroll_at_bet": 1786.67
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874298": {
+      "game_id": "401874298",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-20T00:30Z",
+      "locked_at": "2026-12-18T21:50:20+00:00",
+      "home": "MIA",
+      "away": "TTU",
+      "home_full": "Miami Hurricanes",
+      "away_full": "Texas Tech Red Raiders",
+      "line": {
+        "home_spread": -7.5,
+        "total": 63.5,
+        "home_ml": -305,
+        "away_ml": 245,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 2.6,
+        "proj_total": 66.5,
+        "proj_home_score": 34.5,
+        "proj_away_score": 32.0,
+        "home_win_prob": 0.6081
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "TTU",
+          "line": 7.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TTU +7.5",
+          "lean": -4.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "MIA",
+          "price": -305,
+          "stake": 100.0,
+          "pick": "MIA ML -305"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU ML +245",
+            "line": 245,
+            "price": 245,
+            "ev": 0.352,
+            "edge": 11.4,
+            "kelly": 0.0359,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU ML +245",
+            "line": 245,
+            "price": 245,
+            "ev": 0.352,
+            "edge": 11.4,
+            "kelly": 0.0359,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 64.14,
+            "bankroll_at_bet": 1786.67
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TTU",
+            "pick": "TTU +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 97.73,
+            "bankroll_at_bet": 1786.67
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 63.5",
+            "line": 63.5,
+            "price": -110,
+            "ev": 0.092,
+            "edge": 3.0,
+            "kelly": 0.0254,
+            "confidence": "low",
+            "book": null,
+            "stake": 45.38,
             "bankroll_at_bet": 1786.67
           }
         ]
