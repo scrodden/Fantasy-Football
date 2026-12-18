@@ -74962,6 +74962,86 @@
         ]
       },
       "settled": false
+    },
+    "401874297": {
+      "game_id": "401874297",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-19T20:30Z",
+      "locked_at": "2026-12-18T17:37:58+00:00",
+      "home": "TEX",
+      "away": "BOIS",
+      "home_full": "Texas Longhorns",
+      "away_full": "Boise State Broncos",
+      "line": {
+        "home_spread": -17.5,
+        "total": 51.5,
+        "home_ml": -950,
+        "away_ml": 625,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 12.6,
+        "proj_total": 52.3,
+        "proj_home_score": 32.5,
+        "proj_away_score": 19.8,
+        "home_win_prob": 0.8409
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "BOIS",
+          "line": 17.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "BOIS +17.5",
+          "lean": -4.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "TEX",
+          "price": -950,
+          "stake": 100.0,
+          "pick": "TEX ML -950"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BOIS",
+            "pick": "BOIS +17.5",
+            "line": 17.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BOIS",
+            "pick": "BOIS +17.5",
+            "line": 17.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 4.9,
+            "kelly": 0.0547,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 97.73,
+            "bankroll_at_bet": 1786.67
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

@@ -20154,6 +20154,101 @@
       "settled": true,
       "home_score": 21,
       "away_score": 31
+    },
+    "401873125": {
+      "game_id": "401873125",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-19T22:00Z",
+      "locked_at": "2026-12-18T17:34:20+00:00",
+      "home": "PHI",
+      "away": "SEA",
+      "home_full": "Philadelphia Eagles",
+      "away_full": "Seattle Seahawks",
+      "line": {
+        "home_spread": 11.5,
+        "total": 38.5,
+        "home_ml": 513,
+        "away_ml": -720,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -9.3,
+        "proj_total": 36.3,
+        "proj_home_score": 13.5,
+        "proj_away_score": 22.8,
+        "home_win_prob": 0.2051
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "PHI",
+          "line": 11.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "PHI +11.5",
+          "lean": 2.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "SEA",
+          "price": -720,
+          "stake": 100.0,
+          "pick": "SEA ML -720"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.099,
+            "edge": 2.2,
+            "kelly": 0.0273,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.099,
+            "edge": 2.2,
+            "kelly": 0.0273,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 109.52,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 38.5",
+            "line": 38.5,
+            "price": -110,
+            "ev": 0.078,
+            "edge": 2.2,
+            "kelly": 0.0215,
+            "confidence": "low",
+            "book": null,
+            "stake": 86.25,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
