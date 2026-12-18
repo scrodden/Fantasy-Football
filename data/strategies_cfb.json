@@ -74882,6 +74882,86 @@
         "bankroll": []
       },
       "settled": false
+    },
+    "401874296": {
+      "game_id": "401874296",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-19T17:00Z",
+      "locked_at": "2026-12-18T11:06:09+00:00",
+      "home": "TENN",
+      "away": "IOWA",
+      "home_full": "Tennessee Volunteers",
+      "away_full": "Iowa Hawkeyes",
+      "line": {
+        "home_spread": -4.0,
+        "total": 36.5,
+        "home_ml": -198,
+        "away_ml": 164,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 3.2,
+        "proj_total": 36.6,
+        "proj_home_score": 19.9,
+        "proj_away_score": 16.7,
+        "home_win_prob": 0.6096
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "IOWA",
+          "line": 4.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "IOWA +4",
+          "lean": -0.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "TENN",
+          "price": -198,
+          "stake": 100.0,
+          "pick": "TENN ML -198"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "IOWA",
+            "pick": "IOWA ML +164",
+            "line": 164,
+            "price": 164,
+            "ev": 0.031,
+            "edge": 2.7,
+            "kelly": 0.0047,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "IOWA",
+            "pick": "IOWA ML +164",
+            "line": 164,
+            "price": 164,
+            "ev": 0.031,
+            "edge": 2.7,
+            "kelly": 0.0047,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 8.4,
+            "bankroll_at_bet": 1786.67
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
