@@ -150,11 +150,11 @@
       "last_date": "2026-12-11T01:15Z"
     },
     "24": {
-      "rating": 1376.2499602423663,
+      "rating": 1370.213018906573,
       "name": "Chargers",
       "abbr": "LAC",
-      "gp": 14,
-      "last_date": "2026-12-13T21:05Z"
+      "gp": 15,
+      "last_date": "2026-12-18T01:15Z"
     },
     "13": {
       "rating": 1367.6823920811566,
@@ -220,11 +220,11 @@
       "last_date": "2026-12-13T21:25Z"
     },
     "25": {
-      "rating": 1714.4954317155325,
+      "rating": 1720.5323730513257,
       "name": "49ers",
       "abbr": "SF",
-      "gp": 14,
-      "last_date": "2026-12-13T21:25Z"
+      "gp": 15,
+      "last_date": "2026-12-18T01:15Z"
     },
     "20": {
       "rating": 1386.5228755159774,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-15T01:15Z",
+    "last_game_date": "2026-12-18T01:15Z",
     "season": 2026,
-    "n_games": 803,
+    "n_games": 804,
     "signals": {
       "weather": true,
       "travel": true,

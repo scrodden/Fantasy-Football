@@ -20099,7 +20099,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "SF -10.5",
-          "lean": -1.6
+          "lean": -1.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -20107,7 +20109,9 @@
           "team": "SF",
           "price": -660,
           "stake": 100.0,
-          "pick": "SF ML -660"
+          "pick": "SF ML -660",
+          "result": "win",
+          "pnl": 15.15
         },
         "value": [
           {
@@ -20122,7 +20126,9 @@
             "kelly": 0.0165,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -20139,11 +20145,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 67.31,
-            "bankroll_at_bet": 4079.11
+            "bankroll_at_bet": 4079.11,
+            "result": "loss",
+            "pnl": -67.31
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 31
     }
   }
 }

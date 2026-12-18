@@ -8191,10 +8191,18 @@
         "pick": "SF -10.5",
         "line": -10.5,
         "price": -110,
-        "edge": 1.6
+        "edge": 1.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 21,
+    "away_score": 31,
+    "actual_margin": -10,
+    "su_correct": true,
+    "brier": 0.0222,
+    "margin_err": 2.1,
+    "total_err": 1.8
   },
   "401873125": {
     "id": "401873125",
