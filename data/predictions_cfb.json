@@ -31271,7 +31271,8 @@
         "pick": "ALA -13.5",
         "line": -13.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "loss"
       },
       {
         "market": "moneyline",
@@ -31279,10 +31280,18 @@
         "pick": "ALA ML -550",
         "line": -550,
         "price": -550,
-        "edge": 6.5
+        "edge": 6.5,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 37,
+    "away_score": 27,
+    "actual_margin": 10,
+    "su_correct": true,
+    "brier": 0.0152,
+    "margin_err": 5.9,
+    "total_err": 9.4
   },
   "401874295": {
     "id": "401874295",

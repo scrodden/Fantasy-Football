@@ -74833,7 +74833,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CIN +16.5",
-          "lean": -0.2
+          "lean": -0.2,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74841,12 +74843,16 @@
           "team": "ALA",
           "price": -650,
           "stake": 100.0,
-          "pick": "ALA ML -650"
+          "pick": "ALA ML -650",
+          "result": "win",
+          "pnl": 15.38
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 37,
+      "away_score": 27
     },
     "401874295": {
       "game_id": "401874295",

@@ -612,11 +612,11 @@
       "last_date": "2026-09-06T00:00Z"
     },
     "2132": {
-      "rating": 1581.289026646197,
+      "rating": 1571.2657545909844,
       "name": "Cincinnati",
       "abbr": "CIN",
-      "gp": 12,
-      "last_date": "2026-11-28T20:30Z"
+      "gp": 13,
+      "last_date": "2026-12-18T19:30Z"
     },
     "119": {
       "rating": 1391.4425012325873,
@@ -962,11 +962,11 @@
       "last_date": "2026-09-05T23:00Z"
     },
     "333": {
-      "rating": 1872.2611282989378,
+      "rating": 1882.2844003541504,
       "name": "Alabama",
       "abbr": "ALA",
-      "gp": 12,
-      "last_date": "2026-11-29T00:30Z"
+      "gp": 13,
+      "last_date": "2026-12-18T19:30Z"
     },
     "98": {
       "rating": 1362.3393143449339,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-18T16:00Z",
+    "last_game_date": "2026-12-18T19:30Z",
     "season": 2026,
-    "n_games": 2812,
+    "n_games": 2813,
     "signals": {
       "weather": true,
       "travel": true,
