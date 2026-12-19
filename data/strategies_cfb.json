@@ -74888,7 +74888,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BYU +1.5",
-          "lean": 0.4
+          "lean": 0.4,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74896,12 +74898,16 @@
           "team": "IU",
           "price": -118,
           "stake": 100.0,
-          "pick": "IU ML -118"
+          "pick": "IU ML -118",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 31,
+      "away_score": 21
     },
     "401874296": {
       "game_id": "401874296",

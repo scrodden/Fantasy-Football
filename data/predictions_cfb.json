@@ -31315,7 +31315,8 @@
         "pick": "IU +1.5",
         "line": 1.5,
         "price": -110,
-        "edge": 2.2
+        "edge": 2.2,
+        "result": "loss"
       },
       {
         "market": "moneyline",
@@ -31323,10 +31324,18 @@
         "pick": "IU ML +105",
         "line": 105,
         "price": 105,
-        "edge": 3.6
+        "edge": 3.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 31,
+    "away_score": 21,
+    "actual_margin": 10,
+    "su_correct": false,
+    "brier": 0.2535,
+    "margin_err": 10.7,
+    "total_err": 8.3
   },
   "401874296": {
     "id": "401874296",
