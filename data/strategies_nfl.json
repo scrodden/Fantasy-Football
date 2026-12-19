@@ -21016,6 +21016,290 @@
         ]
       },
       "settled": false
+    },
+    "401873135": {
+      "game_id": "401873135",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T21:05Z",
+      "locked_at": "2026-12-19T18:14:17+00:00",
+      "home": "ARI",
+      "away": "NYJ",
+      "home_full": "Arizona Cardinals",
+      "away_full": "New York Jets",
+      "line": {
+        "home_spread": 4.5,
+        "total": 43.5,
+        "home_ml": 195,
+        "away_ml": -235,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.9,
+        "proj_total": 49.0,
+        "proj_home_score": 25.4,
+        "proj_away_score": 23.6,
+        "home_win_prob": 0.5405
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "ARI",
+          "line": 4.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "ARI +4.5",
+          "lean": 6.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "ARI",
+          "price": 195,
+          "stake": 100.0,
+          "pick": "ARI ML +195"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ARI",
+            "pick": "ARI ML +195",
+            "line": 195,
+            "price": 195,
+            "ev": 0.594,
+            "edge": 21.5,
+            "kelly": 0.0762,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ARI",
+            "pick": "ARI +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.358,
+            "edge": 6.4,
+            "kelly": 0.0983,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ARI",
+            "pick": "ARI ML +195",
+            "line": 195,
+            "price": 195,
+            "ev": 0.594,
+            "edge": 21.5,
+            "kelly": 0.0762,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 305.7,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ARI",
+            "pick": "ARI +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.358,
+            "edge": 6.4,
+            "kelly": 0.0983,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 394.36,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.256,
+            "edge": 5.5,
+            "kelly": 0.0705,
+            "confidence": "medium",
+            "book": null,
+            "stake": 282.83,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873137": {
+      "game_id": "401873137",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T21:25Z",
+      "locked_at": "2026-12-19T18:14:17+00:00",
+      "home": "LV",
+      "away": "DEN",
+      "home_full": "Las Vegas Raiders",
+      "away_full": "Denver Broncos",
+      "line": {
+        "home_spread": 7.0,
+        "total": 45.5,
+        "home_ml": 250,
+        "away_ml": -307,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -6.9,
+        "proj_total": 51.5,
+        "proj_home_score": 22.3,
+        "proj_away_score": 29.2,
+        "home_win_prob": 0.2751
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "LV",
+          "line": 7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "LV +7",
+          "lean": 0.1
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "DEN",
+          "price": -307,
+          "stake": 100.0,
+          "pick": "DEN ML -307"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 45.5",
+            "line": 45.5,
+            "price": -110,
+            "ev": 0.282,
+            "edge": 6.0,
+            "kelly": 0.0776,
+            "confidence": "medium",
+            "book": null,
+            "stake": 311.32,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873136": {
+      "game_id": "401873136",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T21:25Z",
+      "locked_at": "2026-12-19T18:14:17+00:00",
+      "home": "LAR",
+      "away": "DAL",
+      "home_full": "Los Angeles Rams",
+      "away_full": "Dallas Cowboys",
+      "line": {
+        "home_spread": -3.5,
+        "total": 51.5,
+        "home_ml": -207,
+        "away_ml": 173,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 5.7,
+        "proj_total": 54.6,
+        "proj_home_score": 30.2,
+        "proj_away_score": 24.4,
+        "home_win_prob": 0.6866
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "LAR",
+          "line": -3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "LAR -3.5",
+          "lean": 2.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "LAR",
+          "price": -207,
+          "stake": 100.0,
+          "pick": "LAR ML -207"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "LAR",
+            "pick": "LAR -3.5",
+            "line": -3.5,
+            "price": -110,
+            "ev": 0.099,
+            "edge": 2.2,
+            "kelly": 0.0273,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 51.5",
+            "line": 51.5,
+            "price": -110,
+            "ev": 0.128,
+            "edge": 3.1,
+            "kelly": 0.0352,
+            "confidence": "low",
+            "book": null,
+            "stake": 141.22,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "LAR",
+            "pick": "LAR -3.5",
+            "line": -3.5,
+            "price": -110,
+            "ev": 0.099,
+            "edge": 2.2,
+            "kelly": 0.0273,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 109.52,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
