@@ -21300,6 +21300,130 @@
         ]
       },
       "settled": false
+    },
+    "401873138": {
+      "game_id": "401873138",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-21T01:20Z",
+      "locked_at": "2026-12-19T21:57:41+00:00",
+      "home": "MIN",
+      "away": "DET",
+      "home_full": "Minnesota Vikings",
+      "away_full": "Detroit Lions",
+      "line": {
+        "home_spread": -4.5,
+        "total": 44.5,
+        "home_ml": -199,
+        "away_ml": 166,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 1.7,
+        "proj_total": 36.7,
+        "proj_home_score": 19.2,
+        "proj_away_score": 17.5,
+        "home_win_prob": 0.5668
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "DET",
+          "line": 4.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "DET +4.5",
+          "lean": -2.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "MIN",
+          "price": -199,
+          "stake": 100.0,
+          "pick": "MIN ML -199"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "DET",
+            "pick": "DET ML +166",
+            "line": 166,
+            "price": 166,
+            "ev": 0.152,
+            "edge": 7.2,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "DET",
+            "pick": "DET +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.138,
+            "edge": 2.8,
+            "kelly": 0.038,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 44.5",
+            "line": 44.5,
+            "price": -110,
+            "ev": 0.371,
+            "edge": 7.8,
+            "kelly": 0.1021,
+            "confidence": "high",
+            "book": null,
+            "stake": 409.6,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "DET",
+            "pick": "DET ML +166",
+            "line": 166,
+            "price": 166,
+            "ev": 0.152,
+            "edge": 7.2,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 91.87,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "DET",
+            "pick": "DET +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.138,
+            "edge": 2.8,
+            "kelly": 0.038,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 152.45,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

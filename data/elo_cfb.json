@@ -486,11 +486,11 @@
       "last_date": "2026-11-28T20:30Z"
     },
     "2294": {
-      "rating": 1909.091334775402,
+      "rating": 1921.7254196488902,
       "name": "Iowa",
       "abbr": "IOWA",
-      "gp": 12,
-      "last_date": "2026-11-27T17:08Z"
+      "gp": 13,
+      "last_date": "2026-12-19T17:00Z"
     },
     "2287": {
       "rating": 1424.9952081899662,
@@ -584,11 +584,11 @@
       "last_date": "2026-09-26T16:00Z"
     },
     "2633": {
-      "rating": 1917.3843190451596,
+      "rating": 1904.7502341716713,
       "name": "Tennessee",
       "abbr": "TENN",
-      "gp": 12,
-      "last_date": "2026-11-29T00:00Z"
+      "gp": 13,
+      "last_date": "2026-12-19T17:00Z"
     },
     "236": {
       "rating": 1430.2407808033176,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-19T01:00Z",
+    "last_game_date": "2026-12-19T17:00Z",
     "season": 2026,
-    "n_games": 2814,
+    "n_games": 2815,
     "signals": {
       "weather": true,
       "travel": true,

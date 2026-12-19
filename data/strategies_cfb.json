@@ -74943,7 +74943,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "IOWA +4",
-          "lean": -0.8
+          "lean": -0.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -74951,7 +74953,9 @@
           "team": "TENN",
           "price": -198,
           "stake": 100.0,
-          "pick": "TENN ML -198"
+          "pick": "TENN ML -198",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -74966,7 +74970,9 @@
             "kelly": 0.0047,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 164.0
           }
         ],
         "bankroll": [
@@ -74983,11 +74989,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 8.4,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "win",
+            "pnl": 13.78
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 24,
+      "away_score": 25
     },
     "401874297": {
       "game_id": "401874297",

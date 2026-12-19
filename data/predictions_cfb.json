@@ -31359,10 +31359,18 @@
         "pick": "IOWA ML +164",
         "line": 164,
         "price": 164,
-        "edge": 2.7
+        "edge": 2.7,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 24,
+    "away_score": 25,
+    "actual_margin": -1,
+    "su_correct": false,
+    "brier": 0.3716,
+    "margin_err": 4.2,
+    "total_err": 12.4
   },
   "401874297": {
     "id": "401874297",
