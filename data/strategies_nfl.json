@@ -20314,6 +20314,708 @@
         ]
       },
       "settled": false
+    },
+    "401873133": {
+      "game_id": "401873133",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "GB",
+      "away": "MIA",
+      "home_full": "Green Bay Packers",
+      "away_full": "Miami Dolphins",
+      "line": {
+        "home_spread": -14.0,
+        "total": 42.5,
+        "home_ml": -980,
+        "away_ml": 650,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 11.7,
+        "proj_total": 47.1,
+        "proj_home_score": 29.4,
+        "proj_away_score": 17.7,
+        "home_win_prob": 0.8477
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "MIA",
+          "line": 14.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "MIA +14",
+          "lean": -2.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "GB",
+          "price": -980,
+          "stake": 100.0,
+          "pick": "GB ML -980"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "MIA",
+            "pick": "MIA +14",
+            "line": 14.0,
+            "price": -110,
+            "ev": 0.106,
+            "edge": 2.3,
+            "kelly": 0.0291,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 42.5",
+            "line": 42.5,
+            "price": -110,
+            "ev": 0.209,
+            "edge": 4.6,
+            "kelly": 0.0575,
+            "confidence": "medium",
+            "book": null,
+            "stake": 230.68,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "MIA",
+            "pick": "MIA +14",
+            "line": 14.0,
+            "price": -110,
+            "ev": 0.106,
+            "edge": 2.3,
+            "kelly": 0.0291,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 116.74,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873131": {
+      "game_id": "401873131",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "TEN",
+      "away": "IND",
+      "home_full": "Tennessee Titans",
+      "away_full": "Indianapolis Colts",
+      "line": {
+        "home_spread": 1.5,
+        "total": 48.5,
+        "home_ml": 100,
+        "away_ml": -118,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -0.7,
+        "proj_total": 50.9,
+        "proj_home_score": 25.1,
+        "proj_away_score": 25.8,
+        "home_win_prob": 0.4764
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "TEN",
+          "line": 1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TEN +1.5",
+          "lean": 0.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "IND",
+          "price": -118,
+          "stake": 100.0,
+          "pick": "IND ML -118"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 48.5",
+            "line": 48.5,
+            "price": -110,
+            "ev": 0.089,
+            "edge": 2.4,
+            "kelly": 0.0245,
+            "confidence": "low",
+            "book": null,
+            "stake": 98.29,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873130": {
+      "game_id": "401873130",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "NYG",
+      "away": "CLE",
+      "home_full": "New York Giants",
+      "away_full": "Cleveland Browns",
+      "line": {
+        "home_spread": -3.0,
+        "total": 41.5,
+        "home_ml": -150,
+        "away_ml": 127,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.8,
+        "proj_total": 40.8,
+        "proj_home_score": 21.3,
+        "proj_away_score": 19.5,
+        "home_win_prob": 0.5632
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "CLE",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CLE +3",
+          "lean": -1.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "NYG",
+          "price": -150,
+          "stake": 100.0,
+          "pick": "NYG ML -150"
+        },
+        "value": [],
+        "bankroll": []
+      },
+      "settled": false
+    },
+    "401873128": {
+      "game_id": "401873128",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "PIT",
+      "away": "BAL",
+      "home_full": "Pittsburgh Steelers",
+      "away_full": "Baltimore Ravens",
+      "line": {
+        "home_spread": -2.5,
+        "total": 39.5,
+        "home_ml": -140,
+        "away_ml": 118,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 4.0,
+        "proj_total": 41.2,
+        "proj_home_score": 22.6,
+        "proj_away_score": 18.6,
+        "home_win_prob": 0.6292
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "PIT",
+          "line": -2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "PIT -2.5",
+          "lean": 1.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "PIT",
+          "price": -140,
+          "stake": 100.0,
+          "pick": "PIT ML -140"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT ML -140",
+            "line": -140,
+            "price": -140,
+            "ev": 0.079,
+            "edge": 6.9,
+            "kelly": 0.0275,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.054,
+            "edge": 1.5,
+            "kelly": 0.0147,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT ML -140",
+            "line": -140,
+            "price": -140,
+            "ev": 0.079,
+            "edge": 6.9,
+            "kelly": 0.0275,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 110.32,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PIT",
+            "pick": "PIT -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.054,
+            "edge": 1.5,
+            "kelly": 0.0147,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 58.97,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873134": {
+      "game_id": "401873134",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "TB",
+      "away": "NO",
+      "home_full": "Tampa Bay Buccaneers",
+      "away_full": "New Orleans Saints",
+      "line": {
+        "home_spread": -6.5,
+        "total": 42.5,
+        "home_ml": -302,
+        "away_ml": 246,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 6.5,
+        "proj_total": 47.0,
+        "proj_home_score": 26.7,
+        "proj_away_score": 20.2,
+        "home_win_prob": 0.7156
+      },
+      "bets": {
+        "spread": null,
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "TB",
+          "price": -302,
+          "stake": 100.0,
+          "pick": "TB ML -302"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 42.5",
+            "line": 42.5,
+            "price": -110,
+            "ev": 0.204,
+            "edge": 4.5,
+            "kelly": 0.056,
+            "confidence": "medium",
+            "book": null,
+            "stake": 224.66,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873127": {
+      "game_id": "401873127",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "WSH",
+      "away": "ATL",
+      "home_full": "Washington Commanders",
+      "away_full": "Atlanta Falcons",
+      "line": {
+        "home_spread": -5.5,
+        "total": 41.5,
+        "home_ml": -256,
+        "away_ml": 211,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 4.7,
+        "proj_total": 41.6,
+        "proj_home_score": 23.2,
+        "proj_away_score": 18.5,
+        "home_win_prob": 0.6615
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "ATL",
+          "line": 5.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "ATL +5.5",
+          "lean": -0.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "WSH",
+          "price": -256,
+          "stake": 100.0,
+          "pick": "WSH ML -256"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "ATL",
+            "pick": "ATL ML +211",
+            "line": 211,
+            "price": 211,
+            "ev": 0.053,
+            "edge": 3.0,
+            "kelly": 0.0062,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "ATL",
+            "pick": "ATL ML +211",
+            "line": 211,
+            "price": 211,
+            "ev": 0.053,
+            "edge": 3.0,
+            "kelly": 0.0062,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 24.87,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873129": {
+      "game_id": "401873129",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "CAR",
+      "away": "CIN",
+      "home_full": "Carolina Panthers",
+      "away_full": "Cincinnati Bengals",
+      "line": {
+        "home_spread": 3.5,
+        "total": 55.5,
+        "home_ml": 156,
+        "away_ml": -186,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -1.5,
+        "proj_total": 60.4,
+        "proj_home_score": 29.5,
+        "proj_away_score": 31.0,
+        "home_win_prob": 0.4408
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "CAR",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CAR +3.5",
+          "lean": 2.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "CIN",
+          "price": -186,
+          "stake": 100.0,
+          "pick": "CIN ML -186"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "CAR",
+            "pick": "CAR ML +156",
+            "line": 156,
+            "price": 156,
+            "ev": 0.128,
+            "edge": 6.6,
+            "kelly": 0.0206,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "CAR",
+            "pick": "CAR +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.086,
+            "edge": 2.0,
+            "kelly": 0.0237,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 55.5",
+            "line": 55.5,
+            "price": -110,
+            "ev": 0.225,
+            "edge": 4.9,
+            "kelly": 0.0619,
+            "confidence": "medium",
+            "book": null,
+            "stake": 248.33,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "CAR",
+            "pick": "CAR ML +156",
+            "line": 156,
+            "price": 156,
+            "ev": 0.128,
+            "edge": 6.6,
+            "kelly": 0.0206,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 82.64,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "CAR",
+            "pick": "CAR +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.086,
+            "edge": 2.0,
+            "kelly": 0.0237,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 95.08,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873132": {
+      "game_id": "401873132",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "locked_at": "2026-12-19T13:57:34+00:00",
+      "home": "HOU",
+      "away": "JAX",
+      "home_full": "Houston Texans",
+      "away_full": "Jacksonville Jaguars",
+      "line": {
+        "home_spread": -3.5,
+        "total": 40.5,
+        "home_ml": -205,
+        "away_ml": 171,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -1.2,
+        "proj_total": 44.5,
+        "proj_home_score": 21.7,
+        "proj_away_score": 22.9,
+        "home_win_prob": 0.4765
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "JAX",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "JAX +3.5",
+          "lean": -4.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "JAX",
+          "price": 171,
+          "stake": 100.0,
+          "pick": "JAX ML +171"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "JAX",
+            "pick": "JAX ML +171",
+            "line": 171,
+            "price": 171,
+            "ev": 0.419,
+            "edge": 16.9,
+            "kelly": 0.0612,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "JAX",
+            "pick": "JAX +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.257,
+            "edge": 4.7,
+            "kelly": 0.0708,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "JAX",
+            "pick": "JAX ML +171",
+            "line": 171,
+            "price": 171,
+            "ev": 0.419,
+            "edge": 16.9,
+            "kelly": 0.0612,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 245.52,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "JAX",
+            "pick": "JAX +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.257,
+            "edge": 4.7,
+            "kelly": 0.0708,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 284.04,
+            "bankroll_at_bet": 4011.8
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 40.5",
+            "line": 40.5,
+            "price": -110,
+            "ev": 0.177,
+            "edge": 4.0,
+            "kelly": 0.0487,
+            "confidence": "low",
+            "book": null,
+            "stake": 195.37,
+            "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
