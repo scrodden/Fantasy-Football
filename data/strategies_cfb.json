@@ -75123,7 +75123,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TTU +7.5",
-          "lean": -4.9
+          "lean": -4.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -75131,7 +75133,9 @@
           "team": "MIA",
           "price": -305,
           "stake": 100.0,
-          "pick": "MIA ML -305"
+          "pick": "MIA ML -305",
+          "result": "win",
+          "pnl": 32.79
         },
         "value": [
           {
@@ -75146,7 +75150,9 @@
             "kelly": 0.0359,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -75160,7 +75166,9 @@
             "kelly": 0.0547,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -75177,7 +75185,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 64.14,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "loss",
+            "pnl": -64.14
           },
           {
             "market": "spread",
@@ -75192,7 +75202,9 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 97.73,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "win",
+            "pnl": 88.85
           },
           {
             "market": "total",
@@ -75207,11 +75219,15 @@
             "confidence": "low",
             "book": null,
             "stake": 45.38,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "win",
+            "pnl": 41.25
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 35,
+      "away_score": 33
     }
   }
 }

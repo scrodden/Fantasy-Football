@@ -8226,7 +8226,8 @@
         "pick": "Under 39.5",
         "line": 39.5,
         "price": -110,
-        "edge": 3.1
+        "edge": 3.1,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -8234,10 +8235,18 @@
         "pick": "PHI +11.5",
         "line": 11.5,
         "price": -110,
-        "edge": 2.2
+        "edge": 2.2,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 17,
+    "away_score": 25,
+    "actual_margin": -8,
+    "su_correct": true,
+    "brier": 0.0423,
+    "margin_err": 1.3,
+    "total_err": 5.6
   },
   "401873126": {
     "id": "401873126",
@@ -8261,10 +8270,18 @@
         "pick": "Under 56.5",
         "line": 56.5,
         "price": -110,
-        "edge": 3.1
+        "edge": 3.1,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 34,
+    "away_score": 28,
+    "actual_margin": 6,
+    "su_correct": true,
+    "brier": 0.1479,
+    "margin_err": 2.5,
+    "total_err": 8.6
   },
   "401873133": {
     "id": "401873133",

@@ -675,11 +675,11 @@
       "last_date": "2026-11-27T20:30Z"
     },
     "2390": {
-      "rating": 1962.2101799582892,
+      "rating": 1974.2175670658055,
       "name": "Miami",
       "abbr": "MIA",
-      "gp": 13,
-      "last_date": "2026-12-05T17:00Z"
+      "gp": 14,
+      "last_date": "2026-12-20T00:30Z"
     },
     "84": {
       "rating": 1952.0198277340903,
@@ -1172,11 +1172,11 @@
       "last_date": "2026-12-06T01:00Z"
     },
     "2641": {
-      "rating": 1931.1168478487382,
+      "rating": 1919.109460741222,
       "name": "Texas Tech",
       "abbr": "TTU",
-      "gp": 13,
-      "last_date": "2026-12-05T01:00Z"
+      "gp": 14,
+      "last_date": "2026-12-20T00:30Z"
     },
     "2000": {
       "rating": 1388.4857376610353,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-19T20:30Z",
+    "last_game_date": "2026-12-20T00:30Z",
     "season": 2026,
-    "n_games": 2816,
+    "n_games": 2817,
     "signals": {
       "weather": true,
       "travel": true,

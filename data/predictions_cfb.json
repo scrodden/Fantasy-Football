@@ -31429,7 +31429,8 @@
         "pick": "TTU ML +215",
         "line": 215,
         "price": 215,
-        "edge": 9.4
+        "edge": 9.4,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31437,7 +31438,8 @@
         "pick": "TTU +7",
         "line": 7.0,
         "price": -110,
-        "edge": 4.5
+        "edge": 4.5,
+        "result": "win"
       },
       {
         "market": "total",
@@ -31445,10 +31447,18 @@
         "pick": "Over 64.5",
         "line": 64.5,
         "price": -110,
-        "edge": 2.2
+        "edge": 2.2,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 35,
+    "away_score": 33,
+    "actual_margin": 2,
+    "su_correct": true,
+    "brier": 0.1582,
+    "margin_err": 0.5,
+    "total_err": 1.3
   },
   "401874407": {
     "id": "401874407",

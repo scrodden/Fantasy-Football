@@ -20189,7 +20189,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "PHI +11.5",
-          "lean": 2.2
+          "lean": 2.2,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20197,7 +20199,9 @@
           "team": "SEA",
           "price": -720,
           "stake": 100.0,
-          "pick": "SEA ML -720"
+          "pick": "SEA ML -720",
+          "result": "win",
+          "pnl": 13.89
         },
         "value": [
           {
@@ -20212,7 +20216,9 @@
             "kelly": 0.0273,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -20229,7 +20235,9 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 109.52,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 99.56
           },
           {
             "market": "total",
@@ -20244,11 +20252,15 @@
             "confidence": "low",
             "book": null,
             "stake": 86.25,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -86.25
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 17,
+      "away_score": 25
     },
     "401873126": {
       "game_id": "401873126",
@@ -20284,7 +20296,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BUF -3",
-          "lean": 0.6
+          "lean": 0.6,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20292,7 +20306,9 @@
           "team": "BUF",
           "price": -165,
           "stake": 100.0,
-          "pick": "BUF ML -165"
+          "pick": "BUF ML -165",
+          "result": "win",
+          "pnl": 60.61
         },
         "value": [],
         "bankroll": [
@@ -20309,11 +20325,15 @@
             "confidence": "low",
             "book": null,
             "stake": 128.78,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -128.78
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 28
     },
     "401873133": {
       "game_id": "401873133",
