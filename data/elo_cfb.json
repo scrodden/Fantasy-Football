@@ -654,11 +654,11 @@
       "last_date": "2026-11-27T17:00Z"
     },
     "251": {
-      "rating": 1955.2715621912162,
+      "rating": 1973.0464551931748,
       "name": "Texas",
       "abbr": "TEX",
-      "gp": 13,
-      "last_date": "2026-12-05T21:00Z"
+      "gp": 14,
+      "last_date": "2026-12-19T20:30Z"
     },
     "36": {
       "rating": 1281.3055214348685,
@@ -829,11 +829,11 @@
       "last_date": "2026-12-05T00:00Z"
     },
     "68": {
-      "rating": 1768.8984922561917,
+      "rating": 1751.123599254233,
       "name": "Boise St",
       "abbr": "BOIS",
-      "gp": 13,
-      "last_date": "2026-12-05T01:00Z"
+      "gp": 14,
+      "last_date": "2026-12-19T20:30Z"
     },
     "2579": {
       "rating": 1672.1958549233862,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-19T17:00Z",
+    "last_game_date": "2026-12-19T20:30Z",
     "season": 2026,
-    "n_games": 2815,
+    "n_games": 2816,
     "signals": {
       "weather": true,
       "travel": true,

@@ -31394,10 +31394,18 @@
         "pick": "BOIS +20.5",
         "line": 20.5,
         "price": -110,
-        "edge": 7.4
+        "edge": 7.4,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 44,
+    "away_score": 18,
+    "actual_margin": 26,
+    "su_correct": true,
+    "brier": 0.0218,
+    "margin_err": 12.9,
+    "total_err": 9.7
   },
   "401874298": {
     "id": "401874298",

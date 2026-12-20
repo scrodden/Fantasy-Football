@@ -75033,7 +75033,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BOIS +17.5",
-          "lean": -4.9
+          "lean": -4.9,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -75041,7 +75043,9 @@
           "team": "TEX",
           "price": -950,
           "stake": 100.0,
-          "pick": "TEX ML -950"
+          "pick": "TEX ML -950",
+          "result": "win",
+          "pnl": 10.53
         },
         "value": [
           {
@@ -75056,7 +75060,9 @@
             "kelly": 0.0547,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -75073,11 +75079,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 97.73,
-            "bankroll_at_bet": 1786.67
+            "bankroll_at_bet": 1786.67,
+            "result": "loss",
+            "pnl": -97.73
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 44,
+      "away_score": 18
     },
     "401874298": {
       "game_id": "401874298",
