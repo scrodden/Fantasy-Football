@@ -75228,6 +75228,130 @@
       "settled": true,
       "home_score": 35,
       "away_score": 33
+    },
+    "401874407": {
+      "game_id": "401874407",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-21T16:00Z",
+      "locked_at": "2026-12-20T12:04:47+00:00",
+      "home": "MTSU",
+      "away": "APP",
+      "home_full": "Middle Tennessee Blue Raiders",
+      "away_full": "App State Mountaineers",
+      "line": {
+        "home_spread": 7.0,
+        "total": 51.5,
+        "home_ml": 220,
+        "away_ml": -270,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 0.7,
+        "proj_total": 55.4,
+        "proj_home_score": 28.1,
+        "proj_away_score": 27.4,
+        "home_win_prob": 0.4962
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "MTSU",
+          "line": 7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "MTSU +7",
+          "lean": 7.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "MTSU",
+          "price": 220,
+          "stake": 100.0,
+          "pick": "MTSU ML +220"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "MTSU",
+            "pick": "MTSU ML +220",
+            "line": 220,
+            "price": 220,
+            "ev": 0.588,
+            "edge": 19.6,
+            "kelly": 0.0668,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "MTSU",
+            "pick": "MTSU +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.329,
+            "edge": 7.7,
+            "kelly": 0.0905,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "MTSU",
+            "pick": "MTSU ML +220",
+            "line": 220,
+            "price": 220,
+            "ev": 0.588,
+            "edge": 19.6,
+            "kelly": 0.0668,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 98.18,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "MTSU",
+            "pick": "MTSU +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.329,
+            "edge": 7.7,
+            "kelly": 0.0905,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 133.01,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 51.5",
+            "line": 51.5,
+            "price": -110,
+            "ev": 0.133,
+            "edge": 3.9,
+            "kelly": 0.0365,
+            "confidence": "low",
+            "book": null,
+            "stake": 53.65,
+            "bankroll_at_bet": 1469.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
