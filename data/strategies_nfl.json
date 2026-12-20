@@ -20369,7 +20369,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "MIA +14",
-          "lean": -2.3
+          "lean": -2.3,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -20377,7 +20379,9 @@
           "team": "GB",
           "price": -980,
           "stake": 100.0,
-          "pick": "GB ML -980"
+          "pick": "GB ML -980",
+          "result": "win",
+          "pnl": 10.2
         },
         "value": [
           {
@@ -20392,7 +20396,9 @@
             "kelly": 0.0291,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -20409,7 +20415,9 @@
             "confidence": "medium",
             "book": null,
             "stake": 230.68,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -230.68
           },
           {
             "market": "spread",
@@ -20424,11 +20432,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 116.74,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -116.74
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 28,
+      "away_score": 7
     },
     "401873131": {
       "game_id": "401873131",
@@ -20464,7 +20476,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "TEN +1.5",
-          "lean": 0.8
+          "lean": 0.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20472,7 +20486,9 @@
           "team": "IND",
           "price": -118,
           "stake": 100.0,
-          "pick": "IND ML -118"
+          "pick": "IND ML -118",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": [
@@ -20489,11 +20505,15 @@
             "confidence": "low",
             "book": null,
             "stake": 98.29,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -98.29
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 14
     },
     "401873130": {
       "game_id": "401873130",
@@ -20529,7 +20549,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CLE +3",
-          "lean": -1.2
+          "lean": -1.2,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -20537,12 +20559,16 @@
           "team": "NYG",
           "price": -150,
           "stake": 100.0,
-          "pick": "NYG ML -150"
+          "pick": "NYG ML -150",
+          "result": "win",
+          "pnl": 66.67
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 13
     },
     "401873128": {
       "game_id": "401873128",
@@ -20743,7 +20769,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ATL +5.5",
-          "lean": -0.8
+          "lean": -0.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20751,7 +20779,9 @@
           "team": "WSH",
           "price": -256,
           "stake": 100.0,
-          "pick": "WSH ML -256"
+          "pick": "WSH ML -256",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -20766,7 +20796,9 @@
             "kelly": 0.0062,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 211.0
           }
         ],
         "bankroll": [
@@ -20783,11 +20815,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 24.87,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 52.48
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 22
     },
     "401873129": {
       "game_id": "401873129",
@@ -20823,7 +20859,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CAR +3.5",
-          "lean": 2.0
+          "lean": 2.0,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20831,7 +20869,9 @@
           "team": "CIN",
           "price": -186,
           "stake": 100.0,
-          "pick": "CIN ML -186"
+          "pick": "CIN ML -186",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -20846,7 +20886,9 @@
             "kelly": 0.0206,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 156.0
           },
           {
             "market": "spread",
@@ -20860,7 +20902,9 @@
             "kelly": 0.0237,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -20877,7 +20921,9 @@
             "confidence": "medium",
             "book": null,
             "stake": 248.33,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 225.75
           },
           {
             "market": "moneyline",
@@ -20892,7 +20938,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 82.64,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 128.92
           },
           {
             "market": "spread",
@@ -20907,11 +20955,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 95.08,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 86.44
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 45,
+      "away_score": 20
     },
     "401873132": {
       "game_id": "401873132",
@@ -20947,7 +20999,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "JAX +3.5",
-          "lean": -4.7
+          "lean": -4.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -20955,7 +21009,9 @@
           "team": "JAX",
           "price": 171,
           "stake": 100.0,
-          "pick": "JAX ML +171"
+          "pick": "JAX ML +171",
+          "result": "win",
+          "pnl": 171.0
         },
         "value": [
           {
@@ -20970,7 +21026,9 @@
             "kelly": 0.0612,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 171.0
           },
           {
             "market": "spread",
@@ -20984,7 +21042,9 @@
             "kelly": 0.0708,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -21001,7 +21061,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 245.52,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 419.84
           },
           {
             "market": "spread",
@@ -21016,7 +21078,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 284.04,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "win",
+            "pnl": 258.22
           },
           {
             "market": "total",
@@ -21031,11 +21095,15 @@
             "confidence": "low",
             "book": null,
             "stake": 195.37,
-            "bankroll_at_bet": 4011.8
+            "bankroll_at_bet": 4011.8,
+            "result": "loss",
+            "pnl": -195.37
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 10,
+      "away_score": 16
     },
     "401873135": {
       "game_id": "401873135",
@@ -21440,6 +21508,101 @@
             "book": "Draft Kings",
             "stake": 152.45,
             "bankroll_at_bet": 4011.8
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873139": {
+      "game_id": "401873139",
+      "league": "nfl",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-22T01:15Z",
+      "locked_at": "2026-12-20T21:20:31+00:00",
+      "home": "KC",
+      "away": "NE",
+      "home_full": "Kansas City Chiefs",
+      "away_full": "New England Patriots",
+      "line": {
+        "home_spread": -10.5,
+        "total": 36.5,
+        "home_ml": -590,
+        "away_ml": 441,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 3.8,
+        "proj_total": 39.8,
+        "proj_home_score": 21.8,
+        "proj_away_score": 18.0,
+        "home_win_prob": 0.649
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "NE",
+          "line": 10.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "NE +10.5",
+          "lean": -6.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "KC",
+          "price": -590,
+          "stake": 100.0,
+          "pick": "KC ML -590"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "NE",
+            "pick": "NE +10.5",
+            "line": 10.5,
+            "price": -110,
+            "ev": 0.374,
+            "edge": 6.7,
+            "kelly": 0.103,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "NE",
+            "pick": "NE +10.5",
+            "line": 10.5,
+            "price": -110,
+            "ev": 0.374,
+            "edge": 6.7,
+            "kelly": 0.103,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 401.32,
+            "bankroll_at_bet": 3896.33
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 36.5",
+            "line": 36.5,
+            "price": -110,
+            "ev": 0.139,
+            "edge": 3.3,
+            "kelly": 0.0382,
+            "confidence": "low",
+            "book": null,
+            "stake": 148.84,
+            "bankroll_at_bet": 3896.33
           }
         ]
       },

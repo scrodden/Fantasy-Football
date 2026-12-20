@@ -8305,10 +8305,18 @@
         "pick": "MIA +13.5",
         "line": 13.5,
         "price": -110,
-        "edge": 1.9
+        "edge": 1.9,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 28,
+    "away_score": 7,
+    "actual_margin": 21,
+    "su_correct": true,
+    "brier": 0.0234,
+    "margin_err": 9.4,
+    "total_err": 9.0
   },
   "401873131": {
     "id": "401873131",
@@ -8332,7 +8340,8 @@
         "pick": "Over 48.5",
         "line": 48.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -8340,10 +8349,18 @@
         "pick": "IND +1.5",
         "line": 1.5,
         "price": -110,
-        "edge": 1.9
+        "edge": 1.9,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 20,
+    "away_score": 14,
+    "actual_margin": 6,
+    "su_correct": false,
+    "brier": 0.2618,
+    "margin_err": 6.4,
+    "total_err": 16.9
   },
   "401873130": {
     "id": "401873130",
@@ -8361,7 +8378,14 @@
       "away_ml": 128
     },
     "bets": [],
-    "settled": false
+    "settled": true,
+    "home_score": 21,
+    "away_score": 13,
+    "actual_margin": 8,
+    "su_correct": true,
+    "brier": 0.1905,
+    "margin_err": 6.2,
+    "total_err": 6.6
   },
   "401873128": {
     "id": "401873128",
@@ -8449,7 +8473,14 @@
       "away_ml": 200
     },
     "bets": [],
-    "settled": false
+    "settled": true,
+    "home_score": 21,
+    "away_score": 22,
+    "actual_margin": -1,
+    "su_correct": false,
+    "brier": 0.4361,
+    "margin_err": 5.7,
+    "total_err": 1.6
   },
   "401873129": {
     "id": "401873129",
@@ -8473,7 +8504,8 @@
         "pick": "Over 55.5",
         "line": 55.5,
         "price": -110,
-        "edge": 4.9
+        "edge": 4.9,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -8481,7 +8513,8 @@
         "pick": "CAR ML +175",
         "line": 175,
         "price": 175,
-        "edge": 8.9
+        "edge": 8.9,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -8489,10 +8522,18 @@
         "pick": "CAR +3.5",
         "line": 3.5,
         "price": -110,
-        "edge": 2.0
+        "edge": 2.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 45,
+    "away_score": 20,
+    "actual_margin": 25,
+    "su_correct": false,
+    "brier": 0.3156,
+    "margin_err": 26.5,
+    "total_err": 4.6
   },
   "401873132": {
     "id": "401873132",
@@ -8516,7 +8557,8 @@
         "pick": "JAX ML +143",
         "line": 143,
         "price": 143,
-        "edge": 13.2
+        "edge": 13.2,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -8524,7 +8566,8 @@
         "pick": "JAX +3.5",
         "line": 3.5,
         "price": -110,
-        "edge": 4.7
+        "edge": 4.7,
+        "result": "win"
       },
       {
         "market": "total",
@@ -8532,10 +8575,18 @@
         "pick": "Over 42.5",
         "line": 42.5,
         "price": -110,
-        "edge": 2.2
+        "edge": 2.2,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 10,
+    "away_score": 16,
+    "actual_margin": -6,
+    "su_correct": true,
+    "brier": 0.2232,
+    "margin_err": 4.8,
+    "total_err": 18.7
   },
   "401873135": {
     "id": "401873135",
