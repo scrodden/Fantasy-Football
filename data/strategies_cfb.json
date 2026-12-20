@@ -75352,6 +75352,130 @@
         ]
       },
       "settled": false
+    },
+    "401874408": {
+      "game_id": "401874408",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-21T19:30Z",
+      "locked_at": "2026-12-20T17:14:52+00:00",
+      "home": "TXST",
+      "away": "WMU",
+      "home_full": "Texas State Bobcats",
+      "away_full": "Western Michigan Broncos",
+      "line": {
+        "home_spread": -13.5,
+        "total": 56.5,
+        "home_ml": -520,
+        "away_ml": 390,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 5.2,
+        "proj_total": 64.7,
+        "proj_home_score": 35.0,
+        "proj_away_score": 29.8,
+        "home_win_prob": 0.684
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "WMU",
+          "line": 13.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WMU +13.5",
+          "lean": -8.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "TXST",
+          "price": -520,
+          "stake": 100.0,
+          "pick": "TXST ML -520"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WMU",
+            "pick": "WMU ML +390",
+            "line": 390,
+            "price": 390,
+            "ev": 0.548,
+            "edge": 12.0,
+            "kelly": 0.0352,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WMU",
+            "pick": "WMU +13.5",
+            "line": 13.5,
+            "price": -110,
+            "ev": 0.355,
+            "edge": 8.3,
+            "kelly": 0.0977,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WMU",
+            "pick": "WMU ML +390",
+            "line": 390,
+            "price": 390,
+            "ev": 0.548,
+            "edge": 12.0,
+            "kelly": 0.0352,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 51.74,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WMU",
+            "pick": "WMU +13.5",
+            "line": 13.5,
+            "price": -110,
+            "ev": 0.355,
+            "edge": 8.3,
+            "kelly": 0.0977,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 143.6,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 56.5",
+            "line": 56.5,
+            "price": -110,
+            "ev": 0.318,
+            "edge": 8.2,
+            "kelly": 0.0875,
+            "confidence": "medium",
+            "book": null,
+            "stake": 128.6,
+            "bankroll_at_bet": 1469.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
