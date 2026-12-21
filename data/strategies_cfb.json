@@ -75476,6 +75476,254 @@
         ]
       },
       "settled": false
+    },
+    "401874409": {
+      "game_id": "401874409",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-22T18:30Z",
+      "locked_at": "2026-12-21T18:49:52+00:00",
+      "home": "M-OH",
+      "away": "DEL",
+      "home_full": "Miami (OH) RedHawks",
+      "away_full": "Delaware Blue Hens",
+      "line": {
+        "home_spread": 2.5,
+        "total": 55.5,
+        "home_ml": 114,
+        "away_ml": -135,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 5.9,
+        "proj_total": 57.6,
+        "proj_home_score": 31.7,
+        "proj_away_score": 25.8,
+        "home_win_prob": 0.647
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "M-OH",
+          "line": 2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "M-OH +2.5",
+          "lean": 8.4
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "M-OH",
+          "price": 114,
+          "stake": 100.0,
+          "pick": "M-OH ML +114"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "M-OH",
+            "pick": "M-OH ML +114",
+            "line": 114,
+            "price": 114,
+            "ev": 0.385,
+            "edge": 19.8,
+            "kelly": 0.0843,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "M-OH",
+            "pick": "M-OH +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.36,
+            "edge": 8.4,
+            "kelly": 0.0989,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "M-OH",
+            "pick": "M-OH ML +114",
+            "line": 114,
+            "price": 114,
+            "ev": 0.385,
+            "edge": 19.8,
+            "kelly": 0.0843,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 123.9,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "M-OH",
+            "pick": "M-OH +2.5",
+            "line": 2.5,
+            "price": -110,
+            "ev": 0.36,
+            "edge": 8.4,
+            "kelly": 0.0989,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 145.36,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 55.5",
+            "line": 55.5,
+            "price": -110,
+            "ev": 0.051,
+            "edge": 2.1,
+            "kelly": 0.0141,
+            "confidence": "low",
+            "book": null,
+            "stake": 20.72,
+            "bankroll_at_bet": 1469.77
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874410": {
+      "game_id": "401874410",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-22T22:00Z",
+      "locked_at": "2026-12-21T18:49:52+00:00",
+      "home": "GASO",
+      "away": "TOL",
+      "home_full": "Georgia Southern Eagles",
+      "away_full": "Toledo Rockets",
+      "line": {
+        "home_spread": -10.5,
+        "total": 53.5,
+        "home_ml": -425,
+        "away_ml": 330,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 6.8,
+        "proj_total": 47.1,
+        "proj_home_score": 26.9,
+        "proj_away_score": 20.1,
+        "home_win_prob": 0.7168
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "TOL",
+          "line": 10.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TOL +10.5",
+          "lean": -3.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "GASO",
+          "price": -425,
+          "stake": 100.0,
+          "pick": "GASO ML -425"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "TOL",
+            "pick": "TOL ML +330",
+            "line": 330,
+            "price": 330,
+            "ev": 0.218,
+            "edge": 6.0,
+            "kelly": 0.0165,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TOL",
+            "pick": "TOL +10.5",
+            "line": 10.5,
+            "price": -110,
+            "ev": 0.141,
+            "edge": 3.7,
+            "kelly": 0.0386,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 53.5",
+            "line": 53.5,
+            "price": -110,
+            "ev": 0.243,
+            "edge": 6.4,
+            "kelly": 0.0667,
+            "confidence": "medium",
+            "book": null,
+            "stake": 98.03,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "TOL",
+            "pick": "TOL ML +330",
+            "line": 330,
+            "price": 330,
+            "ev": 0.218,
+            "edge": 6.0,
+            "kelly": 0.0165,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 24.25,
+            "bankroll_at_bet": 1469.77
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "TOL",
+            "pick": "TOL +10.5",
+            "line": 10.5,
+            "price": -110,
+            "ev": 0.141,
+            "edge": 3.7,
+            "kelly": 0.0386,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 56.73,
+            "bankroll_at_bet": 1469.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
