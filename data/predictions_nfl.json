@@ -8760,7 +8760,8 @@
         "pick": "Under 45.5",
         "line": 45.5,
         "price": -110,
-        "edge": 8.7
+        "edge": 8.7,
+        "result": "loss"
       },
       {
         "market": "moneyline",
@@ -8768,7 +8769,8 @@
         "pick": "DET ML +163",
         "line": 163,
         "price": 163,
-        "edge": 7.1
+        "edge": 7.1,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -8776,10 +8778,18 @@
         "pick": "DET +3.5",
         "line": 3.5,
         "price": -110,
-        "edge": 1.9
+        "edge": 1.9,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 24,
+    "away_score": 27,
+    "actual_margin": -3,
+    "su_correct": false,
+    "brier": 0.3173,
+    "margin_err": 4.6,
+    "total_err": 14.2
   },
   "401873139": {
     "id": "401873139",
