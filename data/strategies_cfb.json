@@ -75805,6 +75805,224 @@
         "bankroll": []
       },
       "settled": false
+    },
+    "401874412": {
+      "game_id": "401874412",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-23T19:00Z",
+      "locked_at": "2026-12-22T16:37:55+00:00",
+      "home": "JXST",
+      "away": "UL",
+      "home_full": "Jacksonville State Gamecocks",
+      "away_full": "Louisiana Ragin' Cajuns",
+      "line": {
+        "home_spread": 3.0,
+        "total": 48.5,
+        "home_ml": 136,
+        "away_ml": -162,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.6,
+        "proj_total": 50.3,
+        "proj_home_score": 25.9,
+        "proj_away_score": 24.4,
+        "home_win_prob": 0.5351
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "JXST",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "JXST +3",
+          "lean": 4.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "JXST",
+          "price": 136,
+          "stake": 100.0,
+          "pick": "JXST ML +136"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "JXST",
+            "pick": "JXST ML +136",
+            "line": 136,
+            "price": 136,
+            "ev": 0.263,
+            "edge": 12.8,
+            "kelly": 0.0483,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "JXST",
+            "pick": "JXST +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.184,
+            "edge": 4.6,
+            "kelly": 0.0507,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "JXST",
+            "pick": "JXST ML +136",
+            "line": 136,
+            "price": 136,
+            "ev": 0.263,
+            "edge": 12.8,
+            "kelly": 0.0483,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 58.39,
+            "bankroll_at_bet": 1208.92
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "JXST",
+            "pick": "JXST +3",
+            "line": 3.0,
+            "price": -110,
+            "ev": 0.184,
+            "edge": 4.6,
+            "kelly": 0.0507,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 61.29,
+            "bankroll_at_bet": 1208.92
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874413": {
+      "game_id": "401874413",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-23T22:30Z",
+      "locked_at": "2026-12-22T16:37:55+00:00",
+      "home": "AFA",
+      "away": "UTSA",
+      "home_full": "Air Force Falcons",
+      "away_full": "UTSA Roadrunners",
+      "line": {
+        "home_spread": -10.0,
+        "total": 54.5,
+        "home_ml": -355,
+        "away_ml": 280,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -2.0,
+        "proj_total": 56.2,
+        "proj_home_score": 27.1,
+        "proj_away_score": 29.1,
+        "home_win_prob": 0.4933
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "UTSA",
+          "line": 10.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "UTSA +10",
+          "lean": -12.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "UTSA",
+          "price": 280,
+          "stake": 100.0,
+          "pick": "UTSA ML +280"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "UTSA",
+            "pick": "UTSA ML +280",
+            "line": 280,
+            "price": 280,
+            "ev": 0.925,
+            "edge": 25.4,
+            "kelly": 0.0826,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "UTSA",
+            "pick": "UTSA +10",
+            "line": 10.0,
+            "price": -110,
+            "ev": 0.505,
+            "edge": 12.0,
+            "kelly": 0.1388,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "UTSA",
+            "pick": "UTSA ML +280",
+            "line": 280,
+            "price": 280,
+            "ev": 0.925,
+            "edge": 25.4,
+            "kelly": 0.0826,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 99.86,
+            "bankroll_at_bet": 1208.92
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "UTSA",
+            "pick": "UTSA +10",
+            "line": 10.0,
+            "price": -110,
+            "ev": 0.505,
+            "edge": 12.0,
+            "kelly": 0.1388,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 167.8,
+            "bankroll_at_bet": 1208.92
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
