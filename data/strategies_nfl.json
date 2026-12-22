@@ -21619,7 +21619,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "NE +10.5",
-          "lean": -6.7
+          "lean": -6.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -21627,7 +21629,9 @@
           "team": "KC",
           "price": -590,
           "stake": 100.0,
-          "pick": "KC ML -590"
+          "pick": "KC ML -590",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -21642,7 +21646,9 @@
             "kelly": 0.103,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -21659,7 +21665,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 401.32,
-            "bankroll_at_bet": 3896.33
+            "bankroll_at_bet": 3896.33,
+            "result": "win",
+            "pnl": 364.84
           },
           {
             "market": "total",
@@ -21674,11 +21682,15 @@
             "confidence": "low",
             "book": null,
             "stake": 148.84,
-            "bankroll_at_bet": 3896.33
+            "bankroll_at_bet": 3896.33,
+            "result": "win",
+            "pnl": 135.31
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 23
     }
   }
 }

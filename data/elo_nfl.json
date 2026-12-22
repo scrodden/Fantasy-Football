@@ -10,11 +10,11 @@
   },
   "teams": {
     "12": {
-      "rating": 1568.7583304921109,
+      "rating": 1554.1615121020575,
       "name": "Chiefs",
       "abbr": "KC",
-      "gp": 15,
-      "last_date": "2026-12-13T18:00Z"
+      "gp": 16,
+      "last_date": "2026-12-22T01:15Z"
     },
     "33": {
       "rating": 1458.4249644644833,
@@ -87,11 +87,11 @@
       "last_date": "2026-12-20T18:00Z"
     },
     "17": {
-      "rating": 1566.634371173717,
+      "rating": 1581.2311895637704,
       "name": "Patriots",
       "abbr": "NE",
-      "gp": 14,
-      "last_date": "2026-12-11T01:15Z"
+      "gp": 15,
+      "last_date": "2026-12-22T01:15Z"
     },
     "11": {
       "rating": 1377.65444198445,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-21T01:20Z",
+    "last_game_date": "2026-12-22T01:15Z",
     "season": 2026,
-    "n_games": 818,
+    "n_games": 819,
     "signals": {
       "weather": true,
       "travel": true,

@@ -8813,7 +8813,8 @@
         "pick": "NE +10.5",
         "line": 10.5,
         "price": -110,
-        "edge": 6.7
+        "edge": 6.7,
+        "result": "win"
       },
       {
         "market": "total",
@@ -8821,7 +8822,524 @@
         "pick": "Under 38.5",
         "line": 38.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "loss"
+      }
+    ],
+    "settled": true,
+    "home_score": 20,
+    "away_score": 23,
+    "actual_margin": -3,
+    "su_correct": false,
+    "brier": 0.4213,
+    "margin_err": 6.8,
+    "total_err": 6.9
+  },
+  "401873140": {
+    "id": "401873140",
+    "league": "nfl",
+    "date": "2026-12-25T01:15Z",
+    "home": "PHI",
+    "away": "HOU",
+    "proj_margin": -4.1,
+    "proj_total": 39.9,
+    "home_win_prob": 0.3495,
+    "market": {
+      "home_spread": 7.0,
+      "total": 36.5,
+      "home_ml": 283,
+      "away_ml": -354
+    },
+    "bets": [
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "PHI ML +283",
+        "line": 283,
+        "price": 283,
+        "edge": 9.9
+      },
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "PHI +7",
+        "line": 7.0,
+        "price": -110,
+        "edge": 2.9
+      },
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 36.5",
+        "line": 36.5,
+        "price": -110,
+        "edge": 3.4
+      }
+    ],
+    "settled": false
+  },
+  "401873141": {
+    "id": "401873141",
+    "league": "nfl",
+    "date": "2026-12-25T18:00Z",
+    "home": "CHI",
+    "away": "GB",
+    "proj_margin": 4.7,
+    "proj_total": 51.1,
+    "home_win_prob": 0.6547,
+    "market": {
+      "home_spread": -3.5,
+      "total": 49.5,
+      "home_ml": -189,
+      "away_ml": 158
+    },
+    "bets": [],
+    "settled": false
+  },
+  "401873142": {
+    "id": "401873142",
+    "league": "nfl",
+    "date": "2026-12-25T21:30Z",
+    "home": "DEN",
+    "away": "BUF",
+    "proj_margin": -2.3,
+    "proj_total": 52.4,
+    "home_win_prob": 0.4175,
+    "market": {
+      "home_spread": 3.0,
+      "total": 51.5,
+      "home_ml": 146,
+      "away_ml": -174
+    },
+    "bets": [],
+    "settled": false
+  },
+  "401873143": {
+    "id": "401873143",
+    "league": "nfl",
+    "date": "2026-12-26T01:15Z",
+    "home": "SEA",
+    "away": "LAR",
+    "proj_margin": 3.1,
+    "proj_total": 33.3,
+    "home_win_prob": 0.6091,
+    "market": {
+      "home_spread": -3.5,
+      "total": 40.5,
+      "home_ml": -196,
+      "away_ml": 164
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "under",
+        "pick": "Under 40.5",
+        "line": 40.5,
+        "price": -110,
+        "edge": 7.2
+      },
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "LAR ML +164",
+        "line": 164,
+        "price": 164,
+        "edge": 2.7
+      }
+    ],
+    "settled": false
+  },
+  "401873145": {
+    "id": "401873145",
+    "league": "nfl",
+    "date": "2026-12-26T21:30Z",
+    "home": "IND",
+    "away": "CIN",
+    "proj_margin": -5.2,
+    "proj_total": 48.4,
+    "home_win_prob": 0.3208,
+    "market": {
+      "home_spread": 7.0,
+      "total": 53.5,
+      "home_ml": 261,
+      "away_ml": -322
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "under",
+        "pick": "Under 53.5",
+        "line": 53.5,
+        "price": -110,
+        "edge": 5.1
+      },
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "IND ML +261",
+        "line": 261,
+        "price": 261,
+        "edge": 5.4
+      },
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "IND +7",
+        "line": 7.0,
+        "price": -110,
+        "edge": 1.8
+      }
+    ],
+    "settled": false
+  },
+  "401873147": {
+    "id": "401873147",
+    "league": "nfl",
+    "date": "2026-12-27T01:00Z",
+    "home": "MIN",
+    "away": "WSH",
+    "proj_margin": 6.7,
+    "proj_total": 33.0,
+    "home_win_prob": 0.7215,
+    "market": {
+      "home_spread": -7.0,
+      "total": 41.5,
+      "home_ml": -311,
+      "away_ml": 252
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "under",
+        "pick": "Under 41.5",
+        "line": 41.5,
+        "price": -110,
+        "edge": 8.5
+      }
+    ],
+    "settled": false
+  },
+  "401873146": {
+    "id": "401873146",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "ATL",
+    "away": "TB",
+    "proj_margin": 0.1,
+    "proj_total": 44.3,
+    "home_win_prob": 0.4962,
+    "market": {
+      "home_spread": 3.0,
+      "total": 42.5,
+      "home_ml": 131,
+      "away_ml": -156
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "ATL +3",
+        "line": 3.0,
+        "price": -110,
+        "edge": 3.1
+      },
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "ATL ML +131",
+        "line": 131,
+        "price": 131,
+        "edge": 8.1
+      }
+    ],
+    "settled": false
+  },
+  "401873150": {
+    "id": "401873150",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "MIA",
+    "away": "LAC",
+    "proj_margin": -1.4,
+    "proj_total": 38.4,
+    "home_win_prob": 0.4407,
+    "market": {
+      "home_spread": 4.5,
+      "total": 41.5,
+      "home_ml": 186,
+      "away_ml": -223
+    },
+    "bets": [
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "MIA ML +186",
+        "line": 186,
+        "price": 186,
+        "edge": 10.5
+      },
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "MIA +4.5",
+        "line": 4.5,
+        "price": -110,
+        "edge": 3.1
+      },
+      {
+        "market": "total",
+        "side": "under",
+        "pick": "Under 41.5",
+        "line": 41.5,
+        "price": -110,
+        "edge": 3.1
+      }
+    ],
+    "settled": false
+  },
+  "401873148": {
+    "id": "401873148",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "NO",
+    "away": "ARI",
+    "proj_margin": 5.7,
+    "proj_total": 51.7,
+    "home_win_prob": 0.6901,
+    "market": {
+      "home_spread": -6.5,
+      "total": 44.5,
+      "home_ml": -264,
+      "away_ml": 217
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 44.5",
+        "line": 44.5,
+        "price": -110,
+        "edge": 7.2
+      }
+    ],
+    "settled": false
+  },
+  "401873151": {
+    "id": "401873151",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "NYJ",
+    "away": "NE",
+    "proj_margin": -3.2,
+    "proj_total": 45.4,
+    "home_win_prob": 0.4055,
+    "market": {
+      "home_spread": -1.5,
+      "total": 40.5,
+      "home_ml": -121,
+      "away_ml": 103
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "NE +1.5",
+        "line": 1.5,
+        "price": -110,
+        "edge": 4.7
+      },
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 40.5",
+        "line": 40.5,
+        "price": -110,
+        "edge": 4.9
+      },
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "NE ML +103",
+        "line": 103,
+        "price": 103,
+        "edge": 12.1
+      }
+    ],
+    "settled": false
+  },
+  "401873144": {
+    "id": "401873144",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "PIT",
+    "away": "CAR",
+    "proj_margin": 0.6,
+    "proj_total": 46.3,
+    "home_win_prob": 0.5104,
+    "market": {
+      "home_spread": 3.0,
+      "total": 42.5,
+      "home_ml": 128,
+      "away_ml": -151
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "home",
+        "pick": "PIT +3",
+        "line": 3.0,
+        "price": -110,
+        "edge": 3.6
+      },
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 42.5",
+        "line": 42.5,
+        "price": -110,
+        "edge": 3.8
+      },
+      {
+        "market": "moneyline",
+        "side": "home",
+        "pick": "PIT ML +128",
+        "line": 128,
+        "price": 128,
+        "edge": 8.9
+      }
+    ],
+    "settled": false
+  },
+  "401873149": {
+    "id": "401873149",
+    "league": "nfl",
+    "date": "2026-12-27T18:00Z",
+    "home": "BAL",
+    "away": "CLE",
+    "proj_margin": 1.8,
+    "proj_total": 39.7,
+    "home_win_prob": 0.5632,
+    "market": {
+      "home_spread": -3.0,
+      "total": 40.5,
+      "home_ml": -146,
+      "away_ml": 123
+    },
+    "bets": [],
+    "settled": false
+  },
+  "401873152": {
+    "id": "401873152",
+    "league": "nfl",
+    "date": "2026-12-27T21:05Z",
+    "home": "LV",
+    "away": "TEN",
+    "proj_margin": 2.5,
+    "proj_total": 56.4,
+    "home_win_prob": 0.585,
+    "market": {
+      "home_spread": -3.0,
+      "total": 51.5,
+      "home_ml": -156,
+      "away_ml": 132
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 51.5",
+        "line": 51.5,
+        "price": -110,
+        "edge": 4.9
+      }
+    ],
+    "settled": false
+  },
+  "401873153": {
+    "id": "401873153",
+    "league": "nfl",
+    "date": "2026-12-27T21:25Z",
+    "home": "KC",
+    "away": "SF",
+    "proj_margin": -5.0,
+    "proj_total": 46.2,
+    "home_win_prob": 0.3363,
+    "market": {
+      "home_spread": 3.0,
+      "total": 47.5,
+      "home_ml": 149,
+      "away_ml": -177
+    },
+    "bets": [
+      {
+        "market": "spread",
+        "side": "away",
+        "pick": "SF -3",
+        "line": -3.0,
+        "price": -110,
+        "edge": 2.0
+      },
+      {
+        "market": "moneyline",
+        "side": "away",
+        "pick": "SF ML -177",
+        "line": -177,
+        "price": -177,
+        "edge": 5.0
+      }
+    ],
+    "settled": false
+  },
+  "401873154": {
+    "id": "401873154",
+    "league": "nfl",
+    "date": "2026-12-28T01:20Z",
+    "home": "DAL",
+    "away": "JAX",
+    "proj_margin": -4.6,
+    "proj_total": 57.7,
+    "home_win_prob": 0.3466,
+    "market": {
+      "home_spread": 3.5,
+      "total": 53.5,
+      "home_ml": 172,
+      "away_ml": -205
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 53.5",
+        "line": 53.5,
+        "price": -110,
+        "edge": 4.2
+      }
+    ],
+    "settled": false
+  },
+  "401873155": {
+    "id": "401873155",
+    "league": "nfl",
+    "date": "2026-12-29T01:15Z",
+    "home": "DET",
+    "away": "NYG",
+    "proj_margin": 6.9,
+    "proj_total": 51.6,
+    "home_win_prob": 0.7244,
+    "market": {
+      "home_spread": -6.0,
+      "total": 48.5,
+      "home_ml": -276,
+      "away_ml": 226
+    },
+    "bets": [
+      {
+        "market": "total",
+        "side": "over",
+        "pick": "Over 48.5",
+        "line": 48.5,
+        "price": -110,
+        "edge": 3.1
       }
     ],
     "settled": false
