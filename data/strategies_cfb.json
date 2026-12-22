@@ -75263,7 +75263,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "MTSU +7",
-          "lean": 7.7
+          "lean": 7.7,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -75271,7 +75273,9 @@
           "team": "MTSU",
           "price": 220,
           "stake": 100.0,
-          "pick": "MTSU ML +220"
+          "pick": "MTSU ML +220",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -75286,7 +75290,9 @@
             "kelly": 0.0668,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -75300,7 +75306,9 @@
             "kelly": 0.0905,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -75317,7 +75325,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 98.18,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "loss",
+            "pnl": -98.18
           },
           {
             "market": "spread",
@@ -75332,7 +75342,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 133.01,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "loss",
+            "pnl": -133.01
           },
           {
             "market": "total",
@@ -75347,11 +75359,15 @@
             "confidence": "low",
             "book": null,
             "stake": 53.65,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "win",
+            "pnl": 48.77
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 10,
+      "away_score": 45
     },
     "401874408": {
       "game_id": "401874408",
@@ -75387,7 +75403,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "WMU +13.5",
-          "lean": -8.3
+          "lean": -8.3,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -75395,7 +75413,9 @@
           "team": "TXST",
           "price": -520,
           "stake": 100.0,
-          "pick": "TXST ML -520"
+          "pick": "TXST ML -520",
+          "result": "win",
+          "pnl": 19.23
         },
         "value": [
           {
@@ -75410,7 +75430,9 @@
             "kelly": 0.0352,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -75424,7 +75446,9 @@
             "kelly": 0.0977,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -75441,7 +75465,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 51.74,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "loss",
+            "pnl": -51.74
           },
           {
             "market": "spread",
@@ -75456,7 +75482,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 143.6,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "loss",
+            "pnl": -143.6
           },
           {
             "market": "total",
@@ -75471,11 +75499,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 128.6,
-            "bankroll_at_bet": 1469.77
+            "bankroll_at_bet": 1469.77,
+            "result": "win",
+            "pnl": 116.91
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 65,
+      "away_score": 17
     },
     "401874409": {
       "game_id": "401874409",
@@ -75722,6 +75754,55 @@
             "bankroll_at_bet": 1469.77
           }
         ]
+      },
+      "settled": false
+    },
+    "401874411": {
+      "game_id": "401874411",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-23T01:30Z",
+      "locked_at": "2026-12-22T01:19:21+00:00",
+      "home": "WASH",
+      "away": "ASU",
+      "home_full": "Washington Huskies",
+      "away_full": "Arizona State Sun Devils",
+      "line": {
+        "home_spread": -9.5,
+        "total": 49.5,
+        "home_ml": -355,
+        "away_ml": 280,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 10.2,
+        "proj_total": 48.9,
+        "proj_home_score": 29.6,
+        "proj_away_score": 19.3,
+        "home_win_prob": 0.7821
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "WASH",
+          "line": -9.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WASH -9.5",
+          "lean": 0.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "WASH",
+          "price": -355,
+          "stake": 100.0,
+          "pick": "WASH ML -355"
+        },
+        "value": [],
+        "bankroll": []
       },
       "settled": false
     }
