@@ -76023,6 +76023,225 @@
         ]
       },
       "settled": false
+    },
+    "401915245": {
+      "game_id": "401915245",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-24T00:30Z",
+      "locked_at": "2026-12-22T21:55:14+00:00",
+      "home": "ORST",
+      "away": "STAN",
+      "home_full": "Oregon State Beavers",
+      "away_full": "Stanford Cardinal",
+      "line": {
+        "home_spread": -1.5,
+        "total": 64.5,
+        "home_ml": -118,
+        "away_ml": -102,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": -1.2,
+        "proj_total": 67.7,
+        "proj_home_score": 33.3,
+        "proj_away_score": 34.5,
+        "home_win_prob": 0.4809
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "STAN",
+          "line": 1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "STAN +1.5",
+          "lean": -2.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "STAN",
+          "price": -102,
+          "stake": 100.0,
+          "pick": "STAN ML -102"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "STAN",
+            "pick": "STAN +1.5",
+            "line": 1.5,
+            "price": -110,
+            "ev": 0.091,
+            "edge": 2.7,
+            "kelly": 0.025,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 64.5",
+            "line": 64.5,
+            "price": -110,
+            "ev": 0.101,
+            "edge": 3.2,
+            "kelly": 0.0279,
+            "confidence": "low",
+            "book": null,
+            "stake": 33.73,
+            "bankroll_at_bet": 1208.92
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "STAN",
+            "pick": "STAN +1.5",
+            "line": 1.5,
+            "price": -110,
+            "ev": 0.091,
+            "edge": 2.7,
+            "kelly": 0.025,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 30.22,
+            "bankroll_at_bet": 1208.92
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874414": {
+      "game_id": "401874414",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-24T02:00Z",
+      "locked_at": "2026-12-22T21:55:14+00:00",
+      "home": "UNM",
+      "away": "LIB",
+      "home_full": "New Mexico Lobos",
+      "away_full": "Liberty Flames",
+      "line": {
+        "home_spread": 3.5,
+        "total": 43.5,
+        "home_ml": 142,
+        "away_ml": -170,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 3.8,
+        "proj_total": 49.1,
+        "proj_home_score": 26.4,
+        "proj_away_score": 22.6,
+        "home_win_prob": 0.5899
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "UNM",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "UNM +3.5",
+          "lean": 7.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UNM",
+          "price": 142,
+          "stake": 100.0,
+          "pick": "UNM ML +142"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UNM",
+            "pick": "UNM ML +142",
+            "line": 142,
+            "price": 142,
+            "ev": 0.428,
+            "edge": 19.4,
+            "kelly": 0.0753,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "UNM",
+            "pick": "UNM +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.311,
+            "edge": 7.3,
+            "kelly": 0.0855,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UNM",
+            "pick": "UNM ML +142",
+            "line": 142,
+            "price": 142,
+            "ev": 0.428,
+            "edge": 19.4,
+            "kelly": 0.0753,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 91.03,
+            "bankroll_at_bet": 1208.92
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "UNM",
+            "pick": "UNM +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.311,
+            "edge": 7.3,
+            "kelly": 0.0855,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 103.36,
+            "bankroll_at_bet": 1208.92
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.208,
+            "edge": 5.6,
+            "kelly": 0.0572,
+            "confidence": "medium",
+            "book": null,
+            "stake": 69.15,
+            "bankroll_at_bet": 1208.92
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
