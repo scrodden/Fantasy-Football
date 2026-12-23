@@ -75878,7 +75878,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "JXST +3",
-          "lean": 4.6
+          "lean": 4.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -75886,7 +75888,9 @@
           "team": "JXST",
           "price": 136,
           "stake": 100.0,
-          "pick": "JXST ML +136"
+          "pick": "JXST ML +136",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -75901,7 +75905,9 @@
             "kelly": 0.0483,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -75915,7 +75921,9 @@
             "kelly": 0.0507,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -75932,7 +75940,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 58.39,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "loss",
+            "pnl": -58.39
           },
           {
             "market": "spread",
@@ -75947,11 +75957,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 61.29,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "loss",
+            "pnl": -61.29
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 25,
+      "away_score": 31
     },
     "401874413": {
       "game_id": "401874413",
@@ -76399,6 +76413,86 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 22.09,
+            "bankroll_at_bet": 1578.04
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874416": {
+      "game_id": "401874416",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-25T00:00Z",
+      "locked_at": "2026-12-23T22:47:47+00:00",
+      "home": "UNLV",
+      "away": "SDSU",
+      "home_full": "UNLV Rebels",
+      "away_full": "San Diego State Aztecs",
+      "line": {
+        "home_spread": -3.0,
+        "total": 50.5,
+        "home_ml": -148,
+        "away_ml": 124,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 3.8,
+        "proj_total": 52.0,
+        "proj_home_score": 27.9,
+        "proj_away_score": 24.1,
+        "home_win_prob": 0.6159
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "UNLV",
+          "line": -3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "UNLV -3",
+          "lean": 0.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UNLV",
+          "price": -148,
+          "stake": 100.0,
+          "pick": "UNLV ML -148"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UNLV",
+            "pick": "UNLV ML -148",
+            "line": -148,
+            "price": -148,
+            "ev": 0.032,
+            "edge": 4.4,
+            "kelly": 0.0119,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UNLV",
+            "pick": "UNLV ML -148",
+            "line": -148,
+            "price": -148,
+            "ev": 0.032,
+            "edge": 4.4,
+            "kelly": 0.0119,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 18.78,
             "bankroll_at_bet": 1578.04
           }
         ]

@@ -21691,6 +21691,130 @@
       "settled": true,
       "home_score": 20,
       "away_score": 23
+    },
+    "401873140": {
+      "game_id": "401873140",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T01:15Z",
+      "locked_at": "2026-12-23T22:44:16+00:00",
+      "home": "PHI",
+      "away": "HOU",
+      "home_full": "Philadelphia Eagles",
+      "away_full": "Houston Texans",
+      "line": {
+        "home_spread": 7.0,
+        "total": 35.5,
+        "home_ml": 287,
+        "away_ml": -358,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -4.1,
+        "proj_total": 41.1,
+        "proj_home_score": 18.5,
+        "proj_away_score": 22.6,
+        "home_win_prob": 0.3492
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "PHI",
+          "line": 7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "PHI +7",
+          "lean": 2.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "HOU",
+          "price": -358,
+          "stake": 100.0,
+          "pick": "HOU ML -358"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI ML +287",
+            "line": 287,
+            "price": 287,
+            "ev": 0.351,
+            "edge": 10.1,
+            "kelly": 0.0306,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.145,
+            "edge": 2.9,
+            "kelly": 0.0398,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI ML +287",
+            "line": 287,
+            "price": 287,
+            "ev": 0.351,
+            "edge": 10.1,
+            "kelly": 0.0306,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 153.67,
+            "bankroll_at_bet": 5021.83
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 35.5",
+            "line": 35.5,
+            "price": -110,
+            "ev": 0.262,
+            "edge": 5.6,
+            "kelly": 0.072,
+            "confidence": "medium",
+            "book": null,
+            "stake": 361.57,
+            "bankroll_at_bet": 5021.83
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "PHI",
+            "pick": "PHI +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.145,
+            "edge": 2.9,
+            "kelly": 0.0398,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 199.87,
+            "bankroll_at_bet": 5021.83
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

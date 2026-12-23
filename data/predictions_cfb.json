@@ -31720,7 +31720,8 @@
         "pick": "JXST ML +114",
         "line": 114,
         "price": 114,
-        "edge": 9.5
+        "edge": 9.5,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31728,10 +31729,18 @@
         "pick": "JXST +2.5",
         "line": 2.5,
         "price": -110,
-        "edge": 4.1
+        "edge": 4.1,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 25,
+    "away_score": 31,
+    "actual_margin": -6,
+    "su_correct": false,
+    "brier": 0.2952,
+    "margin_err": 7.6,
+    "total_err": 5.4
   },
   "401874413": {
     "id": "401874413",
