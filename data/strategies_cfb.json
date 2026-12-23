@@ -76280,6 +76280,130 @@
         ]
       },
       "settled": false
+    },
+    "401874415": {
+      "game_id": "401874415",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-24T19:30Z",
+      "locked_at": "2026-12-23T17:11:24+00:00",
+      "home": "TULN",
+      "away": "WYO",
+      "home_full": "Tulane Green Wave",
+      "away_full": "Wyoming Cowboys",
+      "line": {
+        "home_spread": 1.5,
+        "total": 46.5,
+        "home_ml": 102,
+        "away_ml": -122,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -3.4,
+        "proj_total": 41.6,
+        "proj_home_score": 19.1,
+        "proj_away_score": 22.5,
+        "home_win_prob": 0.417
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "WYO",
+          "line": -1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WYO -1.5",
+          "lean": -1.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "WYO",
+          "price": -122,
+          "stake": 100.0,
+          "pick": "WYO ML -122"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WYO",
+            "pick": "WYO ML -122",
+            "line": -122,
+            "price": -122,
+            "ev": 0.061,
+            "edge": 5.7,
+            "kelly": 0.0186,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WYO",
+            "pick": "WYO -1.5",
+            "line": -1.5,
+            "price": -110,
+            "ev": 0.051,
+            "edge": 1.9,
+            "kelly": 0.014,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 46.5",
+            "line": 46.5,
+            "price": -110,
+            "ev": 0.177,
+            "edge": 4.9,
+            "kelly": 0.0488,
+            "confidence": "low",
+            "book": null,
+            "stake": 77.01,
+            "bankroll_at_bet": 1578.04
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "WYO",
+            "pick": "WYO ML -122",
+            "line": -122,
+            "price": -122,
+            "ev": 0.061,
+            "edge": 5.7,
+            "kelly": 0.0186,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 29.35,
+            "bankroll_at_bet": 1578.04
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "WYO",
+            "pick": "WYO -1.5",
+            "line": -1.5,
+            "price": -110,
+            "ev": 0.051,
+            "edge": 1.9,
+            "kelly": 0.014,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 22.09,
+            "bankroll_at_bet": 1578.04
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
