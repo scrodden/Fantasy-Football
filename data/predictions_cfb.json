@@ -31676,7 +31676,8 @@
         "pick": "WASH -5.5",
         "line": -5.5,
         "price": -110,
-        "edge": 4.1
+        "edge": 4.1,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -31684,10 +31685,18 @@
         "pick": "WASH ML -218",
         "line": -218,
         "price": -218,
-        "edge": 10.0
+        "edge": 10.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 41,
+    "away_score": 23,
+    "actual_margin": 18,
+    "su_correct": true,
+    "brier": 0.0589,
+    "margin_err": 8.4,
+    "total_err": 15.1
   },
   "401874412": {
     "id": "401874412",

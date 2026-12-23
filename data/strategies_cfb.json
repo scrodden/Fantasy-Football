@@ -75823,7 +75823,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "WASH -9.5",
-          "lean": 0.7
+          "lean": 0.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -75831,12 +75833,16 @@
           "team": "WASH",
           "price": -355,
           "stake": 100.0,
-          "pick": "WASH ML -355"
+          "pick": "WASH ML -355",
+          "result": "win",
+          "pnl": 28.17
         },
         "value": [],
         "bankroll": []
       },
-      "settled": false
+      "settled": true,
+      "home_score": 41,
+      "away_score": 23
     },
     "401874412": {
       "game_id": "401874412",
