@@ -31764,7 +31764,8 @@
         "pick": "UTSA ML +245",
         "line": 245,
         "price": 245,
-        "edge": 24.2
+        "edge": 24.2,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -31772,7 +31773,8 @@
         "pick": "UTSA +7.5",
         "line": 7.5,
         "price": -110,
-        "edge": 9.9
+        "edge": 9.9,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -31780,10 +31782,18 @@
         "pick": "Over 53.5",
         "line": 53.5,
         "price": -110,
-        "edge": 2.6
+        "edge": 2.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 31,
+    "away_score": 7,
+    "actual_margin": 24,
+    "su_correct": false,
+    "brier": 0.2706,
+    "margin_err": 26.4,
+    "total_err": 18.1
   },
   "401915245": {
     "id": "401915245",

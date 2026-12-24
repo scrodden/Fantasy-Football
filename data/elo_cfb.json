@@ -766,11 +766,11 @@
       "last_date": "2026-11-27T17:00Z"
     },
     "2636": {
-      "rating": 1702.4725346548369,
+      "rating": 1632.2711398038516,
       "name": "UTSA",
       "abbr": "UTSA",
-      "gp": 13,
-      "last_date": "2026-12-06T01:00Z"
+      "gp": 14,
+      "last_date": "2026-12-23T22:30Z"
     },
     "338": {
       "rating": 1438.985962290544,
@@ -780,11 +780,11 @@
       "last_date": "2026-12-15T22:30Z"
     },
     "2005": {
-      "rating": 1569.1828573515777,
+      "rating": 1639.384252202563,
       "name": "Air Force",
       "abbr": "AFA",
-      "gp": 12,
-      "last_date": "2026-11-27T21:30Z"
+      "gp": 13,
+      "last_date": "2026-12-23T22:30Z"
     },
     "2771": {
       "rating": 1309.2309455743602,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-23T19:00Z",
+    "last_game_date": "2026-12-23T22:30Z",
     "season": 2026,
-    "n_games": 2823,
+    "n_games": 2824,
     "signals": {
       "weather": true,
       "travel": true,

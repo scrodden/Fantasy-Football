@@ -76001,7 +76001,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UTSA +10",
-          "lean": -12.0
+          "lean": -12.0,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -76009,7 +76011,9 @@
           "team": "UTSA",
           "price": 280,
           "stake": 100.0,
-          "pick": "UTSA ML +280"
+          "pick": "UTSA ML +280",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -76024,7 +76028,9 @@
             "kelly": 0.0826,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -76038,7 +76044,9 @@
             "kelly": 0.1388,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -76055,7 +76063,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 99.86,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "loss",
+            "pnl": -99.86
           },
           {
             "market": "spread",
@@ -76070,11 +76080,15 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 167.8,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "loss",
+            "pnl": -167.8
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 31,
+      "away_score": 7
     },
     "401915245": {
       "game_id": "401915245",
