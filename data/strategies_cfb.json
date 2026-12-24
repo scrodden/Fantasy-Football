@@ -76124,7 +76124,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "STAN +1.5",
-          "lean": -2.7
+          "lean": -2.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -76132,7 +76134,9 @@
           "team": "STAN",
           "price": -102,
           "stake": 100.0,
-          "pick": "STAN ML -102"
+          "pick": "STAN ML -102",
+          "result": "win",
+          "pnl": 98.04
         },
         "value": [
           {
@@ -76147,7 +76151,9 @@
             "kelly": 0.025,
             "confidence": "low",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -76164,7 +76170,9 @@
             "confidence": "low",
             "book": null,
             "stake": 33.73,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "win",
+            "pnl": 30.66
           },
           {
             "market": "spread",
@@ -76179,11 +76187,15 @@
             "confidence": "low",
             "book": "Draft Kings",
             "stake": 30.22,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "win",
+            "pnl": 27.47
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 35,
+      "away_score": 50
     },
     "401874414": {
       "game_id": "401874414",
@@ -76219,7 +76231,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UNM +3.5",
-          "lean": 7.3
+          "lean": 7.3,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -76227,7 +76241,9 @@
           "team": "UNM",
           "price": 142,
           "stake": 100.0,
-          "pick": "UNM ML +142"
+          "pick": "UNM ML +142",
+          "result": "win",
+          "pnl": 142.0
         },
         "value": [
           {
@@ -76242,7 +76258,9 @@
             "kelly": 0.0753,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 142.0
           },
           {
             "market": "spread",
@@ -76256,7 +76274,9 @@
             "kelly": 0.0855,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -76273,7 +76293,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 91.03,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "win",
+            "pnl": 129.26
           },
           {
             "market": "spread",
@@ -76288,7 +76310,9 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 103.36,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "win",
+            "pnl": 93.96
           },
           {
             "market": "total",
@@ -76303,11 +76327,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 69.15,
-            "bankroll_at_bet": 1208.92
+            "bankroll_at_bet": 1208.92,
+            "result": "win",
+            "pnl": 62.86
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 20
     },
     "401874415": {
       "game_id": "401874415",
