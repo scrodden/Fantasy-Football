@@ -21815,6 +21815,151 @@
         ]
       },
       "settled": false
+    },
+    "401873141": {
+      "game_id": "401873141",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T18:00Z",
+      "locked_at": "2026-12-24T18:32:29+00:00",
+      "home": "CHI",
+      "away": "GB",
+      "home_full": "Chicago Bears",
+      "away_full": "Green Bay Packers",
+      "line": {
+        "home_spread": -3.5,
+        "total": 48.5,
+        "home_ml": -173,
+        "away_ml": 145,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 4.7,
+        "proj_total": 52.7,
+        "proj_home_score": 28.7,
+        "proj_away_score": 24.0,
+        "home_win_prob": 0.6527
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "CHI",
+          "line": -3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CHI -3.5",
+          "lean": 1.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "CHI",
+          "price": -173,
+          "stake": 100.0,
+          "pick": "CHI ML -173"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 48.5",
+            "line": 48.5,
+            "price": -110,
+            "ev": 0.188,
+            "edge": 4.2,
+            "kelly": 0.0516,
+            "confidence": "medium",
+            "book": null,
+            "stake": 259.13,
+            "bankroll_at_bet": 5021.83
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873142": {
+      "game_id": "401873142",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T21:30Z",
+      "locked_at": "2026-12-24T18:32:29+00:00",
+      "home": "DEN",
+      "away": "BUF",
+      "home_full": "Denver Broncos",
+      "away_full": "Buffalo Bills",
+      "line": {
+        "home_spread": 3.0,
+        "total": 52.5,
+        "home_ml": 148,
+        "away_ml": -176,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": -2.3,
+        "proj_total": 52.5,
+        "proj_home_score": 25.1,
+        "proj_away_score": 27.4,
+        "home_win_prob": 0.4172
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "DEN",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "DEN +3",
+          "lean": 0.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "BUF",
+          "price": -176,
+          "stake": 100.0,
+          "pick": "BUF ML -176"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "DEN",
+            "pick": "DEN ML +148",
+            "line": 148,
+            "price": 148,
+            "ev": 0.035,
+            "edge": 3.0,
+            "kelly": 0.0059,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "DEN",
+            "pick": "DEN ML +148",
+            "line": 148,
+            "price": 148,
+            "ev": 0.035,
+            "edge": 3.0,
+            "kelly": 0.0059,
+            "confidence": "low",
+            "book": "Draft Kings",
+            "stake": 29.63,
+            "bankroll_at_bet": 5021.83
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
