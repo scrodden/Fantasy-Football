@@ -31923,10 +31923,18 @@
         "pick": "Under 45.5",
         "line": 45.5,
         "price": -110,
-        "edge": 4.1
+        "edge": 4.1,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 26,
+    "away_score": 34,
+    "actual_margin": -8,
+    "su_correct": true,
+    "brier": 0.1676,
+    "margin_err": 4.4,
+    "total_err": 18.6
   },
   "401874416": {
     "id": "401874416",

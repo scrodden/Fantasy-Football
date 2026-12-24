@@ -276,11 +276,11 @@
       "last_date": "2026-09-05T21:00Z"
     },
     "2655": {
-      "rating": 1465.534663213155,
+      "rating": 1433.344805077617,
       "name": "Tulane",
       "abbr": "TULN",
-      "gp": 12,
-      "last_date": "2026-11-28T20:30Z"
+      "gp": 13,
+      "last_date": "2026-12-24T19:30Z"
     },
     "2545": {
       "rating": 1353.5259151911403,
@@ -1354,11 +1354,11 @@
       "last_date": "2026-12-23T01:40Z"
     },
     "2751": {
-      "rating": 1472.5542640639287,
+      "rating": 1504.7441221994668,
       "name": "Wyoming",
       "abbr": "WYO",
-      "gp": 12,
-      "last_date": "2026-11-28T17:00Z"
+      "gp": 13,
+      "last_date": "2026-12-24T19:30Z"
     },
     "264": {
       "rating": 1851.636732771776,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-24T02:00Z",
+    "last_game_date": "2026-12-24T19:30Z",
     "season": 2026,
-    "n_games": 2826,
+    "n_games": 2827,
     "signals": {
       "weather": true,
       "travel": true,
