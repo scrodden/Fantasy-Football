@@ -76785,6 +76785,348 @@
         ]
       },
       "settled": false
+    },
+    "401874419": {
+      "game_id": "401874419",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-26T20:30Z",
+      "locked_at": "2026-12-25T19:44:07+00:00",
+      "home": "UNC",
+      "away": "ILL",
+      "home_full": "North Carolina Tar Heels",
+      "away_full": "Illinois Fighting Illini",
+      "line": {
+        "home_spread": -7.0,
+        "total": 47.5,
+        "home_ml": -270,
+        "away_ml": 220,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 3.4,
+        "proj_total": 46.4,
+        "proj_home_score": 24.9,
+        "proj_away_score": 21.5,
+        "home_win_prob": 0.6245
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "ILL",
+          "line": 7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "ILL +7",
+          "lean": -3.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UNC",
+          "price": -270,
+          "stake": 100.0,
+          "pick": "UNC ML -270"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "ILL",
+            "pick": "ILL ML +220",
+            "line": 220,
+            "price": 220,
+            "ev": 0.202,
+            "edge": 7.6,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "ILL",
+            "pick": "ILL +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.136,
+            "edge": 3.6,
+            "kelly": 0.0373,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "ILL",
+            "pick": "ILL ML +220",
+            "line": 220,
+            "price": 220,
+            "ev": 0.202,
+            "edge": 7.6,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 34.69,
+            "bankroll_at_bet": 1514.73
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "ILL",
+            "pick": "ILL +7",
+            "line": 7.0,
+            "price": -110,
+            "ev": 0.136,
+            "edge": 3.6,
+            "kelly": 0.0373,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 56.5,
+            "bankroll_at_bet": 1514.73
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874420": {
+      "game_id": "401874420",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-26T22:30Z",
+      "locked_at": "2026-12-25T19:44:07+00:00",
+      "home": "CMU",
+      "away": "MRSH",
+      "home_full": "Central Michigan Chippewas",
+      "away_full": "Marshall Thundering Herd",
+      "line": {
+        "home_spread": 3.5,
+        "total": 44.5,
+        "home_ml": 145,
+        "away_ml": -175,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 3.5,
+        "proj_total": 44.4,
+        "proj_home_score": 23.9,
+        "proj_away_score": 20.4,
+        "home_win_prob": 0.5814
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "CMU",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "CMU +3.5",
+          "lean": 7.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "CMU",
+          "price": 145,
+          "stake": 100.0,
+          "pick": "CMU ML +145"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "CMU",
+            "pick": "CMU ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.424,
+            "edge": 19.1,
+            "kelly": 0.0732,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "CMU",
+            "pick": "CMU +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.297,
+            "edge": 7.0,
+            "kelly": 0.0818,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "CMU",
+            "pick": "CMU ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.424,
+            "edge": 19.1,
+            "kelly": 0.0732,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 110.88,
+            "bankroll_at_bet": 1514.73
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "CMU",
+            "pick": "CMU +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.297,
+            "edge": 7.0,
+            "kelly": 0.0818,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 123.9,
+            "bankroll_at_bet": 1514.73
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874422": {
+      "game_id": "401874422",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-27T00:30Z",
+      "locked_at": "2026-12-25T19:44:07+00:00",
+      "home": "UCF",
+      "away": "MINN",
+      "home_full": "UCF Knights",
+      "away_full": "Minnesota Golden Gophers",
+      "line": {
+        "home_spread": -3.5,
+        "total": 41.5,
+        "home_ml": -170,
+        "away_ml": 142,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.2,
+        "proj_total": 51.0,
+        "proj_home_score": 26.1,
+        "proj_away_score": 24.9,
+        "home_win_prob": 0.5555
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "MINN",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "MINN +3.5",
+          "lean": -2.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UCF",
+          "price": -170,
+          "stake": 100.0,
+          "pick": "UCF ML -170"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "MINN",
+            "pick": "MINN ML +142",
+            "line": 142,
+            "price": 142,
+            "ev": 0.076,
+            "edge": 4.8,
+            "kelly": 0.0133,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "MINN",
+            "pick": "MINN +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.071,
+            "edge": 2.3,
+            "kelly": 0.0195,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 41.5",
+            "line": 41.5,
+            "price": -110,
+            "ev": 0.37,
+            "edge": 9.5,
+            "kelly": 0.1017,
+            "confidence": "high",
+            "book": null,
+            "stake": 154.05,
+            "bankroll_at_bet": 1514.73
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "MINN",
+            "pick": "MINN ML +142",
+            "line": 142,
+            "price": 142,
+            "ev": 0.076,
+            "edge": 4.8,
+            "kelly": 0.0133,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 20.15,
+            "bankroll_at_bet": 1514.73
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "MINN",
+            "pick": "MINN +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.071,
+            "edge": 2.3,
+            "kelly": 0.0195,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 29.54,
+            "bankroll_at_bet": 1514.73
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

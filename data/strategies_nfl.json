@@ -22071,6 +22071,195 @@
         ]
       },
       "settled": false
+    },
+    "401873145": {
+      "game_id": "401873145",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-26T21:30Z",
+      "locked_at": "2026-12-25T19:40:26+00:00",
+      "home": "IND",
+      "away": "CIN",
+      "home_full": "Indianapolis Colts",
+      "away_full": "Cincinnati Bengals",
+      "line": {
+        "home_spread": 8.5,
+        "total": 53.5,
+        "home_ml": 319,
+        "away_ml": -405,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -5.3,
+        "proj_total": 48.4,
+        "proj_home_score": 21.6,
+        "proj_away_score": 26.9,
+        "home_win_prob": 0.3129
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "IND",
+          "line": 8.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "IND +8.5",
+          "lean": 3.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "CIN",
+          "price": -405,
+          "stake": 100.0,
+          "pick": "CIN ML -405"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "IND",
+            "pick": "IND ML +319",
+            "line": 319,
+            "price": 319,
+            "ev": 0.311,
+            "edge": 8.4,
+            "kelly": 0.0244,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "IND",
+            "pick": "IND +8.5",
+            "line": 8.5,
+            "price": -110,
+            "ev": 0.164,
+            "edge": 3.2,
+            "kelly": 0.045,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "IND",
+            "pick": "IND ML +319",
+            "line": 319,
+            "price": 319,
+            "ev": 0.311,
+            "edge": 8.4,
+            "kelly": 0.0244,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 114.39,
+            "bankroll_at_bet": 4688.29
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 53.5",
+            "line": 53.5,
+            "price": -110,
+            "ev": 0.236,
+            "edge": 5.1,
+            "kelly": 0.0648,
+            "confidence": "medium",
+            "book": null,
+            "stake": 303.8,
+            "bankroll_at_bet": 4688.29
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "IND",
+            "pick": "IND +8.5",
+            "line": 8.5,
+            "price": -110,
+            "ev": 0.164,
+            "edge": 3.2,
+            "kelly": 0.045,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 210.97,
+            "bankroll_at_bet": 4688.29
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873147": {
+      "game_id": "401873147",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-27T01:00Z",
+      "locked_at": "2026-12-25T19:40:26+00:00",
+      "home": "MIN",
+      "away": "WSH",
+      "home_full": "Minnesota Vikings",
+      "away_full": "Washington Commanders",
+      "line": {
+        "home_spread": -7.0,
+        "total": 42.5,
+        "home_ml": -328,
+        "away_ml": 265,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 6.7,
+        "proj_total": 33.1,
+        "proj_home_score": 19.9,
+        "proj_away_score": 13.2,
+        "home_win_prob": 0.7224
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "WSH",
+          "line": 7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WSH +7",
+          "lean": -0.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "MIN",
+          "price": -328,
+          "stake": 100.0,
+          "pick": "MIN ML -328"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 42.5",
+            "line": 42.5,
+            "price": -110,
+            "ev": 0.445,
+            "edge": 9.4,
+            "kelly": 0.1224,
+            "confidence": "high",
+            "book": null,
+            "stake": 573.85,
+            "bankroll_at_bet": 4688.29
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
