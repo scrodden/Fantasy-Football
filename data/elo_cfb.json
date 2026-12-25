@@ -1053,11 +1053,11 @@
       "last_date": "2026-11-29T02:30Z"
     },
     "2439": {
-      "rating": 1617.0877733556683,
+      "rating": 1646.5484955422394,
       "name": "UNLV",
       "abbr": "UNLV",
-      "gp": 12,
-      "last_date": "2026-11-29T02:00Z"
+      "gp": 13,
+      "last_date": "2026-12-25T00:00Z"
     },
     "2393": {
       "rating": 1296.1627637741863,
@@ -1256,11 +1256,11 @@
       "last_date": "2026-09-19T23:00Z"
     },
     "21": {
-      "rating": 1494.5648699908957,
+      "rating": 1465.1041478043246,
       "name": "San Diego St",
       "abbr": "SDSU",
-      "gp": 13,
-      "last_date": "2026-12-05T01:00Z"
+      "gp": 14,
+      "last_date": "2026-12-25T00:00Z"
     },
     "2837": {
       "rating": 1336.5195727847306,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-24T19:30Z",
+    "last_game_date": "2026-12-25T00:00Z",
     "season": 2026,
-    "n_games": 2827,
+    "n_games": 2828,
     "signals": {
       "weather": true,
       "travel": true,

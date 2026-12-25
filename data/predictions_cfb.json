@@ -31958,10 +31958,18 @@
         "pick": "UNLV ML -135",
         "line": -135,
         "price": -135,
-        "edge": 6.0
+        "edge": 6.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 47,
+    "away_score": 25,
+    "actual_margin": 22,
+    "su_correct": true,
+    "brier": 0.1513,
+    "margin_err": 18.3,
+    "total_err": 19.9
   },
   "401874417": {
     "id": "401874417",

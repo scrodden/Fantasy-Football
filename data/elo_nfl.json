@@ -24,11 +24,11 @@
       "last_date": "2026-12-20T18:00Z"
     },
     "21": {
-      "rating": 1363.4148173876877,
+      "rating": 1352.9263508782728,
       "name": "Eagles",
       "abbr": "PHI",
-      "gp": 16,
-      "last_date": "2026-12-19T22:00Z"
+      "gp": 17,
+      "last_date": "2026-12-25T01:15Z"
     },
     "9": {
       "rating": 1560.3767339389408,
@@ -101,11 +101,11 @@
       "last_date": "2026-12-20T18:00Z"
     },
     "34": {
-      "rating": 1499.0645004761607,
+      "rating": 1509.5529669855755,
       "name": "Texans",
       "abbr": "HOU",
-      "gp": 15,
-      "last_date": "2026-12-20T18:00Z"
+      "gp": 16,
+      "last_date": "2026-12-25T01:15Z"
     },
     "15": {
       "rating": 1292.5529108596686,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-22T01:15Z",
+    "last_game_date": "2026-12-25T01:15Z",
     "season": 2026,
-    "n_games": 819,
+    "n_games": 820,
     "signals": {
       "weather": true,
       "travel": true,

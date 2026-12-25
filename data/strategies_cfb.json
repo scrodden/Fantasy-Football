@@ -76511,7 +76511,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UNLV -3",
-          "lean": 0.8
+          "lean": 0.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -76519,7 +76521,9 @@
           "team": "UNLV",
           "price": -148,
           "stake": 100.0,
-          "pick": "UNLV ML -148"
+          "pick": "UNLV ML -148",
+          "result": "win",
+          "pnl": 67.57
         },
         "value": [
           {
@@ -76534,7 +76538,9 @@
             "kelly": 0.0119,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 67.57
           }
         ],
         "bankroll": [
@@ -76551,11 +76557,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 18.78,
-            "bankroll_at_bet": 1578.04
+            "bankroll_at_bet": 1578.04,
+            "result": "win",
+            "pnl": 12.69
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 47,
+      "away_score": 25
     }
   }
 }

@@ -8857,7 +8857,8 @@
         "pick": "PHI ML +283",
         "line": 283,
         "price": 283,
-        "edge": 9.9
+        "edge": 9.9,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -8865,7 +8866,8 @@
         "pick": "PHI +7",
         "line": 7.0,
         "price": -110,
-        "edge": 2.9
+        "edge": 2.9,
+        "result": "win"
       },
       {
         "market": "total",
@@ -8873,10 +8875,18 @@
         "pick": "Over 36.5",
         "line": 36.5,
         "price": -110,
-        "edge": 3.4
+        "edge": 3.4,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 13,
+    "away_score": 17,
+    "actual_margin": -4,
+    "su_correct": true,
+    "brier": 0.1222,
+    "margin_err": 0.1,
+    "total_err": 9.9
   },
   "401873141": {
     "id": "401873141",
