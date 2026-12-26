@@ -22900,6 +22900,180 @@
         "bankroll": []
       },
       "settled": false
+    },
+    "401873152": {
+      "game_id": "401873152",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-27T21:05Z",
+      "locked_at": "2026-12-26T17:57:54+00:00",
+      "home": "LV",
+      "away": "TEN",
+      "home_full": "Las Vegas Raiders",
+      "away_full": "Tennessee Titans",
+      "line": {
+        "home_spread": -3.0,
+        "total": 51.5,
+        "home_ml": -157,
+        "away_ml": 132,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 2.5,
+        "proj_total": 56.4,
+        "proj_home_score": 29.4,
+        "proj_away_score": 27.0,
+        "home_win_prob": 0.585
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "TEN",
+          "line": 3.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "TEN +3",
+          "lean": -0.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "LV",
+          "price": -157,
+          "stake": 100.0,
+          "pick": "LV ML -157"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 51.5",
+            "line": 51.5,
+            "price": -110,
+            "ev": 0.225,
+            "edge": 4.9,
+            "kelly": 0.0619,
+            "confidence": "medium",
+            "book": null,
+            "stake": 288.69,
+            "bankroll_at_bet": 4663.77
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401873153": {
+      "game_id": "401873153",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-27T21:25Z",
+      "locked_at": "2026-12-26T17:57:54+00:00",
+      "home": "KC",
+      "away": "SF",
+      "home_full": "Kansas City Chiefs",
+      "away_full": "San Francisco 49ers",
+      "line": {
+        "home_spread": 2.5,
+        "total": 46.5,
+        "home_ml": 132,
+        "away_ml": -157,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -5.0,
+        "proj_total": 46.1,
+        "proj_home_score": 20.5,
+        "proj_away_score": 25.5,
+        "home_win_prob": 0.3405
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "SF",
+          "line": -2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "SF -2.5",
+          "lean": -2.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "SF",
+          "price": -157,
+          "stake": 100.0,
+          "pick": "SF ML -157"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.119,
+            "edge": 2.5,
+            "kelly": 0.0327,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF ML -157",
+            "line": -157,
+            "price": -157,
+            "ev": 0.08,
+            "edge": 7.3,
+            "kelly": 0.0312,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.119,
+            "edge": 2.5,
+            "kelly": 0.0327,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 152.51,
+            "bankroll_at_bet": 4663.77
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "SF",
+            "pick": "SF ML -157",
+            "line": -157,
+            "price": -157,
+            "ev": 0.08,
+            "edge": 7.3,
+            "kelly": 0.0312,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 145.51,
+            "bankroll_at_bet": 4663.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
