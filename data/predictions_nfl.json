@@ -8929,7 +8929,14 @@
       "away_ml": -174
     },
     "bets": [],
-    "settled": false
+    "settled": true,
+    "home_score": 20,
+    "away_score": 24,
+    "actual_margin": -4,
+    "su_correct": true,
+    "brier": 0.1743,
+    "margin_err": 1.7,
+    "total_err": 8.4
   },
   "401873143": {
     "id": "401873143",
@@ -8953,7 +8960,8 @@
         "pick": "Under 40.5",
         "line": 40.5,
         "price": -110,
-        "edge": 7.2
+        "edge": 7.2,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -8961,10 +8969,18 @@
         "pick": "LAR ML +164",
         "line": 164,
         "price": 164,
-        "edge": 2.7
+        "edge": 2.7,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 20,
+    "away_score": 13,
+    "actual_margin": 7,
+    "su_correct": true,
+    "brier": 0.1528,
+    "margin_err": 3.9,
+    "total_err": 0.3
   },
   "401873145": {
     "id": "401873145",
