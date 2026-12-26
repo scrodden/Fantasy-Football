@@ -23074,6 +23074,71 @@
         ]
       },
       "settled": false
+    },
+    "401873154": {
+      "game_id": "401873154",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-28T01:20Z",
+      "locked_at": "2026-12-26T21:39:45+00:00",
+      "home": "DAL",
+      "away": "JAX",
+      "home_full": "Dallas Cowboys",
+      "away_full": "Jacksonville Jaguars",
+      "line": {
+        "home_spread": 3.5,
+        "total": 55.5,
+        "home_ml": 177,
+        "away_ml": -212,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -4.6,
+        "proj_total": 57.9,
+        "proj_home_score": 26.7,
+        "proj_away_score": 31.2,
+        "home_win_prob": 0.346
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "JAX",
+          "line": -3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "JAX -3.5",
+          "lean": -1.1
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "JAX",
+          "price": -212,
+          "stake": 100.0,
+          "pick": "JAX ML -212"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 55.5",
+            "line": 55.5,
+            "price": -110,
+            "ev": 0.089,
+            "edge": 2.4,
+            "kelly": 0.0245,
+            "confidence": "low",
+            "book": null,
+            "stake": 114.26,
+            "bankroll_at_bet": 4663.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

@@ -31993,7 +31993,8 @@
         "pick": "Over 42.5",
         "line": 42.5,
         "price": -110,
-        "edge": 3.2
+        "edge": 3.2,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -32001,10 +32002,18 @@
         "pick": "UVA +1.5",
         "line": 1.5,
         "price": -110,
-        "edge": 2.3
+        "edge": 2.3,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 20,
+    "away_score": 14,
+    "actual_margin": 6,
+    "su_correct": false,
+    "brier": 0.2586,
+    "margin_err": 6.8,
+    "total_err": 11.7
   },
   "401874418": {
     "id": "401874418",

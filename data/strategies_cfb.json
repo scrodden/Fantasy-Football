@@ -76601,7 +76601,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UVA +2.5",
-          "lean": -3.1
+          "lean": -3.1,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -76609,7 +76611,9 @@
           "team": "UVA",
           "price": 114,
           "stake": 100.0,
-          "pick": "UVA ML +114"
+          "pick": "UVA ML +114",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -76624,7 +76628,9 @@
             "kelly": 0.0305,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "moneyline",
@@ -76638,7 +76644,9 @@
             "kelly": 0.0154,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -76655,7 +76663,9 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 46.2,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -46.2
           },
           {
             "market": "total",
@@ -76670,7 +76680,9 @@
             "confidence": "low",
             "book": null,
             "stake": 42.26,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -42.26
           },
           {
             "market": "moneyline",
@@ -76685,11 +76697,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 23.33,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -23.33
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 14
     },
     "401874418": {
       "game_id": "401874418",

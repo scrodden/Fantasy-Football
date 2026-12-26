@@ -794,11 +794,11 @@
       "last_date": "2026-11-07T20:30Z"
     },
     "77": {
-      "rating": 1682.1078657292726,
+      "rating": 1710.5658566500113,
       "name": "Northwestern",
       "abbr": "NU",
-      "gp": 12,
-      "last_date": "2026-11-28T17:30Z"
+      "gp": 13,
+      "last_date": "2026-12-26T17:00Z"
     },
     "193": {
       "rating": 1592.9645811238902,
@@ -920,11 +920,11 @@
       "last_date": "2026-09-12T21:30Z"
     },
     "258": {
-      "rating": 1674.5701434698112,
+      "rating": 1646.1121525490726,
       "name": "Virginia",
       "abbr": "UVA",
-      "gp": 12,
-      "last_date": "2026-11-28T20:00Z"
+      "gp": 13,
+      "last_date": "2026-12-26T17:00Z"
     },
     "257": {
       "rating": 1445.6046831516444,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-25T00:00Z",
+    "last_game_date": "2026-12-26T17:00Z",
     "season": 2026,
-    "n_games": 2828,
+    "n_games": 2829,
     "signals": {
       "weather": true,
       "travel": true,
