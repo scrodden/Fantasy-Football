@@ -21866,7 +21866,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CHI -3.5",
-          "lean": 1.2
+          "lean": 1.2,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -21874,7 +21876,9 @@
           "team": "CHI",
           "price": -173,
           "stake": 100.0,
-          "pick": "CHI ML -173"
+          "pick": "CHI ML -173",
+          "result": "win",
+          "pnl": 57.8
         },
         "value": [],
         "bankroll": [
@@ -21891,11 +21895,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 259.13,
-            "bankroll_at_bet": 5021.83
+            "bankroll_at_bet": 5021.83,
+            "result": "loss",
+            "pnl": -259.13
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 19
     },
     "401873142": {
       "game_id": "401873142",

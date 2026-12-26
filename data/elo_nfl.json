@@ -31,11 +31,11 @@
       "last_date": "2026-12-25T01:15Z"
     },
     "9": {
-      "rating": 1560.3767339389408,
+      "rating": 1554.525554176771,
       "name": "Packers",
       "abbr": "GB",
-      "gp": 15,
-      "last_date": "2026-12-20T18:00Z"
+      "gp": 16,
+      "last_date": "2026-12-25T18:00Z"
     },
     "1": {
       "rating": 1407.3103911584744,
@@ -66,11 +66,11 @@
       "last_date": "2026-12-20T21:05Z"
     },
     "3": {
-      "rating": 1648.0282696150994,
+      "rating": 1653.879449377269,
       "name": "Bears",
       "abbr": "CHI",
-      "gp": 16,
-      "last_date": "2026-12-20T01:20Z"
+      "gp": 17,
+      "last_date": "2026-12-25T18:00Z"
     },
     "10": {
       "rating": 1342.104000888624,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-25T01:15Z",
+    "last_game_date": "2026-12-25T18:00Z",
     "season": 2026,
-    "n_games": 820,
+    "n_games": 821,
     "signals": {
       "weather": true,
       "travel": true,
