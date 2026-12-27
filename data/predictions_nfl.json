@@ -9004,7 +9004,8 @@
         "pick": "Under 53.5",
         "line": 53.5,
         "price": -110,
-        "edge": 5.1
+        "edge": 5.1,
+        "result": "loss"
       },
       {
         "market": "moneyline",
@@ -9012,7 +9013,8 @@
         "pick": "IND ML +261",
         "line": 261,
         "price": 261,
-        "edge": 5.4
+        "edge": 5.4,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -9020,10 +9022,18 @@
         "pick": "IND +7",
         "line": 7.0,
         "price": -110,
-        "edge": 1.8
+        "edge": 1.8,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 23,
+    "away_score": 41,
+    "actual_margin": -18,
+    "su_correct": true,
+    "brier": 0.1029,
+    "margin_err": 12.8,
+    "total_err": 15.6
   },
   "401873147": {
     "id": "401873147",
