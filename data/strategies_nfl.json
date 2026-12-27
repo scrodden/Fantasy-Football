@@ -23163,6 +23163,55 @@
         ]
       },
       "settled": false
+    },
+    "401873155": {
+      "game_id": "401873155",
+      "league": "nfl",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-29T01:15Z",
+      "locked_at": "2026-12-27T20:32:45+00:00",
+      "home": "DET",
+      "away": "NYG",
+      "home_full": "Detroit Lions",
+      "away_full": "New York Giants",
+      "line": {
+        "home_spread": -6.0,
+        "total": 50.5,
+        "home_ml": -289,
+        "away_ml": 236,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 6.9,
+        "proj_total": 51.8,
+        "proj_home_score": 29.4,
+        "proj_away_score": 22.4,
+        "home_win_prob": 0.7253
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "DET",
+          "line": -6.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "DET -6",
+          "lean": 0.9
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "DET",
+          "price": -289,
+          "stake": 100.0,
+          "pick": "DET ML -289"
+        },
+        "value": [],
+        "bankroll": []
+      },
+      "settled": false
     }
   }
 }
