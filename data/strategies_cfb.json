@@ -76971,7 +76971,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "CMU +3.5",
-          "lean": 7.0
+          "lean": 7.0,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -76979,7 +76981,9 @@
           "team": "CMU",
           "price": 145,
           "stake": 100.0,
-          "pick": "CMU ML +145"
+          "pick": "CMU ML +145",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [
           {
@@ -76994,7 +76998,9 @@
             "kelly": 0.0732,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -77008,7 +77014,9 @@
             "kelly": 0.0818,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -77025,7 +77033,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 110.88,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -110.88
           },
           {
             "market": "spread",
@@ -77040,11 +77050,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 123.9,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -123.9
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 24,
+      "away_score": 41
     },
     "401874422": {
       "game_id": "401874422",
@@ -77080,7 +77094,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "MINN +3.5",
-          "lean": -2.3
+          "lean": -2.3,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -77088,7 +77104,9 @@
           "team": "UCF",
           "price": -170,
           "stake": 100.0,
-          "pick": "UCF ML -170"
+          "pick": "UCF ML -170",
+          "result": "win",
+          "pnl": 58.82
         },
         "value": [
           {
@@ -77103,7 +77121,9 @@
             "kelly": 0.0133,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -77117,7 +77137,9 @@
             "kelly": 0.0195,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -77134,7 +77156,9 @@
             "confidence": "high",
             "book": null,
             "stake": 154.05,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -154.05
           },
           {
             "market": "moneyline",
@@ -77149,7 +77173,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 20.15,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -20.15
           },
           {
             "market": "spread",
@@ -77164,11 +77190,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 29.54,
-            "bankroll_at_bet": 1514.73
+            "bankroll_at_bet": 1514.73,
+            "result": "loss",
+            "pnl": -29.54
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 24,
+      "away_score": 3
     }
   }
 }

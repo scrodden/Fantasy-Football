@@ -22276,7 +22276,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "WSH +7",
-          "lean": -0.3
+          "lean": -0.3,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -22284,7 +22286,9 @@
           "team": "MIN",
           "price": -328,
           "stake": 100.0,
-          "pick": "MIN ML -328"
+          "pick": "MIN ML -328",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": [
@@ -22301,11 +22305,15 @@
             "confidence": "high",
             "book": null,
             "stake": 573.85,
-            "bankroll_at_bet": 4688.29
+            "bankroll_at_bet": 4688.29,
+            "result": "win",
+            "pnl": 521.68
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 10,
+      "away_score": 17
     },
     "401873146": {
       "game_id": "401873146",

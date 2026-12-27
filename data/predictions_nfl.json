@@ -9057,10 +9057,18 @@
         "pick": "Under 41.5",
         "line": 41.5,
         "price": -110,
-        "edge": 8.5
+        "edge": 8.5,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 10,
+    "away_score": 17,
+    "actual_margin": -7,
+    "su_correct": false,
+    "brier": 0.5206,
+    "margin_err": 13.7,
+    "total_err": 6.0
   },
   "401873146": {
     "id": "401873146",
