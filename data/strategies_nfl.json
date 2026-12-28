@@ -23233,7 +23233,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "JAX -3.5",
-          "lean": -1.1
+          "lean": -1.1,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -23241,7 +23243,9 @@
           "team": "JAX",
           "price": -212,
           "stake": 100.0,
-          "pick": "JAX ML -212"
+          "pick": "JAX ML -212",
+          "result": "win",
+          "pnl": 47.17
         },
         "value": [],
         "bankroll": [
@@ -23258,11 +23262,15 @@
             "confidence": "low",
             "book": null,
             "stake": 114.26,
-            "bankroll_at_bet": 4663.77
+            "bankroll_at_bet": 4663.77,
+            "result": "loss",
+            "pnl": -114.26
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 24,
+      "away_score": 30
     },
     "401873155": {
       "game_id": "401873155",

@@ -9434,10 +9434,18 @@
         "pick": "Over 53.5",
         "line": 53.5,
         "price": -110,
-        "edge": 4.2
+        "edge": 4.2,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 24,
+    "away_score": 30,
+    "actual_margin": -6,
+    "su_correct": true,
+    "brier": 0.1201,
+    "margin_err": 1.4,
+    "total_err": 3.7
   },
   "401873155": {
     "id": "401873155",

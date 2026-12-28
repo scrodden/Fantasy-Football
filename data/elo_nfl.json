@@ -115,11 +115,11 @@
       "last_date": "2026-12-27T18:00Z"
     },
     "30": {
-      "rating": 1622.5122121694328,
+      "rating": 1634.0164645781867,
       "name": "Jaguars",
       "abbr": "JAX",
-      "gp": 16,
-      "last_date": "2026-12-20T18:00Z"
+      "gp": 17,
+      "last_date": "2026-12-28T01:20Z"
     },
     "18": {
       "rating": 1405.6843165939654,
@@ -185,11 +185,11 @@
       "last_date": "2026-12-27T18:00Z"
     },
     "6": {
-      "rating": 1463.1929652500385,
+      "rating": 1451.6887128412845,
       "name": "Cowboys",
       "abbr": "DAL",
-      "gp": 16,
-      "last_date": "2026-12-20T21:25Z"
+      "gp": 17,
+      "last_date": "2026-12-28T01:20Z"
     },
     "27": {
       "rating": 1460.912845470688,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-27T21:25Z",
+    "last_game_date": "2026-12-28T01:20Z",
     "season": 2026,
-    "n_games": 833,
+    "n_games": 834,
     "signals": {
       "weather": true,
       "travel": true,
