@@ -77864,6 +77864,210 @@
         ]
       },
       "settled": false
+    },
+    "401874428": {
+      "game_id": "401874428",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-30T20:00Z",
+      "locked_at": "2026-12-29T18:44:04+00:00",
+      "home": "UK",
+      "away": "PSU",
+      "home_full": "Kentucky Wildcats",
+      "away_full": "Penn State Nittany Lions",
+      "line": {
+        "home_spread": -4.5,
+        "total": 44.5,
+        "home_ml": -205,
+        "away_ml": 170,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": -2.3,
+        "proj_total": 45.8,
+        "proj_home_score": 21.7,
+        "proj_away_score": 24.1,
+        "home_win_prob": 0.4709
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "PSU",
+          "line": 4.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "PSU +4.5",
+          "lean": -6.8
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "PSU",
+          "price": 170,
+          "stake": 100.0,
+          "pick": "PSU ML +170"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "PSU",
+            "pick": "PSU ML +170",
+            "line": 170,
+            "price": 170,
+            "ev": 0.429,
+            "edge": 17.4,
+            "kelly": 0.063,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "PSU",
+            "pick": "PSU +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.288,
+            "edge": 6.8,
+            "kelly": 0.0793,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "PSU",
+            "pick": "PSU ML +170",
+            "line": 170,
+            "price": 170,
+            "ev": 0.429,
+            "edge": 17.4,
+            "kelly": 0.063,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 67.77,
+            "bankroll_at_bet": 1075.75
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "PSU",
+            "pick": "PSU +4.5",
+            "line": 4.5,
+            "price": -110,
+            "ev": 0.288,
+            "edge": 6.8,
+            "kelly": 0.0793,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 85.31,
+            "bankroll_at_bet": 1075.75
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874299": {
+      "game_id": "401874299",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-31T00:30Z",
+      "locked_at": "2026-12-29T18:44:04+00:00",
+      "home": "UTAH",
+      "away": "MIA",
+      "home_full": "Utah Utes",
+      "away_full": "Miami Hurricanes",
+      "line": {
+        "home_spread": -1.5,
+        "total": 61.5,
+        "home_ml": -110,
+        "away_ml": -110,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 1.8,
+        "proj_total": 66.0,
+        "proj_home_score": 33.9,
+        "proj_away_score": 32.1,
+        "home_win_prob": 0.5557
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "UTAH",
+          "line": -1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "UTAH -1.5",
+          "lean": 0.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UTAH",
+          "price": -110,
+          "stake": 100.0,
+          "pick": "UTAH ML -110"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UTAH",
+            "pick": "UTAH ML -110",
+            "line": -110,
+            "price": -110,
+            "ev": 0.061,
+            "edge": 5.6,
+            "kelly": 0.0167,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 61.5",
+            "line": 61.5,
+            "price": -110,
+            "ev": 0.16,
+            "edge": 4.5,
+            "kelly": 0.0439,
+            "confidence": "low",
+            "book": null,
+            "stake": 47.23,
+            "bankroll_at_bet": 1075.75
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "UTAH",
+            "pick": "UTAH ML -110",
+            "line": -110,
+            "price": -110,
+            "ev": 0.061,
+            "edge": 5.6,
+            "kelly": 0.0167,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 17.97,
+            "bankroll_at_bet": 1075.75
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
