@@ -77740,6 +77740,130 @@
         ]
       },
       "settled": false
+    },
+    "401874427": {
+      "game_id": "401874427",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-30T16:30Z",
+      "locked_at": "2026-12-29T10:44:11+00:00",
+      "home": "AUB",
+      "away": "LOU",
+      "home_full": "Auburn Tigers",
+      "away_full": "Louisville Cardinals",
+      "line": {
+        "home_spread": -11.5,
+        "total": 49.5,
+        "home_ml": -410,
+        "away_ml": 320,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 3.5,
+        "proj_total": 55.7,
+        "proj_home_score": 29.6,
+        "proj_away_score": 26.1,
+        "home_win_prob": 0.6389
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "LOU",
+          "line": 11.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "LOU +11.5",
+          "lean": -8.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "AUB",
+          "price": -410,
+          "stake": 100.0,
+          "pick": "AUB ML -410"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "LOU",
+            "pick": "LOU ML +320",
+            "line": 320,
+            "price": 320,
+            "ev": 0.517,
+            "edge": 13.3,
+            "kelly": 0.0404,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "LOU",
+            "pick": "LOU +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.342,
+            "edge": 8.0,
+            "kelly": 0.0941,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "LOU",
+            "pick": "LOU ML +320",
+            "line": 320,
+            "price": 320,
+            "ev": 0.517,
+            "edge": 13.3,
+            "kelly": 0.0404,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 43.46,
+            "bankroll_at_bet": 1075.75
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "LOU",
+            "pick": "LOU +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.342,
+            "edge": 8.0,
+            "kelly": 0.0941,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 101.23,
+            "bankroll_at_bet": 1075.75
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 49.5",
+            "line": 49.5,
+            "price": -110,
+            "ev": 0.234,
+            "edge": 6.2,
+            "kelly": 0.0644,
+            "confidence": "medium",
+            "book": null,
+            "stake": 69.28,
+            "bankroll_at_bet": 1075.75
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

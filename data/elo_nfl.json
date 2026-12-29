@@ -136,11 +136,11 @@
       "last_date": "2026-12-27T18:00Z"
     },
     "19": {
-      "rating": 1498.6458339808382,
+      "rating": 1490.021558082218,
       "name": "Giants",
       "abbr": "NYG",
-      "gp": 16,
-      "last_date": "2026-12-20T18:00Z"
+      "gp": 17,
+      "last_date": "2026-12-29T01:15Z"
     },
     "16": {
       "rating": 1570.5863513384036,
@@ -206,11 +206,11 @@
       "last_date": "2026-12-27T01:00Z"
     },
     "8": {
-      "rating": 1641.1574102472096,
+      "rating": 1649.7816861458298,
       "name": "Lions",
       "abbr": "DET",
-      "gp": 15,
-      "last_date": "2026-12-21T01:20Z"
+      "gp": 16,
+      "last_date": "2026-12-29T01:15Z"
     },
     "14": {
       "rating": 1596.5299732802503,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-28T01:20Z",
+    "last_game_date": "2026-12-29T01:15Z",
     "season": 2026,
-    "n_games": 834,
+    "n_games": 835,
     "signals": {
       "weather": true,
       "travel": true,
