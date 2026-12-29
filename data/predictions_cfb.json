@@ -32240,7 +32240,8 @@
         "pick": "ARMY ML +130",
         "line": 130,
         "price": 130,
-        "edge": 15.3
+        "edge": 15.3,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -32248,10 +32249,18 @@
         "pick": "ARMY +3.5",
         "line": 3.5,
         "price": -110,
-        "edge": 7.0
+        "edge": 7.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 18,
+    "away_score": 34,
+    "actual_margin": -16,
+    "su_correct": true,
+    "brier": 0.1852,
+    "margin_err": 12.5,
+    "total_err": 0.9
   },
   "401915453": {
     "id": "401915453",
@@ -32275,10 +32284,18 @@
         "pick": "Over 51.5",
         "line": 51.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 24,
+    "away_score": 14,
+    "actual_margin": 10,
+    "su_correct": true,
+    "brier": 0.1048,
+    "margin_err": 4.1,
+    "total_err": 15.9
   },
   "401874424": {
     "id": "401874424",

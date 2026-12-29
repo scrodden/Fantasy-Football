@@ -77234,7 +77234,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ARMY -1.5",
-          "lean": -2.8
+          "lean": -2.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -77242,7 +77244,9 @@
           "team": "ARMY",
           "price": -122,
           "stake": 100.0,
-          "pick": "ARMY ML -122"
+          "pick": "ARMY ML -122",
+          "result": "win",
+          "pnl": 81.97
         },
         "value": [
           {
@@ -77257,7 +77261,9 @@
             "kelly": 0.0306,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 81.97
           },
           {
             "market": "spread",
@@ -77271,7 +77277,9 @@
             "kelly": 0.0264,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -77288,7 +77296,9 @@
             "confidence": "medium",
             "book": null,
             "stake": 57.94,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 52.67
           },
           {
             "market": "moneyline",
@@ -77303,7 +77313,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 30.36,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 24.89
           },
           {
             "market": "spread",
@@ -77318,11 +77330,15 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 26.19,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 23.81
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 18,
+      "away_score": 34
     },
     "401915453": {
       "game_id": "401915453",
@@ -77358,7 +77374,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "DUKE +7",
-          "lean": -0.7
+          "lean": -0.7,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -77366,7 +77384,9 @@
           "team": "ARIZ",
           "price": -250,
           "stake": 100.0,
-          "pick": "ARIZ ML -250"
+          "pick": "ARIZ ML -250",
+          "result": "win",
+          "pnl": 40.0
         },
         "value": [],
         "bankroll": [
@@ -77383,11 +77403,15 @@
             "confidence": "low",
             "book": null,
             "stake": 17.76,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "loss",
+            "pnl": -17.76
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 24,
+      "away_score": 14
     },
     "401874424": {
       "game_id": "401874424",
@@ -77602,6 +77626,115 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 13.1,
+            "bankroll_at_bet": 992.14
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874426": {
+      "game_id": "401874426",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-30T02:00Z",
+      "locked_at": "2026-12-29T02:19:30+00:00",
+      "home": "ORE",
+      "away": "HOU",
+      "home_full": "Oregon Ducks",
+      "away_full": "Houston Cougars",
+      "line": {
+        "home_spread": -3.5,
+        "total": 60.5,
+        "home_ml": -175,
+        "away_ml": 145,
+        "book": "Draft Kings"
+      },
+      "projection": {
+        "proj_margin": 10.2,
+        "proj_total": 59.6,
+        "proj_home_score": 34.9,
+        "proj_away_score": 24.7,
+        "home_win_prob": 0.7599
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "ORE",
+          "line": -3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "ORE -3.5",
+          "lean": 6.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "ORE",
+          "price": -175,
+          "stake": 100.0,
+          "pick": "ORE ML -175"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ORE",
+            "pick": "ORE -3.5",
+            "line": -3.5,
+            "price": -110,
+            "ev": 0.284,
+            "edge": 6.7,
+            "kelly": 0.078,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ORE",
+            "pick": "ORE ML -175",
+            "line": -175,
+            "price": -175,
+            "ev": 0.194,
+            "edge": 15.1,
+            "kelly": 0.0849,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "ORE",
+            "pick": "ORE -3.5",
+            "line": -3.5,
+            "price": -110,
+            "ev": 0.284,
+            "edge": 6.7,
+            "kelly": 0.078,
+            "confidence": "medium",
+            "book": "Draft Kings",
+            "stake": 77.39,
+            "bankroll_at_bet": 992.14
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "ORE",
+            "pick": "ORE ML -175",
+            "line": -175,
+            "price": -175,
+            "ev": 0.194,
+            "edge": 15.1,
+            "kelly": 0.0849,
+            "confidence": "high",
+            "book": "Draft Kings",
+            "stake": 84.23,
             "bankroll_at_bet": 992.14
           }
         ]
