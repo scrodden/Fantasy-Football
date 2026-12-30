@@ -77447,7 +77447,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ECU +14",
-          "lean": -6.9
+          "lean": -6.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -77455,7 +77457,9 @@
           "team": "SC",
           "price": -625,
           "stake": 100.0,
-          "pick": "SC ML -625"
+          "pick": "SC ML -625",
+          "result": "win",
+          "pnl": 16.0
         },
         "value": [
           {
@@ -77470,7 +77474,9 @@
             "kelly": 0.0806,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -77487,7 +77493,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 79.97,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 72.7
           },
           {
             "market": "total",
@@ -77502,11 +77510,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 53.18,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "loss",
+            "pnl": -53.18
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 35,
+      "away_score": 27
     },
     "401874425": {
       "game_id": "401874425",

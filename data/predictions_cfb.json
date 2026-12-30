@@ -32319,7 +32319,8 @@
         "pick": "ECU ML +370",
         "line": 370,
         "price": 370,
-        "edge": 7.5
+        "edge": 7.5,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -32327,7 +32328,8 @@
         "pick": "ECU +12.5",
         "line": 12.5,
         "price": -110,
-        "edge": 5.7
+        "edge": 5.7,
+        "result": "win"
       },
       {
         "market": "total",
@@ -32335,10 +32337,18 @@
         "pick": "Under 45.5",
         "line": 45.5,
         "price": -110,
-        "edge": 4.5
+        "edge": 4.5,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 35,
+    "away_score": 27,
+    "actual_margin": 8,
+    "su_correct": true,
+    "brier": 0.0781,
+    "margin_err": 1.2,
+    "total_err": 21.0
   },
   "401874425": {
     "id": "401874425",

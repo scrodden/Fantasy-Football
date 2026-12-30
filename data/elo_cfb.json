@@ -836,11 +836,11 @@
       "last_date": "2026-12-19T20:30Z"
     },
     "2579": {
-      "rating": 1672.1958549233862,
+      "rating": 1689.2583640970092,
       "name": "South Carolina",
       "abbr": "SC",
-      "gp": 12,
-      "last_date": "2026-11-28T20:10Z"
+      "gp": 13,
+      "last_date": "2026-12-29T19:00Z"
     },
     "295": {
       "rating": 1309.1419442979832,
@@ -934,11 +934,11 @@
       "last_date": "2026-09-11T23:00Z"
     },
     "151": {
-      "rating": 1506.67914465044,
+      "rating": 1489.616635476817,
       "name": "East Carolina",
       "abbr": "ECU",
-      "gp": 12,
-      "last_date": "2026-11-28T18:00Z"
+      "gp": 13,
+      "last_date": "2026-12-29T19:00Z"
     },
     "2450": {
       "rating": 1403.8251343244212,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-28T22:00Z",
+    "last_game_date": "2026-12-29T19:00Z",
     "season": 2026,
-    "n_games": 2835,
+    "n_games": 2836,
     "signals": {
       "weather": true,
       "travel": true,
