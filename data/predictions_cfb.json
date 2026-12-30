@@ -32469,7 +32469,8 @@
         "pick": "LOU ML +220",
         "line": 220,
         "price": 220,
-        "edge": 8.7
+        "edge": 8.7,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -32477,7 +32478,8 @@
         "pick": "Over 49.5",
         "line": 49.5,
         "price": -110,
-        "edge": 6.2
+        "edge": 6.2,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -32485,10 +32487,18 @@
         "pick": "LOU +7.5",
         "line": 7.5,
         "price": -110,
-        "edge": 4.6
+        "edge": 4.6,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 61,
+    "away_score": 17,
+    "actual_margin": 44,
+    "su_correct": true,
+    "brier": 0.1495,
+    "margin_err": 41.1,
+    "total_err": 22.3
   },
   "401874428": {
     "id": "401874428",

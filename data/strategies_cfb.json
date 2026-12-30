@@ -77817,7 +77817,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "LOU +11.5",
-          "lean": -8.0
+          "lean": -8.0,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -77825,7 +77827,9 @@
           "team": "AUB",
           "price": -410,
           "stake": 100.0,
-          "pick": "AUB ML -410"
+          "pick": "AUB ML -410",
+          "result": "win",
+          "pnl": 24.39
         },
         "value": [
           {
@@ -77840,7 +77844,9 @@
             "kelly": 0.0404,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -77854,7 +77860,9 @@
             "kelly": 0.0941,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -77871,7 +77879,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 43.46,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "loss",
+            "pnl": -43.46
           },
           {
             "market": "spread",
@@ -77886,7 +77896,9 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 101.23,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "loss",
+            "pnl": -101.23
           },
           {
             "market": "total",
@@ -77901,11 +77913,15 @@
             "confidence": "medium",
             "book": null,
             "stake": 69.28,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "win",
+            "pnl": 62.98
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 61,
+      "away_score": 17
     },
     "401874428": {
       "game_id": "401874428",
@@ -78418,6 +78434,130 @@
             "confidence": "low",
             "book": null,
             "stake": 59.92,
+            "bankroll_at_bet": 1328.59
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874431": {
+      "game_id": "401874431",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-01T00:30Z",
+      "locked_at": "2026-12-30T22:00:11+00:00",
+      "home": "MIZ",
+      "away": "BAY",
+      "home_full": "Missouri Tigers",
+      "away_full": "Baylor Bears",
+      "line": {
+        "home_spread": -2.5,
+        "total": 42.5,
+        "home_ml": -142,
+        "away_ml": 120,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 4.2,
+        "proj_total": 47.9,
+        "proj_home_score": 26.0,
+        "proj_away_score": 21.8,
+        "home_win_prob": 0.6247
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "MIZ",
+          "line": -2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "MIZ -2.5",
+          "lean": 1.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "MIZ",
+          "price": -142,
+          "stake": 100.0,
+          "pick": "MIZ ML -142"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "MIZ",
+            "pick": "MIZ ML -142",
+            "line": -142,
+            "price": -142,
+            "ev": 0.065,
+            "edge": 6.1,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "MIZ",
+            "pick": "MIZ -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.041,
+            "edge": 1.7,
+            "kelly": 0.0112,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 42.5",
+            "line": 42.5,
+            "price": -110,
+            "ev": 0.199,
+            "edge": 5.4,
+            "kelly": 0.0548,
+            "confidence": "medium",
+            "book": null,
+            "stake": 72.81,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "MIZ",
+            "pick": "MIZ ML -142",
+            "line": -142,
+            "price": -142,
+            "ev": 0.065,
+            "edge": 6.1,
+            "kelly": 0.0229,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 30.42,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "MIZ",
+            "pick": "MIZ -2.5",
+            "line": -2.5,
+            "price": -110,
+            "ev": 0.041,
+            "edge": 1.7,
+            "kelly": 0.0112,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 14.88,
             "bankroll_at_bet": 1328.59
           }
         ]

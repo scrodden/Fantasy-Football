@@ -23326,6 +23326,101 @@
       "settled": true,
       "home_score": 17,
       "away_score": 10
+    },
+    "401873156": {
+      "game_id": "401873156",
+      "league": "nfl",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-01T01:15Z",
+      "locked_at": "2026-12-30T21:56:23+00:00",
+      "home": "CIN",
+      "away": "BAL",
+      "home_full": "Cincinnati Bengals",
+      "away_full": "Baltimore Ravens",
+      "line": {
+        "home_spread": -11.5,
+        "total": 51.5,
+        "home_ml": -569,
+        "away_ml": 428,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 6.8,
+        "proj_total": 53.9,
+        "proj_home_score": 30.4,
+        "proj_away_score": 23.5,
+        "home_win_prob": 0.7331
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "BAL",
+          "line": 11.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "BAL +11.5",
+          "lean": -4.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "CIN",
+          "price": -569,
+          "stake": 100.0,
+          "pick": "CIN ML -569"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BAL",
+            "pick": "BAL +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.257,
+            "edge": 4.7,
+            "kelly": 0.0708,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "BAL",
+            "pick": "BAL +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.257,
+            "edge": 4.7,
+            "kelly": 0.0708,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 155.75,
+            "bankroll_at_bet": 2199.84
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 51.5",
+            "line": 51.5,
+            "price": -110,
+            "ev": 0.089,
+            "edge": 2.4,
+            "kelly": 0.0245,
+            "confidence": "low",
+            "book": null,
+            "stake": 53.9,
+            "bankroll_at_bet": 2199.84
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

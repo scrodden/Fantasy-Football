@@ -528,11 +528,11 @@
       "last_date": "2026-12-18T16:00Z"
     },
     "97": {
-      "rating": 1774.0855440774694,
+      "rating": 1716.0028436032846,
       "name": "Louisville",
       "abbr": "LOU",
-      "gp": 12,
-      "last_date": "2026-11-28T17:00Z"
+      "gp": 13,
+      "last_date": "2026-12-30T16:30Z"
     },
     "2046": {
       "rating": 1475.4140499914606,
@@ -1151,11 +1151,11 @@
       "last_date": "2026-12-17T00:30Z"
     },
     "2": {
-      "rating": 1768.9330659347268,
+      "rating": 1827.0157664089115,
       "name": "Auburn",
       "abbr": "AUB",
-      "gp": 12,
-      "last_date": "2026-11-29T00:30Z"
+      "gp": 13,
+      "last_date": "2026-12-30T16:30Z"
     },
     "2010": {
       "rating": 1430.685326897869,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-30T02:00Z",
+    "last_game_date": "2026-12-30T16:30Z",
     "season": 2026,
-    "n_games": 2838,
+    "n_games": 2839,
     "signals": {
       "weather": true,
       "travel": true,
