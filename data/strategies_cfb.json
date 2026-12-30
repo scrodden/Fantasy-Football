@@ -78110,6 +78110,319 @@
         ]
       },
       "settled": false
+    },
+    "401874429": {
+      "game_id": "401874429",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-31T17:00Z",
+      "locked_at": "2026-12-30T15:59:03+00:00",
+      "home": "NEB",
+      "away": "FLA",
+      "home_full": "Nebraska Cornhuskers",
+      "away_full": "Florida Gators",
+      "line": {
+        "home_spread": 2.5,
+        "total": 47.5,
+        "home_ml": 114,
+        "away_ml": -135,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -2.0,
+        "proj_total": 44.1,
+        "proj_home_score": 21.0,
+        "proj_away_score": 23.0,
+        "home_win_prob": 0.4487
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "NEB",
+          "line": 2.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "NEB +2.5",
+          "lean": 0.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "FLA",
+          "price": -135,
+          "stake": 100.0,
+          "pick": "FLA ML -135"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 47.5",
+            "line": 47.5,
+            "price": -110,
+            "ev": 0.11,
+            "edge": 3.4,
+            "kelly": 0.0304,
+            "confidence": "low",
+            "book": null,
+            "stake": 40.39,
+            "bankroll_at_bet": 1328.59
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874396": {
+      "game_id": "401874396",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-31T19:00Z",
+      "locked_at": "2026-12-30T15:59:03+00:00",
+      "home": "UCLA",
+      "away": "SMU",
+      "home_full": "UCLA Bruins",
+      "away_full": "SMU Mustangs",
+      "line": {
+        "home_spread": -7.5,
+        "total": 48.5,
+        "home_ml": -298,
+        "away_ml": 240,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 1.9,
+        "proj_total": 50.9,
+        "proj_home_score": 26.4,
+        "proj_away_score": 24.5,
+        "home_win_prob": 0.5897
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "SMU",
+          "line": 7.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "SMU +7.5",
+          "lean": -5.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "UCLA",
+          "price": -298,
+          "stake": 100.0,
+          "pick": "UCLA ML -298"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "SMU",
+            "pick": "SMU ML +240",
+            "line": 240,
+            "price": 240,
+            "ev": 0.395,
+            "edge": 12.8,
+            "kelly": 0.0411,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SMU",
+            "pick": "SMU +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.232,
+            "edge": 5.6,
+            "kelly": 0.0639,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "SMU",
+            "pick": "SMU ML +240",
+            "line": 240,
+            "price": 240,
+            "ev": 0.395,
+            "edge": 12.8,
+            "kelly": 0.0411,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 54.61,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "SMU",
+            "pick": "SMU +7.5",
+            "line": 7.5,
+            "price": -110,
+            "ev": 0.232,
+            "edge": 5.6,
+            "kelly": 0.0639,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 84.9,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 48.5",
+            "line": 48.5,
+            "price": -110,
+            "ev": 0.065,
+            "edge": 2.4,
+            "kelly": 0.0179,
+            "confidence": "low",
+            "book": null,
+            "stake": 23.78,
+            "bankroll_at_bet": 1328.59
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874430": {
+      "game_id": "401874430",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-31T20:45Z",
+      "locked_at": "2026-12-30T15:59:03+00:00",
+      "home": "MISS",
+      "away": "USC",
+      "home_full": "Ole Miss Rebels",
+      "away_full": "USC Trojans",
+      "line": {
+        "home_spread": -3.5,
+        "total": 67.5,
+        "home_ml": -175,
+        "away_ml": 145,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -4.2,
+        "proj_total": 62.9,
+        "proj_home_score": 29.3,
+        "proj_away_score": 33.5,
+        "home_win_prob": 0.4176
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "USC",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "USC +3.5",
+          "lean": -7.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "USC",
+          "price": 145,
+          "stake": 100.0,
+          "pick": "USC ML +145"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "USC",
+            "pick": "USC ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.427,
+            "edge": 19.2,
+            "kelly": 0.0736,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "USC",
+            "pick": "USC +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.329,
+            "edge": 7.7,
+            "kelly": 0.0905,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "USC",
+            "pick": "USC ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.427,
+            "edge": 19.2,
+            "kelly": 0.0736,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 97.78,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "USC",
+            "pick": "USC +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.329,
+            "edge": 7.7,
+            "kelly": 0.0905,
+            "confidence": "medium",
+            "book": "DraftKings",
+            "stake": 120.24,
+            "bankroll_at_bet": 1328.59
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 67.5",
+            "line": 67.5,
+            "price": -110,
+            "ev": 0.164,
+            "edge": 4.6,
+            "kelly": 0.0451,
+            "confidence": "low",
+            "book": null,
+            "stake": 59.92,
+            "bankroll_at_bet": 1328.59
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
