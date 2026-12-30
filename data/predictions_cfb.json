@@ -32372,7 +32372,8 @@
         "pick": "Over 51.5",
         "line": 51.5,
         "price": -110,
-        "edge": 7.2
+        "edge": 7.2,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -32380,10 +32381,18 @@
         "pick": "OKST +2.5",
         "line": 2.5,
         "price": -110,
-        "edge": 2.6
+        "edge": 2.6,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 21,
+    "away_score": 44,
+    "actual_margin": -23,
+    "su_correct": true,
+    "brier": 0.2637,
+    "margin_err": 22.9,
+    "total_err": 6.3
   },
   "401874426": {
     "id": "401874426",
@@ -32407,7 +32416,8 @@
         "pick": "ORE -4",
         "line": -4.0,
         "price": -110,
-        "edge": 6.2
+        "edge": 6.2,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -32415,7 +32425,8 @@
         "pick": "ORE ML -185",
         "line": -185,
         "price": -185,
-        "edge": 14.1
+        "edge": 14.1,
+        "result": "win"
       },
       {
         "market": "total",
@@ -32423,10 +32434,18 @@
         "pick": "Over 55.5",
         "line": 55.5,
         "price": -110,
-        "edge": 3.3
+        "edge": 3.3,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 38,
+    "away_score": 16,
+    "actual_margin": 22,
+    "su_correct": true,
+    "brier": 0.056,
+    "margin_err": 11.8,
+    "total_err": 4.8
   },
   "401874427": {
     "id": "401874427",

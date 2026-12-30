@@ -77554,7 +77554,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "OKST +2.5",
-          "lean": -2.6
+          "lean": -2.6,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -77562,7 +77564,9 @@
           "team": "OKST",
           "price": 120,
           "stake": 100.0,
-          "pick": "OKST ML +120"
+          "pick": "OKST ML +120",
+          "result": "win",
+          "pnl": 120.0
         },
         "value": [
           {
@@ -77577,7 +77581,9 @@
             "kelly": 0.0236,
             "confidence": "low",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           },
           {
             "market": "moneyline",
@@ -77591,7 +77597,9 @@
             "kelly": 0.0132,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 120.0
           }
         ],
         "bankroll": [
@@ -77608,7 +77616,9 @@
             "confidence": "medium",
             "book": null,
             "stake": 85.62,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 77.84
           },
           {
             "market": "spread",
@@ -77623,7 +77633,9 @@
             "confidence": "low",
             "book": "DraftKings",
             "stake": 23.41,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 21.28
           },
           {
             "market": "moneyline",
@@ -77638,11 +77650,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 13.1,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 15.72
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 21,
+      "away_score": 44
     },
     "401874426": {
       "game_id": "401874426",
@@ -77678,7 +77694,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "ORE -3.5",
-          "lean": 6.7
+          "lean": 6.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -77686,7 +77704,9 @@
           "team": "ORE",
           "price": -175,
           "stake": 100.0,
-          "pick": "ORE ML -175"
+          "pick": "ORE ML -175",
+          "result": "win",
+          "pnl": 57.14
         },
         "value": [
           {
@@ -77701,7 +77721,9 @@
             "kelly": 0.078,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           },
           {
             "market": "moneyline",
@@ -77715,7 +77737,9 @@
             "kelly": 0.0849,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 57.14
           }
         ],
         "bankroll": [
@@ -77732,7 +77756,9 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 77.39,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 70.35
           },
           {
             "market": "moneyline",
@@ -77747,11 +77773,15 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 84.23,
-            "bankroll_at_bet": 992.14
+            "bankroll_at_bet": 992.14,
+            "result": "win",
+            "pnl": 48.13
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 38,
+      "away_score": 16
     },
     "401874427": {
       "game_id": "401874427",
