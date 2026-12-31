@@ -32560,7 +32560,14 @@
       "away_ml": null
     },
     "bets": [],
-    "settled": false
+    "settled": true,
+    "home_score": 35,
+    "away_score": 18,
+    "actual_margin": 17,
+    "su_correct": true,
+    "brier": 0.0038,
+    "margin_err": 3.3,
+    "total_err": 9.5
   },
   "401874429": {
     "id": "401874429",

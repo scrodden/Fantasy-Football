@@ -78080,7 +78080,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "UTAH -1.5",
-          "lean": 0.3
+          "lean": 0.3,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -78088,7 +78090,9 @@
           "team": "UTAH",
           "price": -110,
           "stake": 100.0,
-          "pick": "UTAH ML -110"
+          "pick": "UTAH ML -110",
+          "result": "win",
+          "pnl": 90.91
         },
         "value": [
           {
@@ -78103,7 +78107,9 @@
             "kelly": 0.0167,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -78120,7 +78126,9 @@
             "confidence": "low",
             "book": null,
             "stake": 47.23,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "loss",
+            "pnl": -47.23
           },
           {
             "market": "moneyline",
@@ -78135,11 +78143,15 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 17.97,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "win",
+            "pnl": 16.34
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 35,
+      "away_score": 18
     },
     "401874429": {
       "game_id": "401874429",
