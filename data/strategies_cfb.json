@@ -77957,7 +77957,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "PSU +4.5",
-          "lean": -6.8
+          "lean": -6.8,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -77965,7 +77967,9 @@
           "team": "PSU",
           "price": 170,
           "stake": 100.0,
-          "pick": "PSU ML +170"
+          "pick": "PSU ML +170",
+          "result": "win",
+          "pnl": 170.0
         },
         "value": [
           {
@@ -77980,7 +77984,9 @@
             "kelly": 0.063,
             "confidence": "high",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 170.0
           },
           {
             "market": "spread",
@@ -77994,7 +78000,9 @@
             "kelly": 0.0793,
             "confidence": "medium",
             "book": "Draft Kings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -78011,7 +78019,9 @@
             "confidence": "high",
             "book": "Draft Kings",
             "stake": 67.77,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "win",
+            "pnl": 115.21
           },
           {
             "market": "spread",
@@ -78026,11 +78036,15 @@
             "confidence": "medium",
             "book": "Draft Kings",
             "stake": 85.31,
-            "bankroll_at_bet": 1075.75
+            "bankroll_at_bet": 1075.75,
+            "result": "win",
+            "pnl": 77.55
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 20,
+      "away_score": 27
     },
     "401874299": {
       "game_id": "401874299",

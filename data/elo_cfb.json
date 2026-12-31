@@ -479,11 +479,11 @@
       "last_date": "2026-11-28T02:00Z"
     },
     "213": {
-      "rating": 1705.5525040907655,
+      "rating": 1734.3645654645154,
       "name": "Penn State",
       "abbr": "PSU",
-      "gp": 12,
-      "last_date": "2026-11-28T20:30Z"
+      "gp": 13,
+      "last_date": "2026-12-30T20:00Z"
     },
     "2294": {
       "rating": 1921.7254196488902,
@@ -1186,11 +1186,11 @@
       "last_date": "2026-09-05T23:00Z"
     },
     "96": {
-      "rating": 1682.3915769524656,
+      "rating": 1653.5795155787157,
       "name": "Kentucky",
       "abbr": "UK",
-      "gp": 12,
-      "last_date": "2026-11-28T17:00Z"
+      "gp": 13,
+      "last_date": "2026-12-30T20:00Z"
     },
     "2572": {
       "rating": 1335.8647669005443,
@@ -1733,9 +1733,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-30T16:30Z",
+    "last_game_date": "2026-12-30T20:00Z",
     "season": 2026,
-    "n_games": 2839,
+    "n_games": 2840,
     "signals": {
       "weather": true,
       "travel": true,

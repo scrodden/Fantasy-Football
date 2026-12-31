@@ -32522,7 +32522,8 @@
         "pick": "PSU +3",
         "line": 3.0,
         "price": -110,
-        "edge": 5.5
+        "edge": 5.5,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -32530,10 +32531,18 @@
         "pick": "PSU ML +124",
         "line": 124,
         "price": 124,
-        "edge": 11.8
+        "edge": 11.8,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 20,
+    "away_score": 27,
+    "actual_margin": -7,
+    "su_correct": true,
+    "brier": 0.2063,
+    "margin_err": 4.5,
+    "total_err": 0.9
   },
   "401874299": {
     "id": "401874299",
