@@ -9504,7 +9504,8 @@
         "pick": "BAL ML +330",
         "line": 330,
         "price": 330,
-        "edge": 5.5
+        "edge": 5.5,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -9512,7 +9513,8 @@
         "pick": "Over 51.5",
         "line": 51.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "win"
       },
       {
         "market": "spread",
@@ -9520,10 +9522,18 @@
         "pick": "BAL +8.5",
         "line": 8.5,
         "price": -110,
-        "edge": 2.0
+        "edge": 2.0,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 37,
+    "away_score": 30,
+    "actual_margin": 7,
+    "su_correct": true,
+    "brier": 0.0778,
+    "margin_err": 0.5,
+    "total_err": 13.1
   },
   "401873160": {
     "id": "401873160",

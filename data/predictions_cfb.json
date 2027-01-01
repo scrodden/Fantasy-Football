@@ -32679,7 +32679,8 @@
         "pick": "USC ML -118",
         "line": -118,
         "price": -118,
-        "edge": 10.2
+        "edge": 10.2,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -32687,10 +32688,18 @@
         "pick": "USC -1.5",
         "line": -1.5,
         "price": -110,
-        "edge": 3.5
+        "edge": 3.5,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 35,
+    "away_score": 24,
+    "actual_margin": 11,
+    "su_correct": false,
+    "brier": 0.384,
+    "margin_err": 16.0,
+    "total_err": 2.8
   },
   "401874431": {
     "id": "401874431",
@@ -32714,7 +32723,8 @@
         "pick": "Over 41.5",
         "line": 41.5,
         "price": -110,
-        "edge": 6.2
+        "edge": 6.2,
+        "result": "win"
       },
       {
         "market": "moneyline",
@@ -32722,10 +32732,18 @@
         "pick": "MIZ ML -155",
         "line": -155,
         "price": -155,
-        "edge": 4.6
+        "edge": 4.6,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 31,
+    "away_score": 28,
+    "actual_margin": 3,
+    "su_correct": true,
+    "brier": 0.1373,
+    "margin_err": 1.3,
+    "total_err": 11.3
   },
   "401874320": {
     "id": "401874320",

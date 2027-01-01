@@ -17,11 +17,11 @@
       "last_date": "2026-12-27T21:25Z"
     },
     "33": {
-      "rating": 1468.8430398301482,
+      "rating": 1458.3625900713037,
       "name": "Ravens",
       "abbr": "BAL",
-      "gp": 17,
-      "last_date": "2026-12-27T18:00Z"
+      "gp": 18,
+      "last_date": "2027-01-01T01:15Z"
     },
     "21": {
       "rating": 1352.9263508782728,
@@ -80,11 +80,11 @@
       "last_date": "2026-12-27T21:05Z"
     },
     "4": {
-      "rating": 1568.9813050506439,
+      "rating": 1579.4617548094884,
       "name": "Bengals",
       "abbr": "CIN",
-      "gp": 16,
-      "last_date": "2026-12-26T21:30Z"
+      "gp": 17,
+      "last_date": "2027-01-01T01:15Z"
     },
     "17": {
       "rating": 1536.2558516891745,
@@ -235,9 +235,9 @@
     }
   },
   "meta": {
-    "last_game_date": "2026-12-29T01:15Z",
+    "last_game_date": "2027-01-01T01:15Z",
     "season": 2026,
-    "n_games": 835,
+    "n_games": 836,
     "signals": {
       "weather": true,
       "travel": true,

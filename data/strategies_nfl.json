@@ -23361,7 +23361,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BAL +11.5",
-          "lean": -4.7
+          "lean": -4.7,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -23369,7 +23371,9 @@
           "team": "CIN",
           "price": -569,
           "stake": 100.0,
-          "pick": "CIN ML -569"
+          "pick": "CIN ML -569",
+          "result": "win",
+          "pnl": 17.57
         },
         "value": [
           {
@@ -23384,7 +23388,9 @@
             "kelly": 0.0708,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -23401,7 +23407,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 155.75,
-            "bankroll_at_bet": 2199.84
+            "bankroll_at_bet": 2199.84,
+            "result": "win",
+            "pnl": 141.59
           },
           {
             "market": "total",
@@ -23416,11 +23424,15 @@
             "confidence": "low",
             "book": null,
             "stake": 53.9,
-            "bankroll_at_bet": 2199.84
+            "bankroll_at_bet": 2199.84,
+            "result": "win",
+            "pnl": 49.0
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 37,
+      "away_score": 30
     }
   }
 }
