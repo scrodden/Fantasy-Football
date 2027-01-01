@@ -78187,7 +78187,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "NEB +2.5",
-          "lean": 0.5
+          "lean": 0.5,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -78195,7 +78197,9 @@
           "team": "FLA",
           "price": -135,
           "stake": 100.0,
-          "pick": "FLA ML -135"
+          "pick": "FLA ML -135",
+          "result": "loss",
+          "pnl": -100.0
         },
         "value": [],
         "bankroll": [
@@ -78212,11 +78216,15 @@
             "confidence": "low",
             "book": null,
             "stake": 40.39,
-            "bankroll_at_bet": 1328.59
+            "bankroll_at_bet": 1328.59,
+            "result": "win",
+            "pnl": 36.72
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 22,
+      "away_score": 18
     },
     "401874396": {
       "game_id": "401874396",
@@ -78252,7 +78260,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "SMU +7.5",
-          "lean": -5.6
+          "lean": -5.6,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -78260,7 +78270,9 @@
           "team": "UCLA",
           "price": -298,
           "stake": 100.0,
-          "pick": "UCLA ML -298"
+          "pick": "UCLA ML -298",
+          "result": "win",
+          "pnl": 33.56
         },
         "value": [
           {
@@ -78275,7 +78287,9 @@
             "kelly": 0.0411,
             "confidence": "high",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -78289,7 +78303,9 @@
             "kelly": 0.0639,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -78306,7 +78322,9 @@
             "confidence": "high",
             "book": "DraftKings",
             "stake": 54.61,
-            "bankroll_at_bet": 1328.59
+            "bankroll_at_bet": 1328.59,
+            "result": "loss",
+            "pnl": -54.61
           },
           {
             "market": "spread",
@@ -78321,7 +78339,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 84.9,
-            "bankroll_at_bet": 1328.59
+            "bankroll_at_bet": 1328.59,
+            "result": "loss",
+            "pnl": -84.9
           },
           {
             "market": "total",
@@ -78336,11 +78356,15 @@
             "confidence": "low",
             "book": null,
             "stake": 23.78,
-            "bankroll_at_bet": 1328.59
+            "bankroll_at_bet": 1328.59,
+            "result": "loss",
+            "pnl": -23.78
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 30,
+      "away_score": 0
     },
     "401874430": {
       "game_id": "401874430",
@@ -78773,6 +78797,130 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 95.51,
+            "bankroll_at_bet": 1408.75
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874321": {
+      "game_id": "401874321",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-02T01:00Z",
+      "locked_at": "2027-01-01T00:14:21+00:00",
+      "home": "WAKE",
+      "away": "TEX",
+      "home_full": "Wake Forest Demon Deacons",
+      "away_full": "Texas Longhorns",
+      "line": {
+        "home_spread": 3.5,
+        "total": 43.5,
+        "home_ml": 145,
+        "away_ml": -175,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -0.5,
+        "proj_total": 52.1,
+        "proj_home_score": 25.8,
+        "proj_away_score": 26.3,
+        "home_win_prob": 0.4781
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "WAKE",
+          "line": 3.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "WAKE +3.5",
+          "lean": 3.0
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "TEX",
+          "price": -175,
+          "stake": 100.0,
+          "pick": "TEX ML -175"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "WAKE",
+            "pick": "WAKE ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.171,
+            "edge": 8.7,
+            "kelly": 0.0295,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "WAKE",
+            "pick": "WAKE +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.106,
+            "edge": 3.0,
+            "kelly": 0.0291,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.334,
+            "edge": 8.6,
+            "kelly": 0.0919,
+            "confidence": "medium",
+            "book": null,
+            "stake": 129.46,
+            "bankroll_at_bet": 1408.75
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "WAKE",
+            "pick": "WAKE ML +145",
+            "line": 145,
+            "price": 145,
+            "ev": 0.171,
+            "edge": 8.7,
+            "kelly": 0.0295,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 41.56,
+            "bankroll_at_bet": 1408.75
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "WAKE",
+            "pick": "WAKE +3.5",
+            "line": 3.5,
+            "price": -110,
+            "ev": 0.106,
+            "edge": 3.0,
+            "kelly": 0.0291,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 40.99,
             "bankroll_at_bet": 1408.75
           }
         ]

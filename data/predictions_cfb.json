@@ -32591,10 +32591,18 @@
         "pick": "Under 47.5",
         "line": 47.5,
         "price": -110,
-        "edge": 3.4
+        "edge": 3.4,
+        "result": "win"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 22,
+    "away_score": 18,
+    "actual_margin": 4,
+    "su_correct": false,
+    "brier": 0.3095,
+    "margin_err": 6.1,
+    "total_err": 4.1
   },
   "401874396": {
     "id": "401874396",
@@ -32618,7 +32626,8 @@
         "pick": "SMU ML +170",
         "line": 170,
         "price": 170,
-        "edge": 7.8
+        "edge": 7.8,
+        "result": "loss"
       },
       {
         "market": "spread",
@@ -32626,7 +32635,8 @@
         "pick": "SMU +4.5",
         "line": 4.5,
         "price": -110,
-        "edge": 3.1
+        "edge": 3.1,
+        "result": "loss"
       },
       {
         "market": "total",
@@ -32634,10 +32644,18 @@
         "pick": "Over 48.5",
         "line": 48.5,
         "price": -110,
-        "edge": 2.4
+        "edge": 2.4,
+        "result": "loss"
       }
     ],
-    "settled": false
+    "settled": true,
+    "home_score": 30,
+    "away_score": 0,
+    "actual_margin": 30,
+    "su_correct": true,
+    "brier": 0.1873,
+    "margin_err": 28.6,
+    "total_err": 20.9
   },
   "401874430": {
     "id": "401874430",
