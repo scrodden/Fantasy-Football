@@ -78680,7 +78680,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "IOWA +10.5",
-          "lean": -4.7
+          "lean": -4.7,
+          "result": "loss",
+          "pnl": -100.0
         },
         "moneyline": {
           "market": "moneyline",
@@ -78688,7 +78690,9 @@
           "team": "ND",
           "price": -395,
           "stake": 100.0,
-          "pick": "ND ML -395"
+          "pick": "ND ML -395",
+          "result": "win",
+          "pnl": 25.32
         },
         "value": [
           {
@@ -78703,7 +78707,9 @@
             "kelly": 0.0208,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           },
           {
             "market": "spread",
@@ -78717,7 +78723,9 @@
             "kelly": 0.0521,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "loss",
+            "pnl": -100.0
           }
         ],
         "bankroll": [
@@ -78734,7 +78742,9 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 29.3,
-            "bankroll_at_bet": 1408.75
+            "bankroll_at_bet": 1408.75,
+            "result": "loss",
+            "pnl": -29.3
           },
           {
             "market": "spread",
@@ -78749,11 +78759,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 73.4,
-            "bankroll_at_bet": 1408.75
+            "bankroll_at_bet": 1408.75,
+            "result": "loss",
+            "pnl": -73.4
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 34,
+      "away_score": 21
     },
     "401874342": {
       "game_id": "401874342",
@@ -79269,6 +79283,55 @@
             "bankroll_at_bet": 1219.77
           }
         ]
+      },
+      "settled": false
+    },
+    "401874395": {
+      "game_id": "401874395",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-03T00:30Z",
+      "locked_at": "2027-01-01T22:41:35+00:00",
+      "home": "LSU",
+      "away": "ISU",
+      "home_full": "LSU Tigers",
+      "away_full": "Iowa State Cyclones",
+      "line": {
+        "home_spread": -7.0,
+        "total": 52.5,
+        "home_ml": -278,
+        "away_ml": 225,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 8.2,
+        "proj_total": 53.1,
+        "proj_home_score": 30.6,
+        "proj_away_score": 22.5,
+        "home_win_prob": 0.7355
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "LSU",
+          "line": -7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "LSU -7",
+          "lean": 1.2
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "LSU",
+          "price": -278,
+          "stake": 100.0,
+          "pick": "LSU ML -278"
+        },
+        "value": [],
+        "bankroll": []
       },
       "settled": false
     }

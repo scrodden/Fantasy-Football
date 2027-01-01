@@ -23498,6 +23498,101 @@
         ]
       },
       "settled": false
+    },
+    "401873158": {
+      "game_id": "401873158",
+      "league": "nfl",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T01:00Z",
+      "locked_at": "2027-01-01T22:37:46+00:00",
+      "home": "LAC",
+      "away": "KC",
+      "home_full": "Los Angeles Chargers",
+      "away_full": "Kansas City Chiefs",
+      "line": {
+        "home_spread": 7.0,
+        "total": 43.5,
+        "home_ml": 311,
+        "away_ml": -392,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -7.5,
+        "proj_total": 37.8,
+        "proj_home_score": 15.2,
+        "proj_away_score": 22.7,
+        "home_win_prob": 0.2546
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "KC",
+          "line": -7.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "KC -7",
+          "lean": -0.5
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "KC",
+          "price": -392,
+          "stake": 100.0,
+          "pick": "KC ML -392"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "LAC",
+            "pick": "LAC ML +311",
+            "line": 311,
+            "price": 311,
+            "ev": 0.046,
+            "edge": 2.1,
+            "kelly": 0.0037,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.267,
+            "edge": 5.7,
+            "kelly": 0.0734,
+            "confidence": "medium",
+            "book": null,
+            "stake": 175.46,
+            "bankroll_at_bet": 2390.43
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "LAC",
+            "pick": "LAC ML +311",
+            "line": 311,
+            "price": 311,
+            "ev": 0.046,
+            "edge": 2.1,
+            "kelly": 0.0037,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 8.84,
+            "bankroll_at_bet": 2390.43
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
