@@ -78958,6 +78958,319 @@
         ]
       },
       "settled": false
+    },
+    "401874432": {
+      "game_id": "401874432",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-02T17:00Z",
+      "locked_at": "2027-01-01T16:37:42+00:00",
+      "home": "WIS",
+      "away": "OU",
+      "home_full": "Wisconsin Badgers",
+      "away_full": "Oklahoma Sooners",
+      "line": {
+        "home_spread": 1.5,
+        "total": 37.5,
+        "home_ml": 110,
+        "away_ml": -130,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -5.2,
+        "proj_total": 34.1,
+        "proj_home_score": 14.4,
+        "proj_away_score": 19.6,
+        "home_win_prob": 0.3702
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "OU",
+          "line": -1.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "OU -1.5",
+          "lean": -3.7
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "OU",
+          "price": -130,
+          "stake": 100.0,
+          "pick": "OU ML -130"
+        },
+        "value": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "OU",
+            "pick": "OU -1.5",
+            "line": -1.5,
+            "price": -110,
+            "ev": 0.141,
+            "edge": 3.7,
+            "kelly": 0.0386,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "OU",
+            "pick": "OU ML -130",
+            "line": -130,
+            "price": -130,
+            "ev": 0.114,
+            "edge": 8.7,
+            "kelly": 0.0371,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "spread",
+            "side": "away",
+            "team": "OU",
+            "pick": "OU -1.5",
+            "line": -1.5,
+            "price": -110,
+            "ev": 0.141,
+            "edge": 3.7,
+            "kelly": 0.0386,
+            "confidence": "low",
+            "book": "DraftKings",
+            "stake": 47.08,
+            "bankroll_at_bet": 1219.77
+          },
+          {
+            "market": "moneyline",
+            "side": "away",
+            "team": "OU",
+            "pick": "OU ML -130",
+            "line": -130,
+            "price": -130,
+            "ev": 0.114,
+            "edge": 8.7,
+            "kelly": 0.0371,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 45.25,
+            "bankroll_at_bet": 1219.77
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 37.5",
+            "line": 37.5,
+            "price": -110,
+            "ev": 0.11,
+            "edge": 3.4,
+            "kelly": 0.0304,
+            "confidence": "low",
+            "book": null,
+            "stake": 37.08,
+            "bankroll_at_bet": 1219.77
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401874433": {
+      "game_id": "401874433",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-02T20:30Z",
+      "locked_at": "2027-01-01T16:37:42+00:00",
+      "home": "LT",
+      "away": "MEM",
+      "home_full": "Louisiana Tech Bulldogs",
+      "away_full": "Memphis Tigers",
+      "line": {
+        "home_spread": 11.5,
+        "total": 54.5,
+        "home_ml": 340,
+        "away_ml": -440,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": -3.2,
+        "proj_total": 67.0,
+        "proj_home_score": 31.9,
+        "proj_away_score": 35.1,
+        "home_win_prob": 0.3847
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "LT",
+          "line": 11.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "LT +11.5",
+          "lean": 8.3
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "away",
+          "team": "MEM",
+          "price": -440,
+          "stake": 100.0,
+          "pick": "MEM ML -440"
+        },
+        "value": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "LT",
+            "pick": "LT ML +340",
+            "line": 340,
+            "price": 340,
+            "ev": 0.693,
+            "edge": 16.7,
+            "kelly": 0.0509,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "LT",
+            "pick": "LT +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.355,
+            "edge": 8.3,
+            "kelly": 0.0977,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 100.0
+          }
+        ],
+        "bankroll": [
+          {
+            "market": "moneyline",
+            "side": "home",
+            "team": "LT",
+            "pick": "LT ML +340",
+            "line": 340,
+            "price": 340,
+            "ev": 0.693,
+            "edge": 16.7,
+            "kelly": 0.0509,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 62.09,
+            "bankroll_at_bet": 1219.77
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 54.5",
+            "line": 54.5,
+            "price": -110,
+            "ev": 0.481,
+            "edge": 12.5,
+            "kelly": 0.1322,
+            "confidence": "high",
+            "book": null,
+            "stake": 161.25,
+            "bankroll_at_bet": 1219.77
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "team": "LT",
+            "pick": "LT +11.5",
+            "line": 11.5,
+            "price": -110,
+            "ev": 0.355,
+            "edge": 8.3,
+            "kelly": 0.0977,
+            "confidence": "high",
+            "book": "DraftKings",
+            "stake": 119.17,
+            "bankroll_at_bet": 1219.77
+          }
+        ]
+      },
+      "settled": false
+    },
+    "401923399": {
+      "game_id": "401923399",
+      "league": "cfb",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-02T21:30Z",
+      "locked_at": "2027-01-01T16:37:42+00:00",
+      "home": "NDSU",
+      "away": "OHIO",
+      "home_full": "North Dakota State Bison",
+      "away_full": "Ohio Bobcats",
+      "line": {
+        "home_spread": -10.0,
+        "total": 44.5,
+        "home_ml": -395,
+        "away_ml": 310,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 9.4,
+        "proj_total": 51.8,
+        "proj_home_score": 30.6,
+        "proj_away_score": 21.2,
+        "home_win_prob": 0.7698
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "away",
+          "team": "OHIO",
+          "line": 10.0,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "OHIO +10",
+          "lean": -0.6
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "NDSU",
+          "price": -395,
+          "stake": 100.0,
+          "pick": "NDSU ML -395"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "over",
+            "team": null,
+            "pick": "Over 44.5",
+            "line": 44.5,
+            "price": -110,
+            "ev": 0.281,
+            "edge": 7.3,
+            "kelly": 0.0772,
+            "confidence": "medium",
+            "book": null,
+            "stake": 94.17,
+            "bankroll_at_bet": 1219.77
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }

@@ -23433,6 +23433,71 @@
       "settled": true,
       "home_score": 37,
       "away_score": 30
+    },
+    "401873160": {
+      "game_id": "401873160",
+      "league": "nfl",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-02T21:30Z",
+      "locked_at": "2027-01-01T16:34:01+00:00",
+      "home": "JAX",
+      "away": "WSH",
+      "home_full": "Jacksonville Jaguars",
+      "away_full": "Washington Commanders",
+      "line": {
+        "home_spread": -6.5,
+        "total": 43.5,
+        "home_ml": -307,
+        "away_ml": 250,
+        "book": "DraftKings"
+      },
+      "projection": {
+        "proj_margin": 7.6,
+        "proj_total": 40.7,
+        "proj_home_score": 24.1,
+        "proj_away_score": 16.5,
+        "home_win_prob": 0.7438
+      },
+      "bets": {
+        "spread": {
+          "market": "spread",
+          "side": "home",
+          "team": "JAX",
+          "line": -6.5,
+          "price": -110,
+          "stake": 100.0,
+          "pick": "JAX -6.5",
+          "lean": 1.1
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "home",
+          "team": "JAX",
+          "price": -307,
+          "stake": 100.0,
+          "pick": "JAX ML -307"
+        },
+        "value": [],
+        "bankroll": [
+          {
+            "market": "total",
+            "side": "under",
+            "team": null,
+            "pick": "Under 43.5",
+            "line": 43.5,
+            "price": -110,
+            "ev": 0.111,
+            "edge": 2.8,
+            "kelly": 0.0306,
+            "confidence": "low",
+            "book": null,
+            "stake": 73.15,
+            "bankroll_at_bet": 2390.43
+          }
+        ]
+      },
+      "settled": false
     }
   }
 }
