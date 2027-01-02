@@ -78803,7 +78803,9 @@
           "price": -110,
           "stake": 100.0,
           "pick": "BYU +17.5",
-          "lean": -5.9
+          "lean": -5.9,
+          "result": "win",
+          "pnl": 90.91
         },
         "moneyline": {
           "market": "moneyline",
@@ -78811,7 +78813,9 @@
           "team": "UGA",
           "price": -900,
           "stake": 100.0,
-          "pick": "UGA ML -900"
+          "pick": "UGA ML -900",
+          "result": "win",
+          "pnl": 11.11
         },
         "value": [
           {
@@ -78826,7 +78830,9 @@
             "kelly": 0.0678,
             "confidence": "medium",
             "book": "DraftKings",
-            "stake": 100.0
+            "stake": 100.0,
+            "result": "win",
+            "pnl": 90.91
           }
         ],
         "bankroll": [
@@ -78843,11 +78849,15 @@
             "confidence": "medium",
             "book": "DraftKings",
             "stake": 95.51,
-            "bankroll_at_bet": 1408.75
+            "bankroll_at_bet": 1408.75,
+            "result": "win",
+            "pnl": 86.83
           }
         ]
       },
-      "settled": false
+      "settled": true,
+      "home_score": 31,
+      "away_score": 15
     },
     "401874321": {
       "game_id": "401874321",
